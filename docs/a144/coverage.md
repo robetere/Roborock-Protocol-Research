@@ -50,3 +50,7 @@ Central RPC module and default/alternate method tables located. 388 distinct nam
 ## v0.9 correction
 
 All three previously unresolved headers are now resolved using the corrected extended-header offset extraction. All 34,803 a144 function boundaries reached, 1,238,750 instruction boundaries, 158 observed opcodes. 192 operand definitions match pinned hermes-dec reference, no extra 192–205 opcodes observed. Candidate counts unchanged. Full independent decoder execution, control-flow validation and enumeration dispositions remain open. See [bytecode audit](bytecode-audit.md).
+
+## v0.10 enumeration inventory
+
+2,438 literal candidates indexed locally using the published scanner: 1,615 integer and 823 string objects. 16 immediate-switch sites. 17 additional named tables published. Layout/animation buckets are heuristics, not final exclusions. Dynamic assignments, mixed-value objects, branch target analysis and manual dispositions remain outstanding. See [enumeration inventory](enum-inventory.md).

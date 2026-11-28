@@ -169,3 +169,23 @@ class Tests(unittest.TestCase):
         c=json.loads((root/"catalogues/a144-bytecode-audit-v0.9.json").read_text())
         self.assertEqual(c["functions"],c["boundary_walk_complete"])
         self.assertEqual(c["resolved_prior_header_ids"],[647,2423,12623])
+
+    def test_enum_inventory(self):
+        import json, importlib.util
+        import xml.etree.ElementTree as ET
+        from pathlib import Path
+        root=Path(__file__).resolve().parents[1]
+        d=json.loads((root/"catalogues/a144-enum-inventory-v0.10.json").read_text())
+        self.assertEqual(sum(v["total"] for v in d["scan"]["counts"].values()),2438)
+        for v in d["scan"]["counts"].values():
+            self.assertEqual(v["named"]+v["unnamed"],v["total"])
+            self.assertEqual(v["layout_like"]+v["animation_like"]+v["review"],v["total"])
+        self.assertEqual(len(d["scan"]["switch_sites"]),16)
+        self.assertEqual(len(d["new_tables"]),17)
+        self.assertEqual(d["new_tables"]["diffRes"]["values"]["getMap"],3)
+        self.assertFalse(any(v["hardware_verified"] for v in d["new_tables"].values()))
+        spec=importlib.util.spec_from_file_location("inventory",root/"tools/inventory_hbc_enums.py")
+        m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
+        self.assertEqual(len(m.FMTS),206)
+        with self.assertRaises(ValueError):m.scan(b"bad")
+        ET.parse(root/"diagrams/a144/map-result-enums.svg")

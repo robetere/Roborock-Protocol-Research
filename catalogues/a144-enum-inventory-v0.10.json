@@ -1,0 +1,350 @@
+{
+  "schema": 1,
+  "revision": "0.10.0",
+  "source": {
+    "model": "roborock.vacuum.a144",
+    "product_id": 146,
+    "version": 96,
+    "bundle_sha256": "9267b5c5e5f265a3e6394b95bbf617510b8d4dacbbf2cdae03a974029e33f204",
+    "plugin_sha256": "4ab99db127106ce2116ab010fcafda3b740df4faea6f0f609237f7ddb059ce1b"
+  },
+  "scan": {
+    "function_count": 34803,
+    "decoded": 34803,
+    "boundary_errors": 0,
+    "literal_errors": 0,
+    "total_objects": 2438,
+    "counts": {
+      "integer": {
+        "total": 1615,
+        "named": 1212,
+        "unnamed": 403,
+        "layout_like": 818,
+        "animation_like": 385,
+        "review": 412
+      },
+      "string": {
+        "total": 823,
+        "named": 506,
+        "unnamed": 317,
+        "layout_like": 23,
+        "animation_like": 0,
+        "review": 800
+      }
+    },
+    "switch_sites": [
+      [
+        691,
+        13
+      ],
+      [
+        866,
+        34
+      ],
+      [
+        879,
+        24
+      ],
+      [
+        881,
+        159
+      ],
+      [
+        989,
+        155
+      ],
+      [
+        2472,
+        13
+      ],
+      [
+        2645,
+        34
+      ],
+      [
+        2662,
+        38
+      ],
+      [
+        2664,
+        157
+      ],
+      [
+        2771,
+        155
+      ],
+      [
+        12627,
+        13
+      ],
+      [
+        12782,
+        35
+      ],
+      [
+        12821,
+        24
+      ],
+      [
+        12821,
+        273
+      ],
+      [
+        12827,
+        116
+      ],
+      [
+        12927,
+        209
+      ]
+    ],
+    "heuristics": "Buffered objects with 2–200 entries, homogeneous integers or strings, nearby property assignment within four instructions. Layout/animation tags are review prioritisation only. Other constructors and mixed-value objects not covered."
+  },
+  "new_tables": {
+    "diffRes": {
+      "function_id": 20357,
+      "offset": 161,
+      "values": {
+        "noDiff": 0,
+        "getDiff": 1,
+        "resetDiff": 2,
+        "getMap": 3
+      },
+      "scope": "app-internal map-difference result enum; not the RPC result discriminator",
+      "evidence": "static literal; consumer/wire binding not established",
+      "hardware_verified": false
+    },
+    "updateRes": {
+      "function_id": 20357,
+      "offset": 185,
+      "values": {
+        "noUpdate": 0,
+        "hasUpdate": 1,
+        "reUpdate": 2
+      },
+      "scope": "app-internal map update result enum",
+      "evidence": "static literal; consumer/wire binding not established",
+      "hardware_verified": false
+    },
+    "BlockBubbleShowInfo": {
+      "function_id": 10677,
+      "offset": 1237,
+      "values": {
+        "NONE": 0,
+        "DISPLAYNAME": 1,
+        "CLEANMODE": 2,
+        "CLEANSEQUENCE": 4,
+        "FLOORMATERIAL": 8
+      },
+      "scope": "map annotation visibility bitmask",
+      "evidence": "static literal; consumer/wire binding not established",
+      "hardware_verified": false
+    },
+    "RepeatMode": {
+      "function_id": 9929,
+      "offset": 783,
+      "values": {
+        "Once": "Once",
+        "Everyday": "Everyday",
+        "Weekdays": "Weekdays",
+        "Weekends": "Weekends",
+        "Holidays": "HOLIDAY",
+        "WorkDays": "WORKDAY"
+      },
+      "scope": "application scheduling labels",
+      "evidence": "static literal; consumer/wire binding not established",
+      "hardware_verified": false
+    },
+    "RepeatIndexMap": {
+      "function_id": 9929,
+      "offset": 807,
+      "values": {
+        "Once": 0,
+        "Everyday": 1,
+        "Weekdays": 2,
+        "Weekends": 3
+      },
+      "scope": "ordinary scheduling index",
+      "evidence": "static literal; consumer/wire binding not established",
+      "hardware_verified": false
+    },
+    "RepeatIndexHolidaysMap": {
+      "function_id": 9929,
+      "offset": 827,
+      "values": {
+        "Once": 0,
+        "Everyday": 1,
+        "WORKDAY": 2,
+        "HOLIDAY": 3
+      },
+      "scope": "alternative holiday-aware scheduling index",
+      "evidence": "static literal; consumer/wire binding not established",
+      "hardware_verified": false
+    },
+    "SmartSceneTemplateID": {
+      "function_id": 9990,
+      "offset": 394,
+      "values": {
+        "NewCommand": 0,
+        "GlobalClean": 1,
+        "DiningAreaClean": 2,
+        "CleanAndMop": 101,
+        "DeepClean": 102,
+        "PowerfulClean": 103,
+        "SlowMop": 104,
+        "PetAreaClean": 105
+      },
+      "scope": "scene template IDs, not raw cleaning mode values",
+      "evidence": "static literal; consumer/wire binding not established",
+      "hardware_verified": false
+    },
+    "MapEditSteps": {
+      "function_id": 14800,
+      "offset": 700,
+      "values": {
+        "SwitchOff": 0,
+        "NoMap": 1,
+        "Unsaved": 2,
+        "Saved": 3,
+        "Segmented": 4,
+        "Unknown": -1
+      },
+      "scope": "map-edit UI state",
+      "evidence": "static literal; consumer/wire binding not established",
+      "hardware_verified": false
+    },
+    "MapMoreAction": {
+      "function_id": 24821,
+      "offset": 590,
+      "values": {
+        "Backup": 0,
+        "Recover": 1,
+        "Manager": 2
+      },
+      "scope": "map management UI actions",
+      "evidence": "static literal; consumer/wire binding not established",
+      "hardware_verified": false
+    },
+    "MapOptions": {
+      "function_id": 24934,
+      "offset": 521,
+      "values": {
+        "AntiClockwise": 0,
+        "Clockwise": 1,
+        "Split": 2,
+        "Merge": 3,
+        "Rename": 4,
+        "ForbiddenZone": 5,
+        "DoorSill": 6,
+        "Furniture": 7,
+        "CleanOrder": 8,
+        "Eraser": 9,
+        "Floor": 10,
+        "Carpet": 11,
+        "Curtain": 12,
+        "LowerZone": 13,
+        "TidyUp": 14
+      },
+      "scope": "map UI selection; not command IDs",
+      "evidence": "static literal; consumer/wire binding not established",
+      "hardware_verified": false
+    },
+    "CleanMode": {
+      "function_id": 8379,
+      "offset": 4613,
+      "values": {
+        "Global_Clean": "Global_Clean",
+        "Segment_Clean": "Segment_Clean",
+        "Zone_Clean": "Zone_Clean"
+      },
+      "scope": "application string enum, distinct from numeric cleaning settings",
+      "evidence": "static literal; consumer/wire binding not established",
+      "hardware_verified": false
+    },
+    "CleanResumeFlag": {
+      "function_id": 8379,
+      "offset": 4633,
+      "values": {
+        "None": "None",
+        "Global_Clean": "Global_Clean",
+        "Zone_Clean": "Zone_Clean",
+        "Segment_Clean": "Segment_Clean",
+        "Quick_Build_Map": "Quick_Build_Map"
+      },
+      "scope": "application resume label",
+      "evidence": "static literal; consumer/wire binding not established",
+      "hardware_verified": false
+    },
+    "BackDockResumeFlag": {
+      "function_id": 8379,
+      "offset": 4729,
+      "values": {
+        "None": "None",
+        "Has": "Has"
+      },
+      "scope": "application resume label",
+      "evidence": "static literal; consumer/wire binding not established",
+      "hardware_verified": false
+    },
+    "MapStatus": {
+      "function_id": 8379,
+      "offset": 4896,
+      "values": {
+        "None": "None",
+        "Has_WithoutSegments": "Has_WithoutSegments",
+        "Has_WithSegments": "Has_WithSegments"
+      },
+      "scope": "application map status",
+      "evidence": "static literal; consumer/wire binding not established",
+      "hardware_verified": false
+    },
+    "shareViewLoadType": {
+      "function_id": 10677,
+      "offset": 1131,
+      "values": {
+        "ONLOAD_MAP": "map",
+        "ONLOAD_CARPETMAP": "carpetMap",
+        "ONLOAD_CHARGER": "charger",
+        "ONLOAD_OBSTACLE": "mapObjects"
+      },
+      "scope": "map view data labels",
+      "evidence": "static literal; consumer/wire binding not established",
+      "hardware_verified": false
+    },
+    "FbzType": {
+      "function_id": 10677,
+      "offset": 1151,
+      "values": {
+        "FBZ_TYPE_REGULAR": "fbz_type_regular",
+        "FBZ_TYPE_MOPPING": "fbz_type_mopping",
+        "FBZ_TYPE_CLEANING": "fbz_type_cleaning",
+        "FBZ_TYPE_CARPET": "fbz_type_carpet",
+        "RECT_TYPE_CARPET": "rect_type_carpet",
+        "RECT_TYPE_FBMARK": "rect_type_fbmark"
+      },
+      "scope": "application map region labels",
+      "evidence": "static literal; consumer/wire binding not established",
+      "hardware_verified": false
+    },
+    "LoadingStatus": {
+      "function_id": 8329,
+      "offset": 4187,
+      "values": {
+        "LOADING": "loading",
+        "FAILED": "failed",
+        "FINISHED": "finshed",
+        "NOPHOTO": "nophoto",
+        "DEFAULT": "default"
+      },
+      "scope": "application loading state; spelling preserved",
+      "evidence": "static literal; consumer/wire binding not established",
+      "hardware_verified": false
+    }
+  },
+  "limitations": [
+    "No literal counts equated with unique enums.",
+    "No heuristic bucket permanently excluded.",
+    "Immediate switch sites are only one type of branch; dynamic constructions, arrays, mixed objects and conditional chains still require review.",
+    "No robot execution."
+  ]
+}

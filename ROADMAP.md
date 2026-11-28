@@ -53,3 +53,9 @@ After initial dynamic validation: versioned hypothesis-driven tests, explicit co
 | CS-01 | Control Station integration | Separate detected/manual furniture, obstacle and hardware layers; evidence-qualified telemetry |
 
 No backlog item is approved for execution merely by inclusion.
+
+## v0.10 progress
+
+- [x] Reproducible homogeneous integer/string object inventory and immediate-switch site index
+- [x] Selected additional static enum tables published
+- [ ] Candidate-by-candidate dispositions, dynamic/mixed objects, branch target analysis and independent reproduction
