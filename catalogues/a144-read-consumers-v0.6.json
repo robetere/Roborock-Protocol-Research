@@ -1,0 +1,2948 @@
+{
+  "schema": 1,
+  "revision": "0.6.0",
+  "source": {
+    "model": "roborock.vacuum.a144",
+    "product_id": 146,
+    "zip_sha256": "4ab99db127106ce2116ab010fcafda3b740df4faea6f0f609237f7ddb059ce1b",
+    "bundle_sha256": "9267b5c5e5f265a3e6394b95bbf617510b8d4dacbbf2cdae03a974029e33f204",
+    "hermes_version": 96
+  },
+  "evidence": "static",
+  "scan": {
+    "function_headers": 34803,
+    "unresolved_headers": [
+      647,
+      2423,
+      12623
+    ],
+    "method_candidates": 134,
+    "matched_names": 118,
+    "exported_wrapper_names": 105,
+    "result_cooccurrence_names": 95,
+    "method": "Match GetById/Short/Long property reads of exported wrapper names outside central module; result co-occurrence in same function is a search hint, not a proven invocation or data flow. Name collisions and indirect calls possible."
+  },
+  "wrappers": [
+    {
+      "function_id": 5275,
+      "export_name": "getStatus",
+      "property_reference_function_count": 15,
+      "result_cooccurrence_functions": [
+        8461
+      ],
+      "method_candidates": [
+        "app_get_status",
+        "get_prop",
+        "get_status",
+        "user.get_prop"
+      ]
+    },
+    {
+      "function_id": 5276,
+      "export_name": "getMapStatus",
+      "property_reference_function_count": 0,
+      "result_cooccurrence_functions": [],
+      "method_candidates": [
+        "get_map_status"
+      ]
+    },
+    {
+      "function_id": 5278,
+      "export_name": "getSegmentStatus",
+      "property_reference_function_count": 0,
+      "result_cooccurrence_functions": [],
+      "method_candidates": [
+        "get_segment_status"
+      ]
+    },
+    {
+      "function_id": 5291,
+      "export_name": "getCustomMode",
+      "property_reference_function_count": 0,
+      "result_cooccurrence_functions": [],
+      "method_candidates": [
+        "get_custom_mode",
+        "user.get_custom_mode"
+      ]
+    },
+    {
+      "function_id": 5294,
+      "export_name": "getCurrentSoundPackage",
+      "property_reference_function_count": 7,
+      "result_cooccurrence_functions": [
+        21817,
+        21843,
+        25992,
+        32435
+      ],
+      "method_candidates": [
+        "get_current_sound",
+        "user.get_current_sound"
+      ]
+    },
+    {
+      "function_id": 5296,
+      "export_name": "getSoundPackageProgress",
+      "property_reference_function_count": 1,
+      "result_cooccurrence_functions": [
+        32462
+      ],
+      "method_candidates": [
+        "get_sound_progress",
+        "user.get_sound_progress"
+      ]
+    },
+    {
+      "function_id": 5298,
+      "export_name": "getCarpetMode",
+      "property_reference_function_count": 7,
+      "result_cooccurrence_functions": [
+        10595,
+        22521,
+        24543,
+        25560,
+        31676,
+        34272,
+        34276
+      ],
+      "method_candidates": [
+        "get_carpet_mode",
+        "user.get_carpet_mode"
+      ]
+    },
+    {
+      "function_id": 5299,
+      "export_name": "getTimeZone",
+      "property_reference_function_count": 2,
+      "result_cooccurrence_functions": [
+        6064
+      ],
+      "method_candidates": [
+        "get_timezone",
+        "user.get_timezone"
+      ]
+    },
+    {
+      "function_id": 5303,
+      "export_name": "getLocale",
+      "property_reference_function_count": 1,
+      "result_cooccurrence_functions": [
+        34187
+      ],
+      "method_candidates": [
+        "app_get_locale"
+      ]
+    },
+    {
+      "function_id": 5304,
+      "export_name": "getServerTimer",
+      "property_reference_function_count": 1,
+      "result_cooccurrence_functions": [
+        9069
+      ],
+      "method_candidates": [
+        "get_server_timer"
+      ]
+    },
+    {
+      "function_id": 5310,
+      "export_name": "getTimer",
+      "property_reference_function_count": 2,
+      "result_cooccurrence_functions": [
+        9112,
+        27085
+      ],
+      "method_candidates": [
+        "get_timer",
+        "user.get_timer"
+      ]
+    },
+    {
+      "function_id": 5312,
+      "export_name": "getSupplies",
+      "property_reference_function_count": 4,
+      "result_cooccurrence_functions": [
+        21852,
+        24214
+      ],
+      "method_candidates": [
+        "get_consumable",
+        "user.get_consumable"
+      ]
+    },
+    {
+      "function_id": 5313,
+      "export_name": "getNetworkInfo",
+      "property_reference_function_count": 7,
+      "result_cooccurrence_functions": [
+        20169,
+        22848,
+        23543,
+        24106,
+        25335,
+        25800
+      ],
+      "method_candidates": [
+        "get_network_info"
+      ]
+    },
+    {
+      "function_id": 5314,
+      "export_name": "getCleanSummary",
+      "property_reference_function_count": 3,
+      "result_cooccurrence_functions": [
+        16751,
+        20179
+      ],
+      "method_candidates": [
+        "get_clean_summary",
+        "user.get_clean_summary"
+      ]
+    },
+    {
+      "function_id": 5315,
+      "export_name": "getCleanRecord",
+      "property_reference_function_count": 0,
+      "result_cooccurrence_functions": [],
+      "method_candidates": [
+        "get_clean_record",
+        "user.get_clean_record"
+      ]
+    },
+    {
+      "function_id": 5316,
+      "export_name": "getWorkRecord",
+      "property_reference_function_count": 3,
+      "result_cooccurrence_functions": [
+        16761,
+        20179
+      ],
+      "method_candidates": [
+        "get_clean_record",
+        "user.get_clean_record"
+      ]
+    },
+    {
+      "function_id": 5321,
+      "export_name": "getDndTimer",
+      "property_reference_function_count": 6,
+      "result_cooccurrence_functions": [
+        22591,
+        24299,
+        30468,
+        34280
+      ],
+      "method_candidates": [
+        "get_dnd_timer",
+        "user.get_dnd_timer"
+      ]
+    },
+    {
+      "function_id": 5322,
+      "export_name": "getFWFeatures",
+      "property_reference_function_count": 0,
+      "result_cooccurrence_functions": [],
+      "method_candidates": [
+        "get_fw_features"
+      ]
+    },
+    {
+      "function_id": 5324,
+      "export_name": "getInitStatus",
+      "property_reference_function_count": 4,
+      "result_cooccurrence_functions": [
+        171,
+        4865,
+        33558,
+        33736
+      ],
+      "method_candidates": [
+        "app_get_init_status"
+      ]
+    },
+    {
+      "function_id": 5328,
+      "export_name": "getLedStatus",
+      "property_reference_function_count": 2,
+      "result_cooccurrence_functions": [
+        24305
+      ],
+      "method_candidates": [
+        "get_led_status"
+      ]
+    },
+    {
+      "function_id": 5329,
+      "export_name": "getSoundVolume",
+      "property_reference_function_count": 4,
+      "result_cooccurrence_functions": [
+        24587,
+        25975,
+        32505
+      ],
+      "method_candidates": [
+        "get_sound_volume",
+        "user.get_sound_volume"
+      ]
+    },
+    {
+      "function_id": 5332,
+      "export_name": "getSerialNumber",
+      "property_reference_function_count": 13,
+      "result_cooccurrence_functions": [
+        6055,
+        24103
+      ],
+      "method_candidates": [
+        "get_serial_number",
+        "user.get_serial_number"
+      ]
+    },
+    {
+      "function_id": 5333,
+      "export_name": "getWaterBoxMode",
+      "property_reference_function_count": 0,
+      "result_cooccurrence_functions": [],
+      "method_candidates": [
+        "get_water_box_custom_mode"
+      ]
+    },
+    {
+      "function_id": 5336,
+      "export_name": "getCustomCleanMode",
+      "property_reference_function_count": 5,
+      "result_cooccurrence_functions": [
+        10482
+      ],
+      "method_candidates": [
+        "get_customize_clean_mode"
+      ]
+    },
+    {
+      "function_id": 5341,
+      "export_name": "getCameraStatus",
+      "property_reference_function_count": 2,
+      "result_cooccurrence_functions": [
+        8581
+      ],
+      "method_candidates": [
+        "get_camera_status"
+      ]
+    },
+    {
+      "function_id": 5343,
+      "export_name": "getTimerListSummary",
+      "property_reference_function_count": 2,
+      "result_cooccurrence_functions": [
+        9117,
+        27090
+      ],
+      "method_candidates": [
+        "get_timer_summary"
+      ]
+    },
+    {
+      "function_id": 5344,
+      "export_name": "getTimerDetail",
+      "property_reference_function_count": 2,
+      "result_cooccurrence_functions": [
+        9121,
+        27097
+      ],
+      "method_candidates": [
+        "get_timer_detail"
+      ]
+    },
+    {
+      "function_id": 5345,
+      "export_name": "getRoomNameMappingInfo",
+      "property_reference_function_count": 2,
+      "result_cooccurrence_functions": [
+        10471,
+        10512
+      ],
+      "method_candidates": [
+        "get_room_mapping"
+      ]
+    },
+    {
+      "function_id": 5346,
+      "export_name": "getMultiMaps",
+      "property_reference_function_count": 18,
+      "result_cooccurrence_functions": [
+        10196
+      ],
+      "method_candidates": [
+        "get_multi_maps_list"
+      ]
+    },
+    {
+      "function_id": 5355,
+      "export_name": "getFloorIdentifyStatus",
+      "property_reference_function_count": 2,
+      "result_cooccurrence_functions": [
+        10512,
+        24045
+      ],
+      "method_candidates": [
+        "get_identify_ground_material_status"
+      ]
+    },
+    {
+      "function_id": 5358,
+      "export_name": "getFurnitureIdentifyStatus",
+      "property_reference_function_count": 2,
+      "result_cooccurrence_functions": [
+        10512,
+        24045
+      ],
+      "method_candidates": [
+        "get_identify_furniture_status"
+      ]
+    },
+    {
+      "function_id": 5361,
+      "export_name": "getAnonymousID",
+      "property_reference_function_count": 4,
+      "result_cooccurrence_functions": [
+        6058
+      ],
+      "method_candidates": [
+        "get_testid"
+      ]
+    },
+    {
+      "function_id": 5363,
+      "export_name": "getCleanSequence",
+      "property_reference_function_count": 5,
+      "result_cooccurrence_functions": [
+        10486
+      ],
+      "method_candidates": [
+        "get_clean_sequence"
+      ]
+    },
+    {
+      "function_id": 5373,
+      "export_name": "getTurnServerInfo",
+      "property_reference_function_count": 1,
+      "result_cooccurrence_functions": [
+        29929
+      ],
+      "method_candidates": [
+        "get_turn_server"
+      ]
+    },
+    {
+      "function_id": 5377,
+      "export_name": "getDeviceSdpInfo",
+      "property_reference_function_count": 2,
+      "result_cooccurrence_functions": [
+        29917
+      ],
+      "method_candidates": [
+        "get_device_sdp"
+      ]
+    },
+    {
+      "function_id": 5378,
+      "export_name": "getDeviceIceInfo",
+      "property_reference_function_count": 2,
+      "result_cooccurrence_functions": [
+        29923
+      ],
+      "method_candidates": [
+        "get_device_ice"
+      ]
+    },
+    {
+      "function_id": 5381,
+      "export_name": "getHomeSecConnectStatus",
+      "property_reference_function_count": 2,
+      "result_cooccurrence_functions": [
+        27969,
+        30039
+      ],
+      "method_candidates": [
+        "get_homesec_connect_status"
+      ]
+    },
+    {
+      "function_id": 5386,
+      "export_name": "getChildLockStatus",
+      "property_reference_function_count": 2,
+      "result_cooccurrence_functions": [
+        24325
+      ],
+      "method_candidates": [
+        "get_child_lock_status"
+      ]
+    },
+    {
+      "function_id": 5388,
+      "export_name": "getCarpetCleanMode",
+      "property_reference_function_count": 7,
+      "result_cooccurrence_functions": [
+        147,
+        10595,
+        22948,
+        31670
+      ],
+      "method_candidates": [
+        "get_carpet_clean_mode"
+      ]
+    },
+    {
+      "function_id": 5390,
+      "export_name": "getRandomPubKey",
+      "property_reference_function_count": 2,
+      "result_cooccurrence_functions": [
+        29521,
+        29576
+      ],
+      "method_candidates": [
+        "get_random_pkey"
+      ]
+    },
+    {
+      "function_id": 5399,
+      "export_name": "getRecoverMap",
+      "property_reference_function_count": 0,
+      "result_cooccurrence_functions": [],
+      "method_candidates": [
+        "get_recover_map"
+      ]
+    },
+    {
+      "function_id": 5403,
+      "export_name": "getRecoverMaps",
+      "property_reference_function_count": 1,
+      "result_cooccurrence_functions": [],
+      "method_candidates": [
+        "get_recover_maps"
+      ]
+    },
+    {
+      "function_id": 5409,
+      "export_name": "getMopMode",
+      "property_reference_function_count": 0,
+      "result_cooccurrence_functions": [],
+      "method_candidates": [
+        "get_clean_motor_mode"
+      ]
+    },
+    {
+      "function_id": 5415,
+      "export_name": "getDustCollectionStatus",
+      "property_reference_function_count": 4,
+      "result_cooccurrence_functions": [
+        15797
+      ],
+      "method_candidates": [
+        "get_dust_collection_switch_status"
+      ]
+    },
+    {
+      "function_id": 5417,
+      "export_name": "getMapBeautificationStatus",
+      "property_reference_function_count": 1,
+      "result_cooccurrence_functions": [
+        25551
+      ],
+      "method_candidates": [
+        "get_map_beautification_status"
+      ]
+    },
+    {
+      "function_id": 5421,
+      "export_name": "getFanMotorWorkTimeout",
+      "property_reference_function_count": 0,
+      "result_cooccurrence_functions": [],
+      "method_candidates": [
+        "get_fan_motor_work_timeout"
+      ]
+    },
+    {
+      "function_id": 5423,
+      "export_name": "getMopMontorStatus",
+      "property_reference_function_count": 0,
+      "result_cooccurrence_functions": [],
+      "method_candidates": [
+        "get_mop_motor_status"
+      ]
+    },
+    {
+      "function_id": 5425,
+      "export_name": "getFloorDirectionCleanStatus",
+      "property_reference_function_count": 1,
+      "result_cooccurrence_functions": [
+        24494
+      ],
+      "method_candidates": [
+        "get_clean_follow_ground_material_status"
+      ]
+    },
+    {
+      "function_id": 5427,
+      "export_name": "getCollisionAvoidStatus",
+      "property_reference_function_count": 3,
+      "result_cooccurrence_functions": [
+        24010,
+        32121
+      ],
+      "method_candidates": [
+        "get_collision_avoid_status"
+      ]
+    },
+    {
+      "function_id": 5429,
+      "export_name": "getFlowSettingStatus",
+      "property_reference_function_count": 1,
+      "result_cooccurrence_functions": [
+        24328
+      ],
+      "method_candidates": [
+        "get_flow_led_status"
+      ]
+    },
+    {
+      "function_id": 5431,
+      "export_name": "getDustCollectionMode",
+      "property_reference_function_count": 3,
+      "result_cooccurrence_functions": [
+        15789
+      ],
+      "method_candidates": [
+        "get_dust_collection_mode"
+      ]
+    },
+    {
+      "function_id": 5432,
+      "export_name": "getCleanRollerDebugInfo",
+      "property_reference_function_count": 0,
+      "result_cooccurrence_functions": [],
+      "method_candidates": [
+        "get_wash_debug_params"
+      ]
+    },
+    {
+      "function_id": 5440,
+      "export_name": "getWashTowel",
+      "property_reference_function_count": 0,
+      "result_cooccurrence_functions": [],
+      "method_candidates": [
+        "get_wash_towel_params"
+      ]
+    },
+    {
+      "function_id": 5446,
+      "export_name": "getScenes",
+      "property_reference_function_count": 2,
+      "result_cooccurrence_functions": [
+        10252
+      ],
+      "method_candidates": [
+        "get_scenes_valid_tids"
+      ]
+    },
+    {
+      "function_id": 5448,
+      "export_name": "getSmartWashParams",
+      "property_reference_function_count": 2,
+      "result_cooccurrence_functions": [
+        15786
+      ],
+      "method_candidates": [
+        "get_smart_wash_params"
+      ]
+    },
+    {
+      "function_id": 5450,
+      "export_name": "getWashTowelMode",
+      "property_reference_function_count": 3,
+      "result_cooccurrence_functions": [
+        15778,
+        15850
+      ],
+      "method_candidates": [
+        "get_wash_towel_mode"
+      ]
+    },
+    {
+      "function_id": 5451,
+      "export_name": "getCustomMopModeList",
+      "property_reference_function_count": 0,
+      "result_cooccurrence_functions": [],
+      "method_candidates": [
+        "get_mop_template_params_summary"
+      ]
+    },
+    {
+      "function_id": 5452,
+      "export_name": "getCustomMopModeDetail",
+      "property_reference_function_count": 0,
+      "result_cooccurrence_functions": [],
+      "method_candidates": [
+        "get_mop_template_params_by_id"
+      ]
+    },
+    {
+      "function_id": 5465,
+      "export_name": "getValleyElectricityTimer",
+      "property_reference_function_count": 4,
+      "result_cooccurrence_functions": [
+        24270,
+        30708
+      ],
+      "method_candidates": [
+        "get_valley_electricity_timer"
+      ]
+    },
+    {
+      "function_id": 5468,
+      "export_name": "getDryerSetting",
+      "property_reference_function_count": 5,
+      "result_cooccurrence_functions": [
+        15801,
+        25917
+      ],
+      "method_candidates": [
+        "app_get_dryer_setting"
+      ]
+    },
+    {
+      "function_id": 5475,
+      "export_name": "getCleanEstimateInfo",
+      "property_reference_function_count": 3,
+      "result_cooccurrence_functions": [
+        25944
+      ],
+      "method_candidates": [
+        "app_get_clean_estimate_info"
+      ]
+    },
+    {
+      "function_id": 5481,
+      "export_name": "getCarpetDeepClean",
+      "property_reference_function_count": 2,
+      "result_cooccurrence_functions": [
+        10595,
+        31673
+      ],
+      "method_candidates": [
+        "app_get_carpet_deep_clean_status"
+      ]
+    },
+    {
+      "function_id": 5482,
+      "export_name": "getWifiList",
+      "property_reference_function_count": 5,
+      "result_cooccurrence_functions": [
+        22848,
+        33975
+      ],
+      "method_candidates": [
+        "app_get_wifi_list"
+      ]
+    },
+    {
+      "function_id": 5484,
+      "export_name": "getDockInfo",
+      "property_reference_function_count": 7,
+      "result_cooccurrence_functions": [
+        6061
+      ],
+      "method_candidates": [
+        "get_dock_info"
+      ]
+    },
+    {
+      "function_id": 5486,
+      "export_name": "getMapDiffDynamic",
+      "property_reference_function_count": 1,
+      "result_cooccurrence_functions": [
+        10383
+      ],
+      "method_candidates": [
+        "get_dynamic_map_diff"
+      ]
+    },
+    {
+      "function_id": 5487,
+      "export_name": "getMapDataDynamic",
+      "property_reference_function_count": 2,
+      "result_cooccurrence_functions": [
+        10396
+      ],
+      "method_candidates": [
+        "get_dynamic_data"
+      ]
+    },
+    {
+      "function_id": 5488,
+      "export_name": "getAutoDeliveryCleanFluid",
+      "property_reference_function_count": 4,
+      "result_cooccurrence_functions": [
+        15804
+      ],
+      "method_candidates": [
+        "get_auto_delivery_cleaning_fluid"
+      ]
+    },
+    {
+      "function_id": 5491,
+      "export_name": "getOfflineMapStatus",
+      "property_reference_function_count": 2,
+      "result_cooccurrence_functions": [
+        24276
+      ],
+      "method_candidates": [
+        "get_offline_map_status"
+      ]
+    },
+    {
+      "function_id": 5492,
+      "export_name": "getMopBackPWM",
+      "property_reference_function_count": 1,
+      "result_cooccurrence_functions": [
+        25560
+      ],
+      "method_candidates": [
+        "get_mop_reverse_pwm_values"
+      ]
+    },
+    {
+      "function_id": 5499,
+      "export_name": "getVoiceControlHistorySummary",
+      "property_reference_function_count": 1,
+      "result_cooccurrence_functions": [
+        32585
+      ],
+      "method_candidates": [
+        "get_voice_history_summary"
+      ]
+    },
+    {
+      "function_id": 5500,
+      "export_name": "getVoiceControlHistory",
+      "property_reference_function_count": 2,
+      "result_cooccurrence_functions": [
+        32580,
+        32585
+      ],
+      "method_candidates": [
+        "get_voice_history"
+      ]
+    },
+    {
+      "function_id": 5502,
+      "export_name": "getVoiceServiceSwitch",
+      "property_reference_function_count": 2,
+      "result_cooccurrence_functions": [
+        24629,
+        34299
+      ],
+      "method_candidates": [
+        "get_voice_service_switch"
+      ]
+    },
+    {
+      "function_id": 5514,
+      "export_name": "appGetProgram",
+      "property_reference_function_count": 3,
+      "result_cooccurrence_functions": [
+        32789,
+        32795
+      ],
+      "method_candidates": [
+        "app_get_program"
+      ]
+    },
+    {
+      "function_id": 5515,
+      "export_name": "appGetProgramRuntimeProgress",
+      "property_reference_function_count": 1,
+      "result_cooccurrence_functions": [],
+      "method_candidates": [
+        "app_get_program_runtime"
+      ]
+    },
+    {
+      "function_id": 5516,
+      "export_name": "appGetProgramSoundList",
+      "property_reference_function_count": 0,
+      "result_cooccurrence_functions": [],
+      "method_candidates": [
+        "app_get_program_soundlist"
+      ]
+    },
+    {
+      "function_id": 5517,
+      "export_name": "appGetProgramSummary",
+      "property_reference_function_count": 6,
+      "result_cooccurrence_functions": [
+        32837
+      ],
+      "method_candidates": [
+        "app_get_programs_summary"
+      ]
+    },
+    {
+      "function_id": 5533,
+      "export_name": "getAppRobotSetting",
+      "property_reference_function_count": 29,
+      "result_cooccurrence_functions": [
+        10595,
+        15793,
+        15812,
+        15816,
+        16764,
+        19747,
+        22948,
+        24045,
+        24490,
+        24497,
+        24515,
+        24518,
+        24524,
+        24531,
+        24626,
+        25545,
+        25557,
+        25560,
+        27199,
+        30931,
+        31679,
+        31682,
+        31685,
+        31688,
+        31786,
+        32127,
+        33461,
+        33555
+      ],
+      "method_candidates": [
+        "app_get_robot_setting"
+      ]
+    },
+    {
+      "function_id": 5534,
+      "export_name": "getAppRobotSettingArray",
+      "property_reference_function_count": 1,
+      "result_cooccurrence_functions": [
+        15808
+      ],
+      "method_candidates": [
+        "app_get_robot_setting_array"
+      ]
+    },
+    {
+      "function_id": 5535,
+      "export_name": "getAppRobotSettings",
+      "property_reference_function_count": 1,
+      "result_cooccurrence_functions": [],
+      "method_candidates": [
+        "app_get_robot_setting"
+      ]
+    },
+    {
+      "function_id": 5537,
+      "export_name": "getArmJointsData",
+      "property_reference_function_count": 0,
+      "result_cooccurrence_functions": [],
+      "method_candidates": [
+        "app_get_arm_joints_data"
+      ]
+    },
+    {
+      "function_id": 5538,
+      "export_name": "getBasicInfoBatch",
+      "property_reference_function_count": 4,
+      "result_cooccurrence_functions": [
+        6052,
+        10456,
+        15775,
+        16778
+      ],
+      "method_candidates": [
+        "app_get_basic_info"
+      ]
+    },
+    {
+      "function_id": 5539,
+      "export_name": "getCleanTimerLineDetail",
+      "property_reference_function_count": 2,
+      "result_cooccurrence_functions": [
+        17502,
+        31107
+      ],
+      "method_candidates": [
+        "get_clean_detail"
+      ]
+    },
+    {
+      "function_id": 5540,
+      "export_name": "getCornerMopStrechOut",
+      "property_reference_function_count": 1,
+      "result_cooccurrence_functions": [
+        24509
+      ],
+      "method_candidates": [
+        "get_stretch_tag_status"
+      ]
+    },
+    {
+      "function_id": 5541,
+      "export_name": "getDirtyObjDetect",
+      "property_reference_function_count": 1,
+      "result_cooccurrence_functions": [
+        24503
+      ],
+      "method_candidates": [
+        "get_dirty_object_detect_status"
+      ]
+    },
+    {
+      "function_id": 5542,
+      "export_name": "getGapDeepCleanStatus",
+      "property_reference_function_count": 2,
+      "result_cooccurrence_functions": [
+        24490,
+        24506
+      ],
+      "method_candidates": [
+        "get_gap_deep_clean_status"
+      ]
+    },
+    {
+      "function_id": 5544,
+      "export_name": "getMultiDndTimer",
+      "property_reference_function_count": 3,
+      "result_cooccurrence_functions": [
+        30612,
+        34280
+      ],
+      "method_candidates": [
+        "get_multi_dnd_timer"
+      ]
+    },
+    {
+      "function_id": 5545,
+      "export_name": "getOptimizeBatteryStatus",
+      "property_reference_function_count": 2,
+      "result_cooccurrence_functions": [
+        24273
+      ],
+      "method_candidates": [
+        "get_optimize_battery_status"
+      ]
+    },
+    {
+      "function_id": 5546,
+      "export_name": "getParticulaStatus",
+      "property_reference_function_count": 1,
+      "result_cooccurrence_functions": [
+        8458
+      ],
+      "method_candidates": [
+        "get_particular_status"
+      ]
+    },
+    {
+      "function_id": 5547,
+      "export_name": "getPetSuppliesDeepClean",
+      "property_reference_function_count": 1,
+      "result_cooccurrence_functions": [
+        24512
+      ],
+      "method_candidates": [
+        "get_pet_supplies_deep_clean_status"
+      ]
+    },
+    {
+      "function_id": 5548,
+      "export_name": "getRTCleanTimerLineDetail",
+      "property_reference_function_count": 1,
+      "result_cooccurrence_functions": [
+        17502
+      ],
+      "method_candidates": [
+        "get_rt_clean_detail"
+      ]
+    },
+    {
+      "function_id": 5549,
+      "export_name": "getRightBrushStrechOut",
+      "property_reference_function_count": 1,
+      "result_cooccurrence_functions": [
+        24500
+      ],
+      "method_candidates": [
+        "get_right_brush_stretch_status"
+      ]
+    },
+    {
+      "function_id": 5550,
+      "export_name": "getSegmentCleaningModes",
+      "property_reference_function_count": 4,
+      "result_cooccurrence_functions": [
+        10562
+      ],
+      "method_candidates": [
+        "app_get_segment_clean_subdivision"
+      ]
+    },
+    {
+      "function_id": 5551,
+      "export_name": "getTidyUpRecord",
+      "property_reference_function_count": 2,
+      "result_cooccurrence_functions": [
+        16742
+      ],
+      "method_candidates": [
+        "app_tidy_up_record_detail"
+      ]
+    },
+    {
+      "function_id": 5552,
+      "export_name": "getTidyUpSummary",
+      "property_reference_function_count": 2,
+      "result_cooccurrence_functions": [
+        16745,
+        16751
+      ],
+      "method_candidates": [
+        "app_tidy_up_record_summary"
+      ]
+    },
+    {
+      "function_id": 5553,
+      "export_name": "getTidyUpZones",
+      "property_reference_function_count": 0,
+      "result_cooccurrence_functions": [],
+      "method_candidates": [
+        "app_get_tidy_up_zones"
+      ]
+    },
+    {
+      "function_id": 5554,
+      "export_name": "getTofStatus",
+      "property_reference_function_count": 1,
+      "result_cooccurrence_functions": [
+        25554
+      ],
+      "method_candidates": [
+        "get_debug_voxel_map"
+      ]
+    },
+    {
+      "function_id": 5555,
+      "export_name": "getTypeIdentifyDes",
+      "property_reference_function_count": 5,
+      "result_cooccurrence_functions": [
+        18080,
+        26415,
+        32195
+      ],
+      "method_candidates": [
+        "get_type_identify_description"
+      ]
+    },
+    {
+      "function_id": 5556,
+      "export_name": "getVCTestEnableWakeup",
+      "property_reference_function_count": 1,
+      "result_cooccurrence_functions": [],
+      "method_candidates": [
+        "test_get_enable_wakeup"
+      ]
+    },
+    {
+      "function_id": 5557,
+      "export_name": "getVCTestMoveInPlace",
+      "property_reference_function_count": 1,
+      "result_cooccurrence_functions": [],
+      "method_candidates": [
+        "test_get_move_in_place"
+      ]
+    },
+    {
+      "function_id": 5558,
+      "export_name": "getVCTestVoiceKeepSeconds",
+      "property_reference_function_count": 1,
+      "result_cooccurrence_functions": [],
+      "method_candidates": [
+        "test_get_voice_keep_seconds"
+      ]
+    },
+    {
+      "function_id": 5559,
+      "export_name": "getVCTestVoiceList",
+      "property_reference_function_count": 1,
+      "result_cooccurrence_functions": [],
+      "method_candidates": [
+        "test_get_voice_list"
+      ]
+    },
+    {
+      "function_id": 5560,
+      "export_name": "getVoiceControlLedStatus",
+      "property_reference_function_count": 2,
+      "result_cooccurrence_functions": [
+        24331
+      ],
+      "method_candidates": [
+        "get_ap_mic_led_status"
+      ]
+    },
+    {
+      "function_id": 5561,
+      "export_name": "getWashTowelTemperature",
+      "property_reference_function_count": 1,
+      "result_cooccurrence_functions": [
+        15782
+      ],
+      "method_candidates": [
+        "get_wash_water_temperature"
+      ]
+    },
+    {
+      "function_id": 5562,
+      "export_name": "getWaterLeakCheckEnabled",
+      "property_reference_function_count": 1,
+      "result_cooccurrence_functions": [
+        25327
+      ],
+      "method_candidates": [
+        "get_handle_leak_water_status"
+      ]
+    },
+    {
+      "function_id": 5563,
+      "export_name": "getZoneCleaningModes",
+      "property_reference_function_count": 3,
+      "result_cooccurrence_functions": [
+        10566
+      ],
+      "method_candidates": [
+        "app_get_zoned_clean_subdivision"
+      ]
+    }
+  ],
+  "method_coverage": {
+    "app_get_arm_joints_data": {
+      "wrapper_functions": [
+        5537
+      ],
+      "coverage": "wrapper_only_or_other_consumer",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "app_get_basic_info": {
+      "wrapper_functions": [
+        5538
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": true,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "app_get_carpet_deep_clean_status": {
+      "wrapper_functions": [
+        5481
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": true,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "app_get_clean_estimate_info": {
+      "wrapper_functions": [
+        5475
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": true,
+      "new_trace": true,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "app_get_dryer_setting": {
+      "wrapper_functions": [
+        5468
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": true,
+      "new_trace": true,
+      "gate_trace": true,
+      "hardware_verified": false
+    },
+    "app_get_init_status": {
+      "wrapper_functions": [
+        5324
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": true,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "app_get_locale": {
+      "wrapper_functions": [
+        5303
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "app_get_program": {
+      "wrapper_functions": [
+        5514
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "app_get_program_runtime": {
+      "wrapper_functions": [
+        5515
+      ],
+      "coverage": "wrapper_only_or_other_consumer",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "app_get_program_soundlist": {
+      "wrapper_functions": [
+        5516
+      ],
+      "coverage": "wrapper_only_or_other_consumer",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "app_get_programs_summary": {
+      "wrapper_functions": [
+        5517
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "app_get_robot_setting": {
+      "wrapper_functions": [
+        5533,
+        5535
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": true,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "app_get_robot_setting_array": {
+      "wrapper_functions": [
+        5534
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": true,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "app_get_segment_clean_subdivision": {
+      "wrapper_functions": [
+        5550
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": true,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "app_get_status": {
+      "wrapper_functions": [
+        5275
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "app_get_tidy_up_map": {
+      "wrapper_functions": [],
+      "coverage": "no_match_in_this_sweep",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "app_get_tidy_up_zones": {
+      "wrapper_functions": [
+        5553
+      ],
+      "coverage": "wrapper_only_or_other_consumer",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "app_get_wifi_list": {
+      "wrapper_functions": [
+        5482
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "app_get_zoned_clean_subdivision": {
+      "wrapper_functions": [
+        5563
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": true,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "app_tidy_up_record_detail": {
+      "wrapper_functions": [
+        5551
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "app_tidy_up_record_summary": {
+      "wrapper_functions": [
+        5552
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_ap_mic_led_status": {
+      "wrapper_functions": [
+        5560
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": true,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_auto_delivery_cleaning_fluid": {
+      "wrapper_functions": [
+        5488
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": true,
+      "gate_trace": true,
+      "hardware_verified": false
+    },
+    "get_camera_status": {
+      "wrapper_functions": [
+        5341
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_carpet_clean_mode": {
+      "wrapper_functions": [
+        5388
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_carpet_mode": {
+      "wrapper_functions": [
+        5298
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_child_lock_status": {
+      "wrapper_functions": [
+        5386
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_clean_detail": {
+      "wrapper_functions": [
+        5539
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": true,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_clean_follow_ground_material_status": {
+      "wrapper_functions": [
+        5425
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": true,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_clean_motor_mode": {
+      "wrapper_functions": [
+        5409
+      ],
+      "coverage": "wrapper_only_or_other_consumer",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_clean_record": {
+      "wrapper_functions": [
+        5315,
+        5316
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": true,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_clean_record_map": {
+      "wrapper_functions": [],
+      "coverage": "no_match_in_this_sweep",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_clean_record_map_v2": {
+      "wrapper_functions": [],
+      "coverage": "no_match_in_this_sweep",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_clean_sequence": {
+      "wrapper_functions": [
+        5363
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_clean_summary": {
+      "wrapper_functions": [
+        5314
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": true,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_collision_avoid_status": {
+      "wrapper_functions": [
+        5427
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": true,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_consumable": {
+      "wrapper_functions": [
+        5312
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_current_sound": {
+      "wrapper_functions": [
+        5294
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_custom_mode": {
+      "wrapper_functions": [
+        5291
+      ],
+      "coverage": "wrapper_only_or_other_consumer",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_customize_clean_mode": {
+      "wrapper_functions": [
+        5336
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_debug_voxel_map": {
+      "wrapper_functions": [
+        5554
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": true,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_device_ice": {
+      "wrapper_functions": [
+        5378
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_device_sdp": {
+      "wrapper_functions": [
+        5377
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_dirty_object_detect_status": {
+      "wrapper_functions": [
+        5541
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": true,
+      "new_trace": true,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_dnd_timer": {
+      "wrapper_functions": [
+        5321
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_dock_info": {
+      "wrapper_functions": [
+        5484
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": true,
+      "new_trace": true,
+      "gate_trace": true,
+      "hardware_verified": false
+    },
+    "get_dust_collection_mode": {
+      "wrapper_functions": [
+        5431
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": true,
+      "new_trace": true,
+      "gate_trace": true,
+      "hardware_verified": false
+    },
+    "get_dust_collection_switch_status": {
+      "wrapper_functions": [
+        5415
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": true,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_dynamic_data": {
+      "wrapper_functions": [
+        5487
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": true,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_dynamic_map_diff": {
+      "wrapper_functions": [
+        5486
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": true,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_fan_motor_work_timeout": {
+      "wrapper_functions": [
+        5421
+      ],
+      "coverage": "wrapper_only_or_other_consumer",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_flow_led_status": {
+      "wrapper_functions": [
+        5429
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": true,
+      "new_trace": true,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_fresh_map": {
+      "wrapper_functions": [],
+      "coverage": "no_match_in_this_sweep",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_fw_features": {
+      "wrapper_functions": [
+        5322
+      ],
+      "coverage": "wrapper_only_or_other_consumer",
+      "previous_trace": true,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_gap_deep_clean_status": {
+      "wrapper_functions": [
+        5542
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": true,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_handle_leak_water_status": {
+      "wrapper_functions": [
+        5562
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": true,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_homesec_connect_status": {
+      "wrapper_functions": [
+        5381
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": true,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_identify_furniture_status": {
+      "wrapper_functions": [
+        5358
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_identify_ground_material_status": {
+      "wrapper_functions": [
+        5355
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_led_status": {
+      "wrapper_functions": [
+        5328
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_log_upload_status": {
+      "wrapper_functions": [],
+      "coverage": "no_match_in_this_sweep",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_map": {
+      "wrapper_functions": [],
+      "coverage": "no_match_in_this_sweep",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_map_beautification_status": {
+      "wrapper_functions": [
+        5417
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": true,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_map_status": {
+      "wrapper_functions": [
+        5276
+      ],
+      "coverage": "wrapper_only_or_other_consumer",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_map_v1": {
+      "wrapper_functions": [],
+      "coverage": "no_match_in_this_sweep",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_map_v2": {
+      "wrapper_functions": [],
+      "coverage": "no_match_in_this_sweep",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_mop_motor_status": {
+      "wrapper_functions": [
+        5423
+      ],
+      "coverage": "wrapper_only_or_other_consumer",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_mop_reverse_pwm_values": {
+      "wrapper_functions": [
+        5492
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_mop_template_params_by_id": {
+      "wrapper_functions": [
+        5452
+      ],
+      "coverage": "wrapper_only_or_other_consumer",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_mop_template_params_summary": {
+      "wrapper_functions": [
+        5451
+      ],
+      "coverage": "wrapper_only_or_other_consumer",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_multi_dnd_timer": {
+      "wrapper_functions": [
+        5544
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_multi_map": {
+      "wrapper_functions": [],
+      "coverage": "no_match_in_this_sweep",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_multi_maps_list": {
+      "wrapper_functions": [
+        5346
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_network_info": {
+      "wrapper_functions": [
+        5313
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_offline_map_status": {
+      "wrapper_functions": [
+        5491
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": true,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_optimize_battery_status": {
+      "wrapper_functions": [
+        5545
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": true,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_particular_status": {
+      "wrapper_functions": [
+        5546
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": true,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_persist_map": {
+      "wrapper_functions": [],
+      "coverage": "no_match_in_this_sweep",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_pet_supplies_deep_clean_status": {
+      "wrapper_functions": [
+        5547
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": true,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_prop": {
+      "wrapper_functions": [
+        5275
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_random_pkey": {
+      "wrapper_functions": [
+        5390
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_recover_map": {
+      "wrapper_functions": [
+        5399
+      ],
+      "coverage": "wrapper_only_or_other_consumer",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_recover_maps": {
+      "wrapper_functions": [
+        5403
+      ],
+      "coverage": "wrapper_only_or_other_consumer",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_right_brush_stretch_status": {
+      "wrapper_functions": [
+        5549
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": true,
+      "new_trace": true,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_room_mapping": {
+      "wrapper_functions": [
+        5345
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_rt_clean_detail": {
+      "wrapper_functions": [
+        5548
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": true,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_scenes_valid_tids": {
+      "wrapper_functions": [
+        5446
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_segment_status": {
+      "wrapper_functions": [
+        5278
+      ],
+      "coverage": "wrapper_only_or_other_consumer",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_serial_number": {
+      "wrapper_functions": [
+        5332
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_server_timer": {
+      "wrapper_functions": [
+        5304
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_smart_wash_params": {
+      "wrapper_functions": [
+        5448
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": true,
+      "new_trace": true,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_sound_progress": {
+      "wrapper_functions": [
+        5296
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_sound_volume": {
+      "wrapper_functions": [
+        5329
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_status": {
+      "wrapper_functions": [
+        5275
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": true,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_stretch_tag_status": {
+      "wrapper_functions": [
+        5540
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": true,
+      "new_trace": true,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_testid": {
+      "wrapper_functions": [
+        5361
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_timer": {
+      "wrapper_functions": [
+        5310
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_timer_detail": {
+      "wrapper_functions": [
+        5344
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_timer_summary": {
+      "wrapper_functions": [
+        5343
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_timezone": {
+      "wrapper_functions": [
+        5299
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_turn_server": {
+      "wrapper_functions": [
+        5373
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_type_identify_description": {
+      "wrapper_functions": [
+        5555
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": true,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_valley_electricity_timer": {
+      "wrapper_functions": [
+        5465
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_voice_history": {
+      "wrapper_functions": [
+        5500
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_voice_history_summary": {
+      "wrapper_functions": [
+        5499
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_voice_service_switch": {
+      "wrapper_functions": [
+        5502
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_wash_debug_params": {
+      "wrapper_functions": [
+        5432
+      ],
+      "coverage": "wrapper_only_or_other_consumer",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_wash_towel_mode": {
+      "wrapper_functions": [
+        5450
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": true,
+      "new_trace": true,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_wash_towel_params": {
+      "wrapper_functions": [
+        5440
+      ],
+      "coverage": "wrapper_only_or_other_consumer",
+      "previous_trace": true,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "get_wash_water_temperature": {
+      "wrapper_functions": [
+        5561
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": true,
+      "new_trace": true,
+      "gate_trace": true,
+      "hardware_verified": false
+    },
+    "get_water_box_custom_mode": {
+      "wrapper_functions": [
+        5333
+      ],
+      "coverage": "wrapper_only_or_other_consumer",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "test_get_enable_wakeup": {
+      "wrapper_functions": [
+        5556
+      ],
+      "coverage": "wrapper_only_or_other_consumer",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "test_get_move_in_place": {
+      "wrapper_functions": [
+        5557
+      ],
+      "coverage": "wrapper_only_or_other_consumer",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "test_get_voice_keep_seconds": {
+      "wrapper_functions": [
+        5558
+      ],
+      "coverage": "wrapper_only_or_other_consumer",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "test_get_voice_list": {
+      "wrapper_functions": [
+        5559
+      ],
+      "coverage": "wrapper_only_or_other_consumer",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "user.app_get_map": {
+      "wrapper_functions": [],
+      "coverage": "no_match_in_this_sweep",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "user.get_carpet_mode": {
+      "wrapper_functions": [
+        5298
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "user.get_clean_record": {
+      "wrapper_functions": [
+        5315,
+        5316
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "user.get_clean_record_map": {
+      "wrapper_functions": [],
+      "coverage": "no_match_in_this_sweep",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "user.get_clean_record_map_v2": {
+      "wrapper_functions": [],
+      "coverage": "no_match_in_this_sweep",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "user.get_clean_summary": {
+      "wrapper_functions": [
+        5314
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "user.get_consumable": {
+      "wrapper_functions": [
+        5312
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "user.get_current_sound": {
+      "wrapper_functions": [
+        5294
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "user.get_custom_mode": {
+      "wrapper_functions": [
+        5291
+      ],
+      "coverage": "wrapper_only_or_other_consumer",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "user.get_dnd_timer": {
+      "wrapper_functions": [
+        5321
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "user.get_log_upload_status": {
+      "wrapper_functions": [],
+      "coverage": "no_match_in_this_sweep",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "user.get_map_v1": {
+      "wrapper_functions": [],
+      "coverage": "no_match_in_this_sweep",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "user.get_map_v2": {
+      "wrapper_functions": [],
+      "coverage": "no_match_in_this_sweep",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "user.get_prop": {
+      "wrapper_functions": [
+        5275
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "user.get_serial_number": {
+      "wrapper_functions": [
+        5332
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "user.get_sound_progress": {
+      "wrapper_functions": [
+        5296
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "user.get_sound_volume": {
+      "wrapper_functions": [
+        5329
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "user.get_timer": {
+      "wrapper_functions": [
+        5310
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    },
+    "user.get_timezone": {
+      "wrapper_functions": [
+        5299
+      ],
+      "coverage": "result_cooccurrence_candidate",
+      "previous_trace": false,
+      "new_trace": false,
+      "gate_trace": false,
+      "hardware_verified": false
+    }
+  },
+  "traces": {
+    "get_debug_voxel_map": {
+      "wrapper_function": 5554,
+      "consumer_functions": [
+        25554
+      ],
+      "parameter_shape": "[]",
+      "response_paths": [
+        "result.status"
+      ],
+      "interpretation": "Copied to tofStatus (25554:99–133). No voxel geometry or point-cloud response is demonstrated. Debug status, not an established safe getter.",
+      "evidence": "static consumer trace",
+      "hardware_verified": false
+    },
+    "get_rt_clean_detail": {
+      "wrapper_function": 5548,
+      "consumer_functions": [
+        17502
+      ],
+      "parameter_shape": "argument object",
+      "response_paths": [
+        "result.more",
+        "result.events"
+      ],
+      "interpretation": "App constructs type=0 and from based on respFrom/respNum, with backToFront override; historical branch separate. Event item schema and pagination units untraced.",
+      "evidence": "static consumer trace",
+      "hardware_verified": false
+    },
+    "get_clean_detail": {
+      "wrapper_function": 5539,
+      "consumer_functions": [
+        17502,
+        31107
+      ],
+      "parameter_shape": "argument object",
+      "response_paths": [
+        "result.events",
+        "result.more"
+      ],
+      "interpretation": "Historical consumer creates begin from startTime, type=0, id=0, from offset; sorts events. In 31107 response also references begin/from/num; nesting requires further trace.",
+      "evidence": "static consumer trace",
+      "hardware_verified": false
+    },
+    "get_type_identify_description": {
+      "wrapper_function": 5555,
+      "consumer_functions": [
+        26415
+      ],
+      "parameter_shape": "argument object",
+      "response_paths": [
+        "result.data",
+        "result.more",
+        "result.version"
+      ],
+      "interpretation": "Consumer accumulates pages and tracks version/from (26415:163–576). Data entries and version semantics unresolved; may contain user-specific text.",
+      "evidence": "static consumer trace",
+      "hardware_verified": false
+    },
+    "get_dust_collection_switch_status": {
+      "wrapper_function": 5415,
+      "consumer_functions": [
+        15797
+      ],
+      "parameter_shape": "[]",
+      "response_paths": [
+        "result.status"
+      ],
+      "interpretation": "Cached dustStatus; validation includes numeric checks; polarity not established.",
+      "evidence": "static consumer trace",
+      "hardware_verified": false
+    },
+    "get_auto_delivery_cleaning_fluid": {
+      "wrapper_function": 5488,
+      "consumer_functions": [
+        15804
+      ],
+      "parameter_shape": "{}",
+      "response_paths": [
+        "result.status"
+      ],
+      "interpretation": "Numeric status cached as fluidStatus; not remaining detergent quantity.",
+      "evidence": "static consumer trace",
+      "hardware_verified": false
+    },
+    "get_collision_avoid_status": {
+      "wrapper_function": 5427,
+      "consumer_functions": [
+        24010,
+        32121
+      ],
+      "parameter_shape": "[]",
+      "response_paths": [
+        "result.status"
+      ],
+      "interpretation": "UI mode and switch derived from same value, switch compares to 1; missing numeric mode may default to AvoidModeNormal; never use UI default as observed safety state.",
+      "evidence": "static consumer trace",
+      "hardware_verified": false
+    },
+    "get_optimize_battery_status": {
+      "wrapper_function": 5545,
+      "consumer_functions": [
+        24273
+      ],
+      "parameter_shape": "{}",
+      "response_paths": [
+        "result.status"
+      ],
+      "interpretation": "App sets optimizeBatteryEnabled using comparison to 1 (103–120). Configuration, not battery health.",
+      "evidence": "static consumer trace",
+      "hardware_verified": false
+    },
+    "get_gap_deep_clean_status": {
+      "wrapper_function": 5542,
+      "consumer_functions": [
+        24506
+      ],
+      "parameter_shape": "{}",
+      "response_paths": [
+        "result.status"
+      ],
+      "interpretation": "App compares to 1 for gapDeepCleanEnabled (135–164).",
+      "evidence": "static consumer trace",
+      "hardware_verified": false
+    },
+    "get_handle_leak_water_status": {
+      "wrapper_function": 5562,
+      "consumer_functions": [
+        25327
+      ],
+      "parameter_shape": "{}",
+      "response_paths": [
+        "result.status"
+      ],
+      "interpretation": "App compares to 1 for waterLeakEnabled (43–60). This indicates enabled setting, not a detected leak.",
+      "evidence": "static consumer trace",
+      "hardware_verified": false
+    },
+    "get_wash_towel_mode": {
+      "wrapper_function": 5450,
+      "consumer_functions": [
+        15778
+      ],
+      "parameter_shape": "{}",
+      "response_paths": [
+        "result.wash_mode"
+      ],
+      "interpretation": "Cached mode field. Do not equate with live wash phase.",
+      "evidence": "static consumer trace",
+      "hardware_verified": false
+    },
+    "get_wash_water_temperature": {
+      "wrapper_function": 5561,
+      "consumer_functions": [
+        15782
+      ],
+      "parameter_shape": "{}",
+      "response_paths": [
+        "result.wash_water_temperature"
+      ],
+      "interpretation": "Temperature setting field, not a measured water temperature; units/enum binding unverified.",
+      "evidence": "static consumer trace",
+      "hardware_verified": false
+    },
+    "get_dust_collection_mode": {
+      "wrapper_function": 5431,
+      "consumer_functions": [
+        15789
+      ],
+      "parameter_shape": "[]",
+      "response_paths": [
+        "result.mode"
+      ],
+      "interpretation": "Mode value cached; not proof of current dust-collection operation.",
+      "evidence": "static consumer trace",
+      "hardware_verified": false
+    },
+    "get_smart_wash_params": {
+      "wrapper_function": 5448,
+      "consumer_functions": [
+        15786
+      ],
+      "parameter_shape": "{}",
+      "response_paths": [
+        "result.smart_wash",
+        "result.wash_interval"
+      ],
+      "interpretation": "Cache and app conversion into backWashMode/washInterval; interval units not established.",
+      "evidence": "static consumer trace",
+      "hardware_verified": false
+    },
+    "get_dirty_object_detect_status": {
+      "wrapper_function": 5541,
+      "consumer_functions": [
+        24503
+      ],
+      "parameter_shape": "{}",
+      "response_paths": [
+        "result.status"
+      ],
+      "interpretation": "App switch dirtyDetectSwitch; setting rather than live detection.",
+      "evidence": "static consumer trace",
+      "hardware_verified": false
+    },
+    "get_pet_supplies_deep_clean_status": {
+      "wrapper_function": 5547,
+      "consumer_functions": [
+        24512
+      ],
+      "parameter_shape": "untraced",
+      "response_paths": [
+        "result.status"
+      ],
+      "interpretation": "Consumer populates petDeepClean and associated UI props; not a detected pet object.",
+      "evidence": "static consumer trace",
+      "hardware_verified": false
+    },
+    "get_clean_follow_ground_material_status": {
+      "wrapper_function": 5425,
+      "consumer_functions": [
+        24494
+      ],
+      "parameter_shape": "untraced",
+      "response_paths": [
+        "result.status"
+      ],
+      "interpretation": "App updates floorDirectionSwitch and floor direction tip.",
+      "evidence": "static consumer trace",
+      "hardware_verified": false
+    },
+    "get_flow_led_status": {
+      "wrapper_function": 5429,
+      "consumer_functions": [
+        24328
+      ],
+      "parameter_shape": "[]",
+      "response_paths": [
+        "result.status"
+      ],
+      "interpretation": "App updates flowLedStatusSwitch.",
+      "evidence": "static consumer trace",
+      "hardware_verified": false
+    },
+    "get_ap_mic_led_status": {
+      "wrapper_function": 5560,
+      "consumer_functions": [
+        24331
+      ],
+      "parameter_shape": "untraced",
+      "response_paths": [
+        "result.status"
+      ],
+      "interpretation": "App updates voiceControlLedStatus; do not infer microphone recording from LED setting.",
+      "evidence": "static consumer trace",
+      "hardware_verified": false
+    },
+    "get_map_beautification_status": {
+      "wrapper_function": 5417,
+      "consumer_functions": [
+        25551
+      ],
+      "parameter_shape": "untraced",
+      "response_paths": [
+        "result.status"
+      ],
+      "interpretation": "App bitwise extraction: partition 0, carpet 1, mop floor 2, liberating 3, wash path 4, ToF obstacle map 8, segment connection 11, paths 12.",
+      "evidence": "static consumer trace",
+      "hardware_verified": false
+    },
+    "get_offline_map_status": {
+      "wrapper_function": 5491,
+      "consumer_functions": [
+        24276
+      ],
+      "parameter_shape": "untraced",
+      "response_paths": [
+        "result.common_switch_status"
+      ],
+      "interpretation": "Bit 0 used for offline map enabled. Not evidence of privacy policy or cloud isolation.",
+      "evidence": "static consumer trace",
+      "hardware_verified": false
+    },
+    "app_get_dryer_setting": {
+      "wrapper_function": 5468,
+      "consumer_functions": [
+        15801
+      ],
+      "parameter_shape": "[]",
+      "response_paths": [
+        "result"
+      ],
+      "interpretation": "Raw object cached and converted to dryTime; raw fields and units still unresolved.",
+      "evidence": "static consumer trace",
+      "hardware_verified": false
+    },
+    "app_get_clean_estimate_info": {
+      "wrapper_function": 5475,
+      "consumer_functions": [
+        25944,
+        25938,
+        25939
+      ],
+      "parameter_shape": "{}",
+      "response_paths": [
+        "result.clean_estimate"
+      ],
+      "interpretation": "Nine fields previously documented in v0.5; dedicated page sets 5000 ms interval (25938:48–67) plus immediate retrieval. This is app-page behaviour, not recommended polling cadence.",
+      "evidence": "static consumer trace",
+      "hardware_verified": false
+    },
+    "get_dock_info": {
+      "wrapper_function": 5484,
+      "consumer_functions": [
+        6061
+      ],
+      "parameter_shape": "{}",
+      "response_paths": [
+        "result"
+      ],
+      "interpretation": "Consumer gated by Dock.supportGetDockInfo and cached as dockInfo; component schema untraced.",
+      "evidence": "static consumer trace",
+      "hardware_verified": false
+    },
+    "get_right_brush_stretch_status": {
+      "wrapper_function": 5549,
+      "consumer_functions": [
+        24500
+      ],
+      "parameter_shape": "{}",
+      "response_paths": [
+        "result.status"
+      ],
+      "interpretation": "Compares to 1; configuration not physical position.",
+      "evidence": "static consumer trace",
+      "hardware_verified": false
+    },
+    "get_stretch_tag_status": {
+      "wrapper_function": 5540,
+      "consumer_functions": [
+        24509
+      ],
+      "parameter_shape": "{}",
+      "response_paths": [
+        "result.status"
+      ],
+      "interpretation": "Compares to 1; configuration not physical position.",
+      "evidence": "static consumer trace",
+      "hardware_verified": false
+    }
+  },
+  "capability_gates": {
+    "get_dock_info": {
+      "function": 6061,
+      "predicate": "Dock.supportGetDockInfo"
+    },
+    "get_dust_collection_mode": {
+      "function": 15883,
+      "predicate": "FM.isDustCollectionSettingSupported",
+      "note": "Conditional inclusion in dock batch"
+    },
+    "get_auto_delivery_cleaning_fluid": {
+      "function": 15883,
+      "predicate": "shouldLoadAutoDeliveryCleanFluid",
+      "detail_function": 15886,
+      "note": "Checks robot detergent support, dock fluid features and cached module/status; exact expression not simplified."
+    },
+    "get_wash_water_temperature": {
+      "function": 15883,
+      "predicate": "FM.isHotWashTowelSupported",
+      "note": "Conditional inclusion in dock batch"
+    },
+    "app_get_dryer_setting": {
+      "function": 15883,
+      "predicate": "FM.isSupportedDrying OR Dock.isCollectWashDry",
+      "note": "Conditional inclusion in dock batch, not a universal firmware constraint."
+    }
+  },
+  "bitfields": {
+    "map_beautification_status": {
+      "consumer_function": 25551,
+      "field": "result.status",
+      "bits": {
+        "0": "partitionMapSwitch",
+        "1": "carpetSwitch",
+        "2": "mopFloorSwitch",
+        "3": "liberatingSwitch",
+        "4": "washPathSwitch",
+        "8": "tofObsMapSwitch",
+        "11": "segmentConSwitch",
+        "12": "pathsSwitch"
+      }
+    },
+    "offline_map_status": {
+      "consumer_function": 24276,
+      "field": "result.common_switch_status",
+      "bits": {
+        "0": "isOfflineMapEnabled"
+      }
+    }
+  },
+  "limitations": [
+    "No runtime execution, no automatic probing. Lexical read candidates may be sensitive or have side effects; not an allowlist.",
+    "Response paths are partial app-consumer observations, not full transport schemas. Settings differ from measured hardware state."
+  ]
+}

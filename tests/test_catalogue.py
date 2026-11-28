@@ -89,3 +89,22 @@ class Tests(unittest.TestCase):
         self.assertFalse(any(m["hardware_verified"] for m in d["methods"].values()))
         self.assertEqual(d["tables"]["default"]["AppCharge"],"app_charge")
         self.assertEqual(d["tables"]["alternate"]["AppCharge"],"user.app_home")
+
+    def test_read_consumer_ledger(self):
+        import json
+        import xml.etree.ElementTree as ET
+        from pathlib import Path
+        root=Path(__file__).resolve().parents[1]
+        base=json.loads((root/"catalogues/a144-rpc-v0.5.json").read_text())
+        d=json.loads((root/"catalogues/a144-read-consumers-v0.6.json").read_text())
+        self.assertEqual(set(d["method_coverage"]),{k for k,v in base["methods"].items() if v["classification"]=="read_candidate"})
+        self.assertEqual(len(d["method_coverage"]),134)
+        self.assertEqual(len(d["wrappers"]),105)
+        self.assertEqual(sum(bool(v["wrapper_functions"]) for v in d["method_coverage"].values()),118)
+        self.assertEqual(len(d["traces"]),26)
+        self.assertEqual(len(d["capability_gates"]),5)
+        self.assertEqual(d["traces"]["get_debug_voxel_map"]["response_paths"],["result.status"])
+        self.assertEqual(d["bitfields"]["map_beautification_status"]["bits"]["8"],"tofObsMapSwitch")
+        self.assertFalse(any(v["hardware_verified"] for v in d["method_coverage"].values()))
+        for name in ("map-beautification-status","offline-map-status","clean-timeline"):
+            ET.parse(root/"diagrams/a144"/(name+".svg"))

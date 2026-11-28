@@ -20,3 +20,7 @@
 
 - [x] Initial central RPC wrapper/module inventory, two naming tables and selected read-oriented parameter/response traces
 - [ ] Trace remaining direct and symbolic wrappers, dynamic/native paths, model-specific predicates and read-only field units
+
+- [x] First property-reference sweep across 134 read-oriented method candidates
+- [x] Selected cleaning, dock, object-description, map setting and debug response traces
+- [ ] Review remaining candidate callers and indirect references, exact event item structures and raw units

@@ -34,3 +34,7 @@ Generic capability hex encoding is statically resolved (function 5803); the comp
 ## v0.5 RPC sweep
 
 Central RPC module and default/alternate method tables located. 388 distinct names indexed, including 242 direct candidates; 27 selected parameter shapes traced (one is a selector rather than direct call). Remaining data flow, response schemas, safety and capability checks, dynamic/native methods and firmware acceptance are open. See [RPC dictionary](rpc-dictionary.md). No runtime requests.
+
+## v0.6 read-consumer sweep
+
+134 lexical read candidates indexed; 118 matched to 105 wrapper names, 95 have result co-occurrence hints. 26 selected response consumers inspected, five UI/batch gates traced. Remaining candidates need register/data-flow review; name matching is not a call graph. Three unresolved function headers remain. See [read consumers](read-consumers.md). No runtime testing.

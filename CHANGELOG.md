@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.6.0 — 2026-11-28
+
+Read-oriented coverage ledger: 134 names, 118 matched to 105 wrapper names, 95 with result-property co-occurrence. 26 selected response traces including revisits, five capability gates, three original diagrams. Voxel debug getter observed as a status switch, not established point cloud data. Static only.
+
 ## 0.5.0 — 2026-11-28
 
 Initial RPC dictionary: 102 default and 57 alternate symbolic entries, 242 direct literal candidates, 388 distinct names after deduplication. 27 selected app parameter traces; partial response consumers including nine cleaning-estimate fields. Original call-chain and response diagrams. Static only, no robot execution or compatibility claims.
