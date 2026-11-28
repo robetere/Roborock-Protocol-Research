@@ -54,3 +54,7 @@ All three previously unresolved headers are now resolved using the corrected ext
 ## v0.10 enumeration inventory
 
 2,438 literal candidates indexed locally using the published scanner: 1,615 integer and 823 string objects. 16 immediate-switch sites. 17 additional named tables published. Layout/animation buckets are heuristics, not final exclusions. Dynamic assignments, mixed-value objects, branch target analysis and manual dispositions remain outstanding. See [enumeration inventory](enum-inventory.md).
+
+## v0.10.1 expanded inventory
+
+9,820 object candidates, 2,934 buffered arrays and 18,139 adjacent literal/write pairs (overlapping site categories). All 16 immediate-switch tables structurally validated (391 entries plus defaults). Ten additional literal tables documented. Per-candidate dispositions, switch semantics, full control flow and independent reproduction remain open. See [extended inventory](enum-extended.md).

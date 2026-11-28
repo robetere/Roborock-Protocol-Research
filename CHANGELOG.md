@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.10.1 — 2026-11-28
+
+Extended literal inventory (9,820 object sites, 2,934 array sites, 18,139 adjacent write candidates), 391 immediate-switch entries validated against instruction boundaries, ten additional display/UI tables. Not an exhaustive semantic review.
+
 ## 0.10.0 — 2026-11-28
 
 Reproducible inventory of 1,615 integer and 823 string buffered objects, 16 immediate-switch sites, prioritisation categories and 17 selected additional named tables. Candidate review and dynamic enum extraction remain open. No runtime testing.

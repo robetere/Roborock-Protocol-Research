@@ -59,3 +59,6 @@ No backlog item is approved for execution merely by inclusion.
 - [x] Reproducible homogeneous integer/string object inventory and immediate-switch site index
 - [x] Selected additional static enum tables published
 - [ ] Candidate-by-candidate dispositions, dynamic/mixed objects, branch target analysis and independent reproduction
+
+- [x] Expanded mixed/other object, array and adjacent-write candidate scan; validate immediate-switch targets
+- [ ] Semantic switch classification and per-candidate dispositions; non-adjacent/dynamic data-flow tracing

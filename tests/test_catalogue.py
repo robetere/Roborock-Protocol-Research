@@ -189,3 +189,20 @@ class Tests(unittest.TestCase):
         self.assertEqual(len(m.FMTS),206)
         with self.assertRaises(ValueError):m.scan(b"bad")
         ET.parse(root/"diagrams/a144/map-result-enums.svg")
+
+    def test_extended_enum_inventory(self):
+        import json, importlib.util
+        import xml.etree.ElementTree as ET
+        from pathlib import Path
+        root=Path(__file__).resolve().parents[1]
+        d=json.loads((root/"catalogues/a144-enum-extended-v0.10.1.json").read_text())
+        self.assertEqual(d["scan"]["integer_objects"]+d["scan"]["string_objects"]+d["scan"]["other_objects"],9820)
+        self.assertEqual(sum(x["entries"] for x in d["switches"]),391)
+        self.assertTrue(all(x["targets_and_default_on_instruction_boundary"] for x in d["switches"]))
+        self.assertEqual(len(d["tables"]),10)
+        self.assertEqual(d["tables"]["RobotState"]["values"]["CHANGING_MOP"],"CHANGING_MOP\t")
+        spec=importlib.util.spec_from_file_location("extended_inventory",root/"tools/inventory_hbc_extended.py")
+        m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
+        self.assertEqual(len(m.FMTS),206)
+        with self.assertRaises(ValueError):m.scan(b"bad")
+        ET.parse(root/"diagrams/a144/enum-coverage.svg")

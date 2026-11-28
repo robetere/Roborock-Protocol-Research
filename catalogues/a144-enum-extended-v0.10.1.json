@@ -1,0 +1,384 @@
+{
+  "schema": 1,
+  "revision": "0.10.1",
+  "source": {
+    "model": "roborock.vacuum.a144",
+    "product_id": 146,
+    "version": 96,
+    "bundle_sha256": "9267b5c5e5f265a3e6394b95bbf617510b8d4dacbbf2cdae03a974029e33f204",
+    "plugin_sha256": "4ab99db127106ce2116ab010fcafda3b740df4faea6f0f609237f7ddb059ce1b"
+  },
+  "scan": {
+    "decoded_functions": 34803,
+    "integer_objects": 1615,
+    "string_objects": 823,
+    "other_objects": 7382,
+    "total_objects": 9820,
+    "buffered_arrays": 2934,
+    "adjacent_literal_property_writes": 18139,
+    "object_literal_errors": 0,
+    "array_literal_errors": 0,
+    "scope": "Buffered objects and arrays of 2–200 entries, unique object keys, adjacent constant/property writes only. Counts are sites, may overlap, not unique protocol enums."
+  },
+  "switches": [
+    {
+      "function_id": 691,
+      "offset": 13,
+      "min": 0,
+      "max": 25,
+      "entries": 26,
+      "distinct_targets": 20,
+      "targets_and_default_on_instruction_boundary": true
+    },
+    {
+      "function_id": 866,
+      "offset": 34,
+      "min": 0,
+      "max": 25,
+      "entries": 26,
+      "distinct_targets": 12,
+      "targets_and_default_on_instruction_boundary": true
+    },
+    {
+      "function_id": 879,
+      "offset": 24,
+      "min": 0,
+      "max": 22,
+      "entries": 23,
+      "distinct_targets": 7,
+      "targets_and_default_on_instruction_boundary": true
+    },
+    {
+      "function_id": 881,
+      "offset": 159,
+      "min": 0,
+      "max": 25,
+      "entries": 26,
+      "distinct_targets": 6,
+      "targets_and_default_on_instruction_boundary": true
+    },
+    {
+      "function_id": 989,
+      "offset": 155,
+      "min": 0,
+      "max": 22,
+      "entries": 23,
+      "distinct_targets": 20,
+      "targets_and_default_on_instruction_boundary": true
+    },
+    {
+      "function_id": 2472,
+      "offset": 13,
+      "min": 0,
+      "max": 25,
+      "entries": 26,
+      "distinct_targets": 20,
+      "targets_and_default_on_instruction_boundary": true
+    },
+    {
+      "function_id": 2645,
+      "offset": 34,
+      "min": 0,
+      "max": 25,
+      "entries": 26,
+      "distinct_targets": 12,
+      "targets_and_default_on_instruction_boundary": true
+    },
+    {
+      "function_id": 2662,
+      "offset": 38,
+      "min": 0,
+      "max": 22,
+      "entries": 23,
+      "distinct_targets": 9,
+      "targets_and_default_on_instruction_boundary": true
+    },
+    {
+      "function_id": 2664,
+      "offset": 157,
+      "min": 0,
+      "max": 25,
+      "entries": 26,
+      "distinct_targets": 5,
+      "targets_and_default_on_instruction_boundary": true
+    },
+    {
+      "function_id": 2771,
+      "offset": 155,
+      "min": 0,
+      "max": 22,
+      "entries": 23,
+      "distinct_targets": 20,
+      "targets_and_default_on_instruction_boundary": true
+    },
+    {
+      "function_id": 12627,
+      "offset": 13,
+      "min": 0,
+      "max": 25,
+      "entries": 26,
+      "distinct_targets": 20,
+      "targets_and_default_on_instruction_boundary": true
+    },
+    {
+      "function_id": 12782,
+      "offset": 35,
+      "min": 0,
+      "max": 25,
+      "entries": 26,
+      "distinct_targets": 12,
+      "targets_and_default_on_instruction_boundary": true
+    },
+    {
+      "function_id": 12821,
+      "offset": 24,
+      "min": 0,
+      "max": 23,
+      "entries": 24,
+      "distinct_targets": 5,
+      "targets_and_default_on_instruction_boundary": true
+    },
+    {
+      "function_id": 12821,
+      "offset": 273,
+      "min": 0,
+      "max": 19,
+      "entries": 20,
+      "distinct_targets": 7,
+      "targets_and_default_on_instruction_boundary": true
+    },
+    {
+      "function_id": 12827,
+      "offset": 116,
+      "min": 0,
+      "max": 23,
+      "entries": 24,
+      "distinct_targets": 7,
+      "targets_and_default_on_instruction_boundary": true
+    },
+    {
+      "function_id": 12927,
+      "offset": 209,
+      "min": 0,
+      "max": 22,
+      "entries": 23,
+      "distinct_targets": 20,
+      "targets_and_default_on_instruction_boundary": true
+    }
+  ],
+  "switch_reference": "https://github.com/P1sec/hermes-dec/blob/2e796663e1fedb93dca51060797ebf3327b3fedb/src/hermes_dec/parsers/hbc_bytecode_parser.py",
+  "tables": {
+    "RobotState": {
+      "function_id": 8379,
+      "offset": 504,
+      "values": {
+        "UNKNOWN": "UNKNOWN",
+        "INITIAL": "INITIAL",
+        "SLEEPING": "SLEEPING",
+        "WAITING": "WAITING",
+        "REMOTE": "REMOTE",
+        "CLEAN": "CLEAN",
+        "BACK_TO_DOCK": "BACK_TO_DOCK",
+        "CHARGING": "CHARGING",
+        "CHARGE_ERROR": "CHARGE_ERROR",
+        "FULL_CHARGE": "FULL_CHARGE",
+        "PAUSE": "PAUSE",
+        "SPOT_CLEAN": "SPOT_CLEAN",
+        "MALFUNCTIONING": "MALFUNCTIONING",
+        "PREPARE_SHUTDOWN": "PREPARE_SHUTDOWN",
+        "UPDATING": "UPDATING",
+        "RUB_TO_DOCK": "RUB_TO_DOCK",
+        "GOTO_TARGET": "GOTO_TARGET",
+        "ZONED_CLEAN": "ZONED_CLEAN",
+        "SEGMENT_CLEAN": "SEGMENT_CLEAN",
+        "OFF_LINE": "OFF_LINE",
+        "COLLECTING_DUST": "COLLECTING_DUST",
+        "WASHING_DUSTER": "WASHING_DUSTER",
+        "MOPPING": "MOPPING",
+        "CLEAN_MOP_CLEANING": "CLEAN_MOP_CLEANING",
+        "CLEAN_MOP_MOPPING": "CLEAN_MOP_MOPPING",
+        "SEGMENT_MOPPING": "SEGMENT_MOPPING",
+        "SEGMENT_CLEAN_MOP_CLEANING": "SEGMENT_CLEAN_MOP_CLEANING",
+        "SEGMENT_CLEAN_MOP_MOPPING": "SEGMENT_CLEAN_MOP_MOPPING",
+        "ZONED_MOPPING": "ZONED_MOPPING",
+        "ZONED_CLEAN_MOP_CLEANING": "ZONED_CLEAN_MOP_CLEANING",
+        "ZONED_CLEAN_MOP_MOPPING": "ZONED_CLEAN_MOP_MOPPING",
+        "BACK_TO_DOCK_WASHING_DUSTER": "BACK_TO_DOCK_WASHING_DUSTER",
+        "AIR_DRYING_STOPPING": "AIR_DRYING_STOPPING",
+        "VOICE_CHATTING": "VOICE_CHATTING",
+        "QUICK_BUILDING_MAP": "QUICK_BUILDING_MAP",
+        "EGG_ATTACK": "EGG_ATTACK",
+        "PATROL": "PATROL",
+        "SETUP_MOP": "SETUP_MOP",
+        "TEARDOWN_MOP": "TEARDOWN_MOP",
+        "EXHIBITIONMODE": "EXHIBITIONMODE",
+        "DANCE": "DANCE",
+        "TIDY_UP_HOUSEWORK": "TIDY_UP_HOUSEWORK",
+        "REMOTE_PICKUP": "REMOTE_PICKUP",
+        "EMERGENCY_STOP": "EMERGENCY_STOP",
+        "ARM_RESETTING": "ARM_RESETTING",
+        "PROGRAM_MODE": "PROGRAM_MODE",
+        "CHANGING_MOP": "CHANGING_MOP\t"
+      },
+      "scope": "Display string namespace. The trailing tab in CHANGING_MOP is in the literal; preserve raw value.",
+      "evidence": "static literal",
+      "hardware_verified": false
+    },
+    "RobotCompactState": {
+      "function_id": 8379,
+      "offset": 528,
+      "values": {
+        "UNKNOWN": "UNKNOWN",
+        "INITIAL": "INITIAL",
+        "SLEEPING": "SLEEPING",
+        "WAITING": "WAITING",
+        "REMOTE": "REMOTE",
+        "CLEAN": "CLEAN",
+        "BACK_TO_DOCK": "BACK_TO_DOCK",
+        "CHARGING": "CHARGING",
+        "CHARGE_ERROR": "CHARGE_ERROR",
+        "FULL_CHARGE": "FULL_CHARGE",
+        "PAUSE": "PAUSE",
+        "SPOT_CLEAN": "SPOT_CLEAN",
+        "MALFUNCTIONING": "MALFUNCTIONING",
+        "PREPARE_SHUTDOWN": "PREPARE_SHUTDOWN",
+        "UPDATING": "UPDATING",
+        "RUB_TO_DOCK": "RUB_TO_DOCK",
+        "GOTO_TARGET": "GOTO_TARGET",
+        "ZONED_CLEAN": "ZONED_CLEAN",
+        "SEGMENT_CLEAN": "SEGMENT_CLEAN",
+        "OFF_LINE": "OFF_LINE"
+      },
+      "scope": "Compact display state labels, not raw numeric robot values",
+      "evidence": "static literal",
+      "hardware_verified": false
+    },
+    "AIInfoPageType": {
+      "function_id": 10677,
+      "offset": 12168,
+      "values": {
+        "None": "None",
+        "Carpet": "Carpet",
+        "Object": "Object",
+        "DoorSill": "DoorSill",
+        "StuckZone": "StuckZone",
+        "CliffZone": "CliffZone",
+        "DirtyZone": "DirtyZone",
+        "RoomTag": "RoomTag",
+        "Patrol": "Patrol",
+        "Furniture": "Furniture",
+        "FbzWall": "FbzWall",
+        "LowSpace": "LowSpace",
+        "TidyUpZone": "TidyUpZone",
+        "Curtain": "Curtain"
+      },
+      "scope": "Map information page names; distinct from block IDs",
+      "evidence": "static literal",
+      "hardware_verified": false
+    },
+    "SmartSceneMode": {
+      "function_id": 10030,
+      "offset": 677,
+      "values": {
+        "GlobalClean": "GlobalClean",
+        "Segment": "Segment",
+        "Zone": "Zone"
+      },
+      "scope": "Scene UI categories",
+      "evidence": "static literal",
+      "hardware_verified": false
+    },
+    "MapSaveActionSheetMode": {
+      "function_id": 14869,
+      "offset": 389,
+      "values": {
+        "Default": 0,
+        "SaveNewMapInSingleFloor": 1,
+        "SingleFloorWithoutSave": 2,
+        "KeepMap": 3
+      },
+      "scope": "Map save dialogue modes, not RPC return codes",
+      "evidence": "static literal",
+      "hardware_verified": false
+    },
+    "FBPageType": {
+      "function_id": 20127,
+      "offset": 428,
+      "values": {
+        "FB_Object": 1,
+        "FB_Dirty": 2
+      },
+      "scope": "Object/dirt feedback page types",
+      "evidence": "static literal",
+      "hardware_verified": false
+    },
+    "ObjSelectPageType": {
+      "function_id": 20220,
+      "offset": 572,
+      "values": {
+        "Role": 1,
+        "Type": 2,
+        "Result": 3,
+        "DirtyType": 4
+      },
+      "scope": "Object selection page types",
+      "evidence": "static literal",
+      "hardware_verified": false
+    },
+    "ShowMapType": {
+      "function_id": 22263,
+      "offset": 1147,
+      "values": {
+        "NORMAL": "2d",
+        "AR": "ar",
+        "THREE": "3d"
+      },
+      "scope": "Map display types",
+      "evidence": "static literal",
+      "hardware_verified": false
+    },
+    "ARScanStatus": {
+      "function_id": 27549,
+      "offset": 656,
+      "values": {
+        "INIT": "init",
+        "SCANNING": "scanning",
+        "PAUSED": "paused"
+      },
+      "scope": "AR scanning UI labels",
+      "evidence": "static literal",
+      "hardware_verified": false
+    },
+    "aiRobotType": {
+      "function_id": 20909,
+      "offset": 622,
+      "values": {
+        "Toast": 1,
+        "Error": 2,
+        "Reminder": 3,
+        "StateTip": 4,
+        "CleanRecord": 5,
+        "Supplies": 6,
+        "Soundpkg": 7,
+        "Furniture": 8,
+        "SmartFbzs": 9,
+        "MapStatus": 10,
+        "Sensor": 11,
+        "AnnualReport": 0,
+        "NetStatus": 13,
+        "LangMismatch": 14,
+        "MapSetupGuide": 15
+      },
+      "scope": "Application assistant/message categories; no raw hardware error meanings",
+      "evidence": "static literal",
+      "hardware_verified": false
+    }
+  },
+  "limitations": [
+    "Counts measured with local extended scan; repository implementation still needs live reproduction by contributor.",
+    "Other objects include homogeneous booleans/nulls/floats as well as mixed values.",
+    "Adjacent writes are candidates, no CFG or reaching-definition proof.",
+    "Switch targets structurally valid; branch meanings not established.",
+    "No full candidate disposition or runtime evidence."
+  ]
+}
