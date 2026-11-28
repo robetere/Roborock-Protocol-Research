@@ -1,0 +1,466 @@
+{
+  "schema": 1,
+  "revision": "0.2.0",
+  "model": "roborock.vacuum.a144",
+  "product_id": 146,
+  "evidence": "static",
+  "hardware_verified": false,
+  "source": {
+    "zip_sha256": "4ab99db127106ce2116ab010fcafda3b740df4faea6f0f609237f7ddb059ce1b",
+    "bundle_sha256": "9267b5c5e5f265a3e6394b95bbf617510b8d4dacbbf2cdae03a974029e33f204",
+    "parser_path": "raw/projects_comroborocktanos_parser_workermapparser.jx",
+    "parser_sha256": "bbcf3bcf1a5d2ed7dad0f80fc9ff0fe60119a384055d96aa784a732f3908193d",
+    "hermes_version": 96
+  },
+  "enumerations": {
+    "FurnitureType": {
+      "source_function": 10677,
+      "literal_instruction_offset": 2024,
+      "values": {
+        "FT_UNKNOWN": 0,
+        "FT_TVCABINET": 43,
+        "FT_TOILET": 44,
+        "FT_BED": 45,
+        "FT_SOFA": 46,
+        "FT_DINNERTABLE": 47,
+        "FT_TEATABLE": 48,
+        "FT_SHOECABINET": 49,
+        "FT_NIGHTSTAND": 50,
+        "FT_WARDROBE": 51,
+        "FT_OPENCATTOILET": 52,
+        "FT_CATTOILET": 53,
+        "FT_PETCAGE": 54,
+        "FT_PETWATERLOO": 55,
+        "FT_PETBOWL": 56,
+        "FT_FLOORMIRROR": 57,
+        "FT_CATTREE": 58,
+        "FT_DOGTOILET": 59,
+        "FT_SQUATTOILET": 60,
+        "FT_BATHTUB": 61,
+        "FT_STORAGECABINET": 62,
+        "FT_LEISURECHAIR": 63,
+        "FT_SWIVELCHAIR": 64,
+        "FT_LOUNGECHAIR": 65,
+        "FT_BARSTOOL": 66,
+        "FT_SIDETABLE": 67,
+        "FT_PLANT": 68,
+        "FT_WEIGHTSCALE": 69,
+        "FT_PLAYPEN": 70,
+        "FT_CLIMBINGFRAME": 71,
+        "FT_EXERCISEEQUIPMENT": 72,
+        "FT_FAN": 73
+      }
+    },
+    "BedSubType": {
+      "source_function": 10677,
+      "literal_instruction_offset": 2129,
+      "values": {
+        "BST_UNKNOWN": 0,
+        "BST_SINGLE": 1,
+        "BST_DOUBLE": 2,
+        "BST_BABY": 3
+      }
+    },
+    "SofaSubType": {
+      "source_function": 10677,
+      "literal_instruction_offset": 2149,
+      "values": {
+        "SST_UNKNOWN": 0,
+        "SST_SINGLE": 1,
+        "SST_DOUBLE": 2,
+        "SST_THREE": 3,
+        "SST_SECTIONAL": 4,
+        "SST_SECTIONAL_LEFT": 5
+      }
+    },
+    "TableSubType": {
+      "source_function": 10677,
+      "literal_instruction_offset": 2169,
+      "values": {
+        "TST_UNKNOWN": 0,
+        "TST_CIRCLE": 1,
+        "TST_RECT": 2
+      }
+    },
+    "DoorSillType": {
+      "source_function": 10677,
+      "literal_instruction_offset": 1732,
+      "values": {
+        "SmartSill": 1,
+        "RealSill": 2
+      }
+    },
+    "DoorSillDataType": {
+      "source_function": 10677,
+      "literal_instruction_offset": 1752,
+      "values": {
+        "SquareBar": 1,
+        "ThresholdStone": 2,
+        "SlidingRail": 3,
+        "RoundBar": 4
+      }
+    },
+    "CurtainStatus": {
+      "source_function": 10677,
+      "literal_instruction_offset": 1876,
+      "values": {
+        "Unknow": 0,
+        "Unpassable": 1,
+        "Passable": 2
+      }
+    },
+    "TidyupZoneType": {
+      "source_function": 10677,
+      "literal_instruction_offset": 1920,
+      "values": {
+        "TBD": 0,
+        "RRShoes": 1,
+        "Shoes": 2,
+        "Fabrics": 34,
+        "Clumps": 51
+      }
+    },
+    "SmartBubbleType": {
+      "source_function": 10677,
+      "literal_instruction_offset": 12900,
+      "values": {
+        "BT_NONE": 0,
+        "BT_CLIFF": 1,
+        "BT_DOORSILL": 2,
+        "BT_STUCK": 4,
+        "BT_CARPET": 8,
+        "BT_SOTRY": 16,
+        "BT_DIRTY": 32,
+        "BT_FBZ": 64,
+        "BT_WALL": 128,
+        "BT_LOWSPACE": 256,
+        "BT_OBSTACLE": 512,
+        "BT_TIDYUP": 1024,
+        "BT_STAIRDS": 2048,
+        "BT_CURTAIN": 4096
+      }
+    },
+    "MoppingType": {
+      "source_function": 10677,
+      "literal_instruction_offset": 1177,
+      "values": {
+        "MOPPING_TYPE_NONE": 1,
+        "MOPPING_TYPE_PURE": 2,
+        "MOPPING_TYPE_BOTH_IN_CLEAN": 7,
+        "MOPPING_TYPE_BOTH_IN_MOP": 6,
+        "MOPPING_TYPE_BOTH_BOTH": 0
+      }
+    },
+    "MapElementShow": {
+      "source_function": 10677,
+      "literal_instruction_offset": 1966,
+      "values": {
+        "NONE": 0,
+        "NAME_TAG": 1,
+        "CUSTOM_ORDER": 2,
+        "FLOOR_CARPET": 4,
+        "FURNITURE": 8,
+        "OBSTACLE": 16,
+        "FLOORPLAN": 32,
+        "CLEANPATH": 64
+      }
+    },
+    "PatrolType": {
+      "source_function": 10677,
+      "literal_instruction_offset": 11953,
+      "values": {
+        "Normal": 0,
+        "Pet": 1,
+        "Object": 2
+      }
+    },
+    "DockType": {
+      "source_function": 10677,
+      "literal_instruction_offset": 11933,
+      "values": {
+        "Other": -1,
+        "Normal": 0
+      }
+    }
+  },
+  "map_records": {
+    "15": {
+      "name": "obstacles",
+      "parser_line": 5075,
+      "count_header": "u32",
+      "stride": "payload_length/count",
+      "fields": [
+        {
+          "offset": 0,
+          "size": 2,
+          "name": "x"
+        },
+        {
+          "offset": 2,
+          "size": 2,
+          "name": "y"
+        },
+        {
+          "offset": 4,
+          "size": 2,
+          "name": "type"
+        },
+        {
+          "offset": 6,
+          "size": 2,
+          "name": "percent",
+          "note": "scale unresolved"
+        },
+        {
+          "offset": 8,
+          "size": 4,
+          "name": "avoid_times"
+        },
+        {
+          "offset": 12,
+          "size": 4,
+          "name": "image_reference",
+          "when": "stride=16"
+        },
+        {
+          "offset": 12,
+          "size": 16,
+          "name": "image_reference_ascii",
+          "when": "non-16 variant with sufficient bytes"
+        },
+        {
+          "offset": 28,
+          "size": 4,
+          "name": "unknown_28",
+          "when": "stride>=32"
+        },
+        {
+          "offset": 32,
+          "size": 4,
+          "name": "unknown_32",
+          "when": "stride>=36"
+        }
+      ],
+      "note": "Parser uses >28 and >32 checks; safe decoders must validate full field bounds. Do not treat avoid_times as a confidence denominator."
+    },
+    "21": {
+      "name": "smartZones",
+      "parser_line": 5164,
+      "count_header": "u32",
+      "stride": 18,
+      "fields": [
+        {
+          "offset": 0,
+          "size": 2,
+          "name": "zid"
+        },
+        {
+          "offset": 2,
+          "size": 8,
+          "name": "range",
+          "encoding": "4 little-endian u16"
+        },
+        {
+          "offset": 10,
+          "size": 8,
+          "name": "not_read_by_parser"
+        }
+      ]
+    },
+    "24": {
+      "name": "floorMap",
+      "parser_line": 5200,
+      "stride": 1,
+      "interpretation": "byte array indexed by map room ID in renderer",
+      "renderer_lines": [
+        1470,
+        1584
+      ],
+      "rendered_types": {
+        "3": "plank-pattern",
+        "4": "tile-pattern"
+      },
+      "note": "Do not assume full floor-material enum or physical material detection."
+    },
+    "25": {
+      "name": "furnitures",
+      "parser_line": 5211,
+      "count_header": "u32",
+      "stride": 23,
+      "fields": [
+        {
+          "offset": 0,
+          "size": 16,
+          "name": "four_xy_corners",
+          "encoding": "8 little-endian u16"
+        },
+        {
+          "offset": 16,
+          "size": 2,
+          "name": "percent"
+        },
+        {
+          "offset": 18,
+          "size": 1,
+          "name": "type"
+        },
+        {
+          "offset": 19,
+          "size": 1,
+          "name": "subtype"
+        },
+        {
+          "offset": 20,
+          "size": 1,
+          "name": "edit"
+        },
+        {
+          "offset": 21,
+          "size": 1,
+          "name": "id"
+        },
+        {
+          "offset": 22,
+          "size": 1,
+          "name": "hasangle"
+        }
+      ],
+      "postprocess": {
+        "parser_line": 1586,
+        "edited": "data",
+        "unedited": "hide",
+        "sofa_inference": "if type=46, subtype=0 and unedited, use longer axis-aligned diagonal component in map units: >=40 ->3, >20 ->2, otherwise 1",
+        "bed_inference": "if type=45, subtype=0 and unedited, use shorter axis-aligned diagonal component: <=24 ->1, otherwise 2"
+      },
+      "note": "Inferred subtypes are app-derived; raw fields remain unchanged in a research decoder."
+    },
+    "32": {
+      "name": "flDirec",
+      "parser_line": 5315,
+      "stride": 3,
+      "fields": [
+        {
+          "offset": 0,
+          "size": 1,
+          "name": "blockid"
+        },
+        {
+          "offset": 1,
+          "size": 2,
+          "name": "direction"
+        }
+      ],
+      "renderer_values": {
+        "0": "widthwise",
+        "90": "longitudinal",
+        "180": "widthwise",
+        "270": "longitudinal"
+      }
+    },
+    "39": {
+      "name": "modeCarpet",
+      "parser_line": 5401,
+      "count_header": "u32",
+      "layout": "N arrays of 8 u16 corner coordinates, then N u32 values; not interleaved",
+      "value_semantics": "unresolved"
+    },
+    "53": {
+      "name": "tidyZones",
+      "parser_line": 5622,
+      "count_header": "u32",
+      "stride": "derived, minimum 20",
+      "fields": [
+        {
+          "offset": 0,
+          "size": 2,
+          "name": "id"
+        },
+        {
+          "offset": 2,
+          "size": 2,
+          "name": "type"
+        },
+        {
+          "offset": 4,
+          "size": 16,
+          "name": "four_xy_corners"
+        }
+      ]
+    },
+    "54": {
+      "name": "garbage",
+      "parser_line": 5639,
+      "count_header": "u32",
+      "stride": "derived",
+      "fields": [
+        {
+          "offset": 0,
+          "size": 2,
+          "name": "robot_x"
+        },
+        {
+          "offset": 2,
+          "size": 2,
+          "name": "robot_y"
+        },
+        {
+          "offset": 4,
+          "size": 2,
+          "name": "garbage_x"
+        },
+        {
+          "offset": 6,
+          "size": 2,
+          "name": "garbage_y"
+        },
+        {
+          "offset": 8,
+          "size": 2,
+          "name": "tidyzone_id"
+        },
+        {
+          "offset": 10,
+          "size": 2,
+          "name": "garbage_id"
+        },
+        {
+          "offset": 12,
+          "size": "stride-12",
+          "name": "tag"
+        }
+      ],
+      "note": "Comment identifies bin information. Tag width/semantics need validation."
+    },
+    "55": {
+      "name": "zoneLines",
+      "parser_line": 5665,
+      "count_header": "u32",
+      "layout": "Each region begins u16 id, u16 point count, u16 point stride. Each point begins u16 x,y then remaining point bytes interpreted as type.",
+      "renderer_line": 1789,
+      "note": "Bound point stride/count and region length; app groups collinear horizontal/vertical lines."
+    }
+  },
+  "rendering": {
+    "coordinate_scale": {
+      "value": 50,
+      "parser_line": 4896,
+      "note": "Conversion divisor to map-grid units; physical unit interpretation not independently established here."
+    },
+    "dirty_icons": {
+      "parser_line": 1404,
+      "values": {
+        "61": "wet",
+        "62": "wet",
+        "63": "wet",
+        "64": "dry"
+      },
+      "note": "Image categories only, not exact substance classes."
+    }
+  },
+  "limitations": [
+    "Enums from app constants module, not proof of raw command or status support. DoorSillDataType/CurtainStatus names recovered; consumer-to-wire binding not verified in this pass.",
+    "Furniture enum namespace independent of obstacle enum; never merge codes based solely on integer.",
+    "MoppingType, MapElementShow, SmartBubbleType and DockType are app enums; do not treat as wire enums without further tracing.",
+    "Original analysis only; no code or binaries from third party included."
+  ]
+}

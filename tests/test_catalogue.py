@@ -19,3 +19,15 @@ class Tests(unittest.TestCase):
         self.assertEqual(m.matching(rows,"roborock.vacuum.a15",20),[("roborock.vacuum.a15",20)])
         self.assertEqual(m.matching(rows,"a1"),[])
         self.assertEqual(len(rows),2)
+
+    def test_extended_a144(self):
+        d=json.loads((ROOT/"catalogues/a144-extended-v0.2.json").read_text())
+        e=d["enumerations"]
+        self.assertEqual(len(e["FurnitureType"]["values"]),32)
+        self.assertEqual(e["FurnitureType"]["values"]["FT_WARDROBE"],51)
+        self.assertEqual(e["FurnitureType"]["values"]["FT_FAN"],73)
+        self.assertEqual(d["map_records"]["25"]["stride"],23)
+        self.assertEqual(d["map_records"]["15"]["fields"][4]["name"],"avoid_times")
+        self.assertFalse(d["hardware_verified"])
+        self.assertEqual(d["map_records"]["24"]["rendered_types"]["4"],"tile-pattern")
+        self.assertEqual(e["DoorSillDataType"]["values"]["SlidingRail"],3)
