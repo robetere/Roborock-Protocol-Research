@@ -9,3 +9,12 @@ downloads/
 .env
 .venv/
 __pycache__/
+
+# Firmware candidates and private local data
+*.bin
+*.img
+*.fw
+*.tar
+*.tar.gz
+*.squashfs
+*.part

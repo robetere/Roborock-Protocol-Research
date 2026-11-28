@@ -126,3 +126,25 @@ class Tests(unittest.TestCase):
         with self.assertRaises(ValueError):m.decode_packed_settings(-1)
         for name in ("timeline-event","timeline-settings-0","timeline-settings-1","dynamic-map"):
             ET.parse(root/"diagrams/a144"/(name+".svg"))
+
+    def test_static_followup_and_firmware_tool(self):
+        import importlib.util,json
+        import xml.etree.ElementTree as ET
+        from pathlib import Path
+        root=Path(__file__).resolve().parents[1]
+        d=json.loads((root/"catalogues/a144-static-v0.8.json").read_text())
+        self.assertEqual(len(d["particular_status"]["indices"]),69)
+        self.assertEqual(d["particular_status"]["indices"]["44"],"RemainDryTime")
+        self.assertEqual(d["particular_status"]["indices"]["64"],"Events")
+        self.assertEqual(d["native"]["apk_native_so_count"],91)
+        self.assertEqual(d["native"]["plugin_native_so_count"],0)
+        self.assertFalse(d["hardware_verified"])
+        spec=importlib.util.spec_from_file_location("get_firmware",root/"tools/get_firmware.py")
+        m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
+        self.assertEqual(m.candidate_urls({"firmwareUrl":"https://example.test/fw.bin","imageUrl":"https://example.test/image.png","downloadUrl":"http://example.test/fw.bin"}),["https://example.test/fw.bin"])
+        self.assertFalse(m.https_url("https://user:secret@example.test/x"))
+        self.assertFalse(m.https_url("file:///tmp/x"))
+        self.assertFalse(m.safe_label("../a144"))
+        self.assertEqual(m.metadata({"version":"02.52.86","updatable":False,"token":"secret"}),{"version":"02.52.86","updatable":False})
+        for name in ("particular-status-order","estimate-units"):
+            ET.parse(root/"diagrams/a144"/(name+".svg"))

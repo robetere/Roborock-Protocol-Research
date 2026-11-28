@@ -42,3 +42,7 @@ Central RPC module and default/alternate method tables located. 388 distinct nam
 ## v0.7 timeline and map consumers
 
 19 selected event display branches (including unresolved helper meanings), keyed and packed cleaning settings, dynamic-map difference and data consumer traces, preliminary particular-status bitset construction. Source hashes rechecked. Full payload dictionary, timestamp units, difference discriminator semantics, complete selector ordering and dock/estimate scaling remain open. See [timeline and dynamic map](timeline-dynamic-map.md).
+
+## v0.8 six-area follow-up
+
+69-entry selective-status ordering recovered; chunk mask/shift constants still open. Additional wash submode lookup (not proven timeline IDs), dynamic diff object fields and dock display exceptions documented. Estimate display area/time units traced. 91 APK native libraries inventoried, six ELF metadata records, zero .so in a144 plugin. Native function bodies not audited. Firmware discovery endpoint identified and experimental acquisition helper added; no actual package URL or firmware image obtained. See [static follow-up](static-followup.md).

@@ -28,3 +28,9 @@
 - [x] Initial timeline event envelope and selected display branches; packed settings decoder
 - [x] Trace dynamic-map nonce, data ID and update consumers
 - [ ] Exhaustive event payload dictionary and timestamp units; dynamic map diff schema; complete particular-status selector ordering
+
+- [x] Recover 69-entry ordered selective-status map and cleaning estimate display units
+- [x] First native library inventory and selected ELF metadata checks
+- [x] Experimental read-only firmware acquisition helper
+- [ ] Live firmware metadata check (no pairing or update), package retrieval if exposed
+- [ ] Remaining timeline and dock semantics, dynamic map patch layout, selector chunk constants, native JNI tracing and function bodies

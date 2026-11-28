@@ -1,0 +1,261 @@
+{
+  "schema": 1,
+  "revision": "0.8.0",
+  "source": {
+    "model": "roborock.vacuum.a144",
+    "product_id": 146,
+    "zip_sha256": "4ab99db127106ce2116ab010fcafda3b740df4faea6f0f609237f7ddb059ce1b",
+    "bundle_sha256": "9267b5c5e5f265a3e6394b95bbf617510b8d4dacbbf2cdae03a974029e33f204",
+    "hermes_version": 96
+  },
+  "evidence": "static",
+  "hardware_verified": false,
+  "particular_status": {
+    "ordered_map_function": 8379,
+    "first_literal_offset": 2104,
+    "last_literal_offset": 3054,
+    "map_assignment_offset": 3091,
+    "indices": {
+      "0": "State",
+      "1": "Battery",
+      "2": "CleanTime",
+      "3": "CleanArea",
+      "4": "ErrorCode",
+      "5": "InCleaning",
+      "6": "InReturning",
+      "7": "InFreshState",
+      "8": "LabStatus",
+      "9": "WaterBoxStatus",
+      "10": "BackType",
+      "11": "WashPhase",
+      "12": "WashReady",
+      "13": "WashStatus",
+      "14": "FanPower",
+      "15": "DNDEnabled",
+      "16": "MapStatus",
+      "17": "Locating",
+      "18": "LockStatus",
+      "19": "WaterBoxMode",
+      "20": "DistanceOff",
+      "21": "WaterBoxCarriageStatus",
+      "22": "MopForbiddenEnable",
+      "23": "CameraStatus",
+      "24": "HomeSecConnectStatus",
+      "25": "EnableHomeSecPassword",
+      "26": "MonitorStatus",
+      "27": "AdbumperStatus",
+      "28": "WaterShortage",
+      "29": "DockType",
+      "30": "DustCollectionStatus",
+      "31": "DustCollectionSwitchStatus",
+      "32": "AvoidCount",
+      "33": "MopMode",
+      "34": "VoiceChatStatus",
+      "35": "DebugMode",
+      "36": "NavDuringwarmup",
+      "37": "CollisionAvoidStatus",
+      "38": "SwitchMapMode",
+      "39": "DockError",
+      "40": "ChargingStatus",
+      "41": "UnsaveMapReason",
+      "42": "UnsaveMapFlag",
+      "43": "DryStatus",
+      "44": "RemainDryTime",
+      "45": "CleanPercent",
+      "46": "ExtraTime",
+      "47": "RobotSensorStatus",
+      "48": "DockSensorStatus",
+      "49": "RobotCommonStatus",
+      "50": "LastCleanTime",
+      "51": "CornerCleanMode",
+      "52": "ReplenishCurrentMode",
+      "53": "CleanRepeatTimes",
+      "54": "RemainKeepCleaningTime",
+      "55": "SubdivisionSetCount",
+      "56": "IsExitDock",
+      "57": "SterilizeStatus",
+      "58": "RemainSterilizeTime",
+      "59": "DTofStatus",
+      "60": "CleanSequenceType",
+      "61": "CleaningInfo",
+      "62": "CleanTidyStatus",
+      "63": "AssistCleanStatus",
+      "64": "Events",
+      "65": "PetReminding",
+      "66": "SubErrorCode",
+      "67": "CleanMopType",
+      "68": "InMotionState"
+    },
+    "selector_function": 8455,
+    "bit_set_function": 8456,
+    "note": "Indices are map insertion order, not wire response keys. BigInt construction traced; 16 hex digit padding observed, chunk mask/shift constants still require independent confirmation. No request generated."
+  },
+  "timeline": {
+    "wash_submode_function": 8383,
+    "resource_keys": {
+      "6": "washing_mode_updown_water_selfcleaning",
+      "7": "washing_mode_updown_water_drain",
+      "9": "left_water_is_draining",
+      "12": "washing_mode_sewage_box_draining",
+      "14": "robot_status_replenish_water"
+    },
+    "note": "Display lookup keys only; binding to timeline payload fields or wash_status not established."
+  },
+  "dynamic_map": {
+    "function": 10386,
+    "checks": [
+      {
+        "result": 0,
+        "condition": "matching nonce and truthy diff",
+        "consumer": "_checkMapDiff"
+      },
+      {
+        "result": 1,
+        "condition": "nonce absent or equal handled by separate branch; mismatch enters refresh path"
+      },
+      {
+        "result": 2,
+        "condition": "separate branch with non-Mi app refresh conditions"
+      }
+    ],
+    "diff_fields": {
+      "function": 10388,
+      "field": "count",
+      "note": "Checks known IDs 1,2,5,17,21,26 against count thresholds, with cached mapDiffCount for 2 and 17."
+    },
+    "object_diff": {
+      "function": 10391,
+      "fields": [
+        "data",
+        "start",
+        "len"
+      ],
+      "data_id_3": "when inline data and start and len present, parses dynamic data",
+      "note": "dealDiff outcome can update cached map, fetch further dynamic data, or flag full refresh. Do not assume complete patch schema."
+    },
+    "robot_diff": {
+      "function": 10393,
+      "fields": [
+        "x",
+        "y",
+        "angle"
+      ],
+      "note": "Compares parsed robot pose before updating cached map and emitting MapDidUpdate."
+    }
+  },
+  "dock": {
+    "function": 17207,
+    "display_mappings": {
+      "clearWaterBoxStatus": {
+        "1": "dock_info_clear_water_box_exception1",
+        "error_codes": [
+          38,
+          48
+        ]
+      },
+      "dirtyWaterBoxStatus": {
+        "1": "dock_info_dirty_water_box_exception1",
+        "error_codes": [
+          39,
+          49
+        ]
+      },
+      "dustBagStatus": {
+        "1": "dock_info_item_gone_exception",
+        "error_codes": [
+          34,
+          46
+        ]
+      },
+      "cleanFluidStatus": {
+        "1": "dock_info_clean_fluid_exception"
+      },
+      "hatchDoorStatus": {
+        "2": "dock_item_hatch_door_exception",
+        "4": "dock_item_hatch_door_exception"
+      }
+    },
+    "note": "Display mappings use separate global errorCode branches; error codes are not packed dss subfield values. No inference of zero/normal or unspecified physical polarity."
+  },
+  "estimate": {
+    "consumer_function": 25942,
+    "copy_function": 25944,
+    "units": {
+      "total_area": "mm² (display conversion divides by 1000000)",
+      "remaining_area": "mm² inferred from subtraction with totalArea before display conversion",
+      "total_time": "seconds inferred from elapsed subtraction",
+      "remaining_time": "seconds (fromSecToMin or seconds label)",
+      "clean_time_rate": "s/m² (label)",
+      "battery_consumption_rate": "% (label; denominator not established)",
+      "remaining_battery": "% (label)",
+      "percent": "% (label)"
+    },
+    "derived": {
+      "cleaned_area": "total_area - remaining_area",
+      "elapsed_estimate": "total_time - remaining_time"
+    },
+    "note": "Static app display semantics, not validation of wire response accuracy; total_battery unit not established by this display trace."
+  },
+  "native": {
+    "apk_sha256": "f26660665dcb39b4688e976d16ff2dc270f31867780c3b1628f0263a6fa03203",
+    "apk_version": "4.76.08",
+    "apk_native_so_count": 91,
+    "plugin_native_so_count": 0,
+    "abi": "arm64-v8a",
+    "selected": [
+      {
+        "file": "libappmodules.so",
+        "bytes": 2751480,
+        "sha256": "737c49d2e5489d6f0c938b599fac7108796f0853eeba795ff7d459299f7e7b42",
+        "evidence": "React Native app module dependencies; native device codegen dependency; not proof of robot protocol implementation"
+      },
+      {
+        "file": "libffavc.so",
+        "bytes": 1161456,
+        "sha256": "1e214164a6c153f74f25018c1625f3e71d1d5ba601f6592c4dd89385dcc4b0bc",
+        "evidence": "Export Java_org_ffavc_DecoderFactory_GetHandle"
+      },
+      {
+        "file": "libhermesworker.so",
+        "bytes": 66712,
+        "sha256": "49674822972dceba445561512fda2b8807291bcca3b7c5fd164d1b9b6d7bee36",
+        "evidence": "Depends on Hermes and JSI; exports worker runtime create/destroy, script and function call JNI interfaces"
+      },
+      {
+        "file": "libjingle_peerconnection_so.so",
+        "bytes": 5576672,
+        "sha256": "668e72612b50ff6af84b9a056e580bb0bc6dd9267f12d915dd2a04ffba30855f",
+        "evidence": "Peer connection library; linked OpenSLES"
+      },
+      {
+        "file": "librrc_native.so",
+        "bytes": 48976,
+        "sha256": "4db97a3c4a493f7cea37f9bf0683a6749c545b718fd73b7bbcecb058e5931b00",
+        "evidence": "React rendering and mapbuffer dependencies; mapbuffer does not establish robot map decoding"
+      },
+      {
+        "file": "librrcodec.so",
+        "bytes": 812840,
+        "sha256": "3e2b5077afe18db6eac23e5d5989f88d21bd00c04caa0ee8b1b5e0d53a7b3c66",
+        "evidence": "JNI_OnLoad export, dynamically registered JNI candidate; function bodies not audited"
+      }
+    ],
+    "method": "ZIP member inventory, SHA-256 and readelf dynamic dependencies / selected exports; no binary execution",
+    "note": "APK mobile libraries are not robot firmware. Native bodies and JNI call graph not fully analysed."
+  },
+  "firmware": {
+    "apk_dex": "classes4.dex",
+    "discovery_path": "ota/firmware/{duid}/updatev2",
+    "evidence": "DEX string and python-roborock OtaApi.get_firmware_info",
+    "metadata_fields": [
+      "version",
+      "current_version",
+      "updatable",
+      "desc",
+      "release_time",
+      "force_update"
+    ],
+    "package_url": "not established",
+    "note": "Official account device-specific metadata, not generic model catalogue. No firmware upload, update, beta enrollment, flashing or robot command."
+  }
+}

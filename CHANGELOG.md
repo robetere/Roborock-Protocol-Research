@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.0 — 2026-11-28
+
+69 status indices, further wash submode, dynamic-map and dock display traces; cleaning estimate display units; APK native library triage; experimental read-only firmware acquisition helper. No live package retrieval, robot update or native execution. Remaining gaps explicit.
+
 ## 0.7.0 — 2026-11-28
 
 Trace timeline event envelope and 19 display branches, two cleaning-setting encodings, dynamic-map nonce/data ID and particular-status selector construction. Four original diagrams, offline packed-setting decoder and synthetic tests. Raw units, full selector ordering and physical support unresolved.
