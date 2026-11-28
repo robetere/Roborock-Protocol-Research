@@ -1,0 +1,11 @@
+downloads/
+*.apk
+*.apkm
+*.zip
+*.hbc
+*.bundle
+*.jx
+*.part
+.env
+.venv/
+__pycache__/

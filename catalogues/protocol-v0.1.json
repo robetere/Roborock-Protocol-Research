@@ -1,0 +1,470 @@
+{
+  "schema": 1,
+  "revision": "0.1.0",
+  "evidence": "static",
+  "hardware_verified": false,
+  "sources": {
+    "apk": {
+      "version": "4.76.08",
+      "build": 100944,
+      "sha256": "f26660665dcb39b4688e976d16ff2dc270f31867780c3b1628f0263a6fa03203",
+      "map_bundle": "assets/plugin/features/feature_intelligent/feature_intelligent.zip:index.android.bundle",
+      "home_bundle": "assets/plugin/home_card/robot.vacuum.cleaner/robot.vacuum.cleaner.zip:index.android.bundle",
+      "hermes_version": 96
+    },
+    "a144": {
+      "model": "roborock.vacuum.a144",
+      "product_id": 146,
+      "zip_sha256": "4ab99db127106ce2116ab010fcafda3b740df4faea6f0f609237f7ddb059ce1b",
+      "bundle_sha256": "9267b5c5e5f265a3e6394b95bbf617510b8d4dacbbf2cdae03a974029e33f204",
+      "parser_path": "raw/projects_comroborocktanos_parser_workermapparser.jx",
+      "parser_sha256": "bbcf3bcf1a5d2ed7dad0f80fc9ff0fe60119a384055d96aa784a732f3908193d",
+      "hermes_version": 96
+    }
+  },
+  "shared": {
+    "map_block_names": {
+      "1": "charger",
+      "2": "map",
+      "3": "path",
+      "4": "pathGoto",
+      "5": "pathGotoPlan",
+      "6": "zones",
+      "7": "target",
+      "8": "robot",
+      "9": "fbzs",
+      "10": "walls",
+      "11": "blocks",
+      "12": "mfbzs",
+      "13": "obstaclesOld",
+      "14": "ignoredObstaclesOld",
+      "15": "obstacles",
+      "16": "ignoredObstacles",
+      "17": "carpetMap",
+      "18": "mopPath",
+      "19": "cfbzs",
+      "20": "pathType",
+      "21": "smartZones",
+      "22": "customCarpet",
+      "23": "clfbzs",
+      "24": "floorMap",
+      "25": "furnitures",
+      "26": "dockType",
+      "27": "enemies",
+      "28": "dsfbz",
+      "29": "stuckpts",
+      "30": "clffbz",
+      "31": "smartds",
+      "32": "flDirec",
+      "33": "date",
+      "34": "nonceData",
+      "36": "extZones",
+      "37": "patrol",
+      "38": "petPatrol",
+      "39": "modeCarpet",
+      "41": "stroyPt",
+      "42": "dirtyRect",
+      "43": "ignoreDirtyRect",
+      "44": "brushPt",
+      "45": "dirtyNew",
+      "46": "mopErrPt",
+      "47": "eraserZone",
+      "48": "longCarpet",
+      "49": "dsSides",
+      "50": "steeringPt",
+      "51": "sensorInfo",
+      "52": "lowSpaces",
+      "53": "tidyZones",
+      "54": "garbage",
+      "55": "zoneLines",
+      "57": "pathArg",
+      "58": "objPatrol",
+      "59": "curtain",
+      "60": "missZone",
+      "99": "dsTypeHeight",
+      "1024": "digest"
+    },
+    "home_card_state_display_mapping": {
+      "0": "UNKNOWN",
+      "1": "INITIAL",
+      "2": "SLEEPING",
+      "3": "WAITING",
+      "5": "CLEAN",
+      "6": "BACK_TO_DOCK",
+      "7": "REMOTE",
+      "8": "CHARGING",
+      "9": "CHARGE_ERROR",
+      "10": "PAUSE",
+      "11": "SPOT_CLEAN",
+      "12": "MALFUNCTIONING",
+      "14": "UPDATING",
+      "15": "RUB_TO_DOCK",
+      "16": "GOTO_TARGET",
+      "17": "ZONED_CLEAN",
+      "18": "SEGMENT_CLEAN",
+      "22": "COLLECTING_DUST",
+      "23": "WASHING_DUSTER",
+      "25": "WASHING_DUSTER",
+      "26": "BACK_TO_DOCK_WASHING_DUSTER",
+      "28": "VOICE_CHATTING",
+      "29": "QUICK_BUILDING_MAP",
+      "30": "EGG_ATTACK",
+      "32": "PATROL",
+      "33": "SETUP_MOP",
+      "34": "TEARDOWN_MOP",
+      "36": "EXHIBITIONMODE",
+      "37": "DANCE",
+      "38": "TIDY_UP_HOUSEWORK",
+      "39": "REMOTE_PICKUP",
+      "40": "EMERGENCY_STOP",
+      "100": "FULL_CHARGE",
+      "101": "OFF_LINE",
+      "102": "UNKNOWN",
+      "103": "LOCKED"
+    },
+    "state_lookup_function": 4932,
+    "obstacle_lookup_function": 5028,
+    "cleaning_mode_constants": {
+      "CustomCleanMode": 106,
+      "CustomWaterMode": 204,
+      "CustomMopMode": 302,
+      "CleanModeNormal": 102,
+      "CleanModeZero": 105,
+      "CleanModeZeroTwo": 109,
+      "CleanModeMaxPlus": 108,
+      "WaterModeZero": 200,
+      "WaterModeNormal": 201,
+      "WaterModeMiddle": 202,
+      "WaterModeUserCustom": 207,
+      "CleanRouteDailyMode": 300,
+      "CleanRouteSubtlyMode": 301,
+      "CleanRouteDeepSlowMode": 303,
+      "CleanRouteFastMode": 304,
+      "CleanRouteDeepSlowPearlMode": 305,
+      "SmartCleanMode": 110,
+      "SmartWaterMode": 209,
+      "SmartMopMode": 306
+    },
+    "wash_phase": {
+      "11": "RUNNING",
+      "17": "PUMPING"
+    },
+    "dock_return_substate_resource_keys": {
+      "1": "backdock_substate_washing_mop",
+      "2": "backdock_substate_setup_mop",
+      "3": "backdock_substate_teardown_mop",
+      "4": "backdock_substate_collecting_dust",
+      "6": "backdock_substate_change_mop"
+    }
+  },
+  "obstacle_entries": {
+    "0": {
+      "resource_key": "map_object_name_xian",
+      "english_gloss": "Cable",
+      "scope": "shared_and_a144"
+    },
+    "1": {
+      "resource_key": "map_object_name_baba",
+      "english_gloss": "Pet waste",
+      "scope": "shared_and_a144"
+    },
+    "2": {
+      "resource_key": "map_object_name_shoe",
+      "english_gloss": "Shoe",
+      "scope": "shared_and_a144"
+    },
+    "3": {
+      "resource_key": "map_object_name_dizuo",
+      "english_gloss": "Base",
+      "scope": "shared_and_a144"
+    },
+    "4": {
+      "resource_key": "map_object_name_dizuo",
+      "english_gloss": "Base",
+      "scope": "shared_and_a144"
+    },
+    "5": {
+      "resource_key": "map_object_name_chapai",
+      "english_gloss": "Power strip",
+      "scope": "shared_and_a144"
+    },
+    "9": {
+      "resource_key": "map_object_name_tizhongcheng",
+      "english_gloss": "Scale",
+      "scope": "shared_and_a144"
+    },
+    "10": {
+      "resource_key": "map_object_name_zhiwu",
+      "english_gloss": "Plant",
+      "scope": "shared_and_a144"
+    },
+    "18": {
+      "resource_key": "map_obstacles_title18",
+      "english_gloss": "Unresolved",
+      "scope": "shared_and_a144"
+    },
+    "25": {
+      "resource_key": "map_object_name_poqi",
+      "english_gloss": "Ramp",
+      "scope": "shared_and_a144"
+    },
+    "26": {
+      "resource_key": "map_object_name_henggan",
+      "english_gloss": "Horizontal bar",
+      "scope": "shared_and_a144"
+    },
+    "27": {
+      "resource_key": "map_object_name_henggan",
+      "english_gloss": "Horizontal bar",
+      "scope": "shared_and_a144"
+    },
+    "34": {
+      "resource_key": "map_object_name_zhiwu",
+      "english_gloss": "Plant",
+      "scope": "shared_and_a144"
+    },
+    "42": {
+      "resource_key": "map_obstacles_title",
+      "english_gloss": "Generic obstacle",
+      "scope": "shared_and_a144"
+    },
+    "48": {
+      "resource_key": "map_object_name_loosewire",
+      "english_gloss": "Loose wire",
+      "scope": "shared_and_a144"
+    },
+    "49": {
+      "resource_key": "map_object_name_cat",
+      "english_gloss": "Cat",
+      "scope": "shared_and_a144"
+    },
+    "50": {
+      "resource_key": "map_object_name_dog",
+      "english_gloss": "Dog",
+      "scope": "shared_and_a144"
+    },
+    "51": {
+      "resource_key": "map_object_name_curledfabric",
+      "english_gloss": "Curled fabric",
+      "scope": "shared_and_a144"
+    },
+    "54": {
+      "resource_key": "map_object_name_floormirror",
+      "english_gloss": "Floor mirror",
+      "scope": "shared_and_a144"
+    },
+    "65": {
+      "resource_key": "map_object_name_greenplant",
+      "english_gloss": "Green plant",
+      "scope": "shared_and_a144"
+    },
+    "66": {
+      "resource_key": "map_object_name_curledfabric",
+      "english_gloss": "Curled fabric",
+      "scope": "a144"
+    },
+    "67": {
+      "resource_key": "map_object_name_thinhanger",
+      "english_gloss": "Thin hanger",
+      "scope": "shared_and_a144"
+    },
+    "69": {
+      "resource_key": "map_object_name_plasticbag",
+      "english_gloss": "Plastic bag",
+      "scope": "shared_and_a144"
+    },
+    "70": {
+      "resource_key": "map_object_name_paperbag",
+      "english_gloss": "Paper bag",
+      "scope": "shared_and_a144"
+    },
+    "81": {
+      "resource_key": "map_object_name_card",
+      "english_gloss": "Card",
+      "scope": "a144"
+    }
+  },
+  "a144": {
+    "obstacle_lookup_function": 8329,
+    "obstacle_offset_range": [
+      2524,
+      3126
+    ],
+    "map_payloads": {
+      "29": {
+        "meaning": "Stuck points",
+        "payload": "u16 x,y,value (unknown)",
+        "parser_line": 5269
+      },
+      "41": {
+        "meaning": "Cleaning problem locations",
+        "payload": "u16 x,y; u32 code",
+        "parser_line": 5416
+      },
+      "42": {
+        "meaning": "Dirty regions",
+        "payload": "u16 type; 8 u16 coordinates",
+        "parser_line": 5433
+      },
+      "43": {
+        "meaning": "Ignored dirty regions",
+        "payload": "u16 type; 8 u16 coordinates",
+        "parser_line": 5447
+      },
+      "44": {
+        "meaning": "Extendable side brush positions",
+        "payload": "u16 x,y",
+        "parser_line": 5461
+      },
+      "45": {
+        "meaning": "Dirt regions with photo references",
+        "payload": "u16 type; 8 u16 coordinates; 16-byte image ID; optional u8 status at 34",
+        "parser_line": 5476
+      },
+      "46": {
+        "meaning": "Mop error points",
+        "payload": "u8 error,suberror; u16 x,y",
+        "parser_line": 5495
+      },
+      "48": {
+        "meaning": "Long-pile carpet counts",
+        "payload": "u32 id,total,longhaired",
+        "parser_line": 5528
+      },
+      "50": {
+        "meaning": "Servo raise/lower points",
+        "payload": "u16 x,y; u8 type",
+        "parser_line": 5568
+      },
+      "51": {
+        "meaning": "Sensor debug info",
+        "payload": "u16 x,y; u8 type,status",
+        "parser_line": 5586
+      },
+      "52": {
+        "meaning": "Low clearance",
+        "payload": "u32 type; 8 u16 coordinates",
+        "parser_line": 5606
+      },
+      "57": {
+        "meaning": "Path angles",
+        "payload": "u32 raw; units unknown",
+        "parser_line": 5691
+      },
+      "59": {
+        "meaning": "Curtains",
+        "payload": "8 u16 coordinates; u16 status,count",
+        "parser_line": 5721
+      },
+      "60": {
+        "meaning": "Missed cleaning regions",
+        "payload": "u8 id,reason,count,seqtype; u16 fan,water,mop,moptype; 8 u16 coordinates; u8 repeat-clean state at 28; optional mopPower at 30",
+        "parser_line": 5737
+      },
+      "99": {
+        "meaning": "Threshold type/height",
+        "payload": "8 u16 coordinates; u32 height; u16 type; units unknown",
+        "parser_line": 5771
+      }
+    },
+    "sensor_info": {
+      "block": 51,
+      "fields": [
+        "u16 x",
+        "u16 y",
+        "u8 type",
+        "u8 status"
+      ],
+      "types": {
+        "1": {
+          "name": "bumper",
+          "status": {
+            "1": "left_h",
+            "2": "center_h",
+            "3": "right_h",
+            "4": "left_l",
+            "5": "center_l",
+            "6": "right_l",
+            "7": "left_h",
+            "8": "center_h",
+            "9": "right_h",
+            "10": "left_l",
+            "11": "center_l",
+            "12": "right_l"
+          }
+        },
+        "2": {
+          "name": "lds",
+          "status": {
+            "13": "lds_none",
+            "14": "lds_up",
+            "15": "lds_down"
+          }
+        },
+        "3": {
+          "name": "mbrush",
+          "status": {
+            "16": "mbrush_up",
+            "17": "mbrush_down"
+          }
+        }
+      },
+      "bumper_colors": {
+        "1-3": "#FF453A",
+        "4-6": "black",
+        "7-12": "gray"
+      },
+      "evidence_refs": {
+        "type_function": 10677,
+        "type_offset": 15495,
+        "renderer_function": 18855,
+        "asset_arrays_function": 18826,
+        "asset_functions": [
+          18872,
+          18873,
+          18874,
+          18875,
+          18876,
+          18877,
+          18878,
+          18879,
+          18880,
+          18881,
+          18882
+        ],
+        "parser_line": 5586
+      }
+    },
+    "debug_display_bitmask": {
+      "NONE": 0,
+      "BRUSH": 1,
+      "MOPERR": 2,
+      "STEER": 4,
+      "SENSOR_BUMPER": 8,
+      "SENSOR_LDS": 16,
+      "HIDE_PLAN_BG": 32
+    },
+    "steering_icon_mapping": {
+      "0": "steer_down",
+      "1": "steer_ds",
+      "2": "steer_carpet",
+      "3": "steer_stuck"
+    },
+    "steering_evidence": {
+      "renderer": 18853,
+      "array": 18826,
+      "asset_functions": [
+        18868,
+        18869,
+        18870,
+        18871
+      ]
+    }
+  },
+  "limitations": [
+    "Shared home-card UI state mappings are not necessarily raw robot values.",
+    "English obstacle glosses are provisional translations.",
+    "Physical meaning of bumper high/low and repeated groups unverified.",
+    "No command support implied; map payloads are summaries not full decoders."
+  ]
+}
