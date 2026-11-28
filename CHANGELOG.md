@@ -1,5 +1,9 @@
 # Changelog
 
+## Plugin tooling 1.0.0 — 2026-11-28
+
+Desktop plugin downloader with visible email, masked verification code, searchable regional product catalogue, bounded HTTPS downloads, hash reporting, duplicate handling and offline extraction of known analysis files. Existing CLI retained. Synthetic backend and Tk integration tests included.
+
 ## 0.10.3 — 2026-11-28
 
 Validate 2,062 exception records across 1,596 functions; conservative exception edges account for 18,487 previously unreached instructions. Track 17,360 local constant-write candidates, 670 nonadjacent origins. Preliminary classification of 19 multi-write groups, original exception record diagram and offline tool. No runtime testing; cross-block dataflow remains open.

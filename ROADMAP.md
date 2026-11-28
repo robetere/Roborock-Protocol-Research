@@ -45,7 +45,7 @@ After initial dynamic validation: versioned hypothesis-driven tests, explicit co
 | ID | Item | Boundary |
 |---|---|---|
 | UI-01 | Offline research GUI | Catalogue search, evidence filters, diagrams, synthetic bit/hex decoder, comparisons; JSON/CLI canonical |
-| UI-02 | Plugin downloader GUI | Plugin catalogue, downloads, offline analysis extraction; no stored credentials |
+| UI-02 | Plugin downloader GUI | Implemented; live Windows regression and community feedback remain |
 | UI-03 | LAB GUI | Phase C only |
 | MODEL-01 | S7 and other models | After a144 baseline unless needed for a static conflict |
 | CS-01 | Control Station integration | Separate detected/manual furniture, obstacle and hardware layers; evidence-qualified telemetry |

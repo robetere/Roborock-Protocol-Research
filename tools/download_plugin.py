@@ -26,9 +26,11 @@ def matching(rows, model=None, product_id=None):
     q = model.strip().casefold() if model else None
     return [(m,p) for m,p in rows if (q is None or q in (m.casefold(),m.rsplit(".",1)[-1].casefold())) and (product_id is None or p==product_id)]
 
-async def download(url, output):
+async def download(url, output, progress=lambda done,total: None, session_factory=None):
     import aiohttp
-    async with aiohttp.ClientSession(timeout=aiohttp.ClientTimeout(total=180),trust_env=False) as session:
+    if session_factory is None:
+        session_factory=lambda: aiohttp.ClientSession(timeout=aiohttp.ClientTimeout(total=180),trust_env=False)
+    async with session_factory() as session:
         for _ in range(6):
             u=urlsplit(url)
             if u.scheme!="https" or not u.hostname or u.username or u.password:
@@ -53,7 +55,8 @@ async def download(url, output):
                                 raise ValueError("Plugin too large")
                             f.write(chunk)
                             digest.update(chunk)
-                    if not total or not zipfile.is_zipfile(output):
+                        progress(total,response.content_length)
+                    if not total or (response.content_length is not None and total!=response.content_length) or not zipfile.is_zipfile(output):
                         raise ValueError("Expected ZIP package")
                     complete=True
                 finally:
@@ -62,7 +65,7 @@ async def download(url, output):
                 print("Saved:",output)
                 print("Bytes:",total)
                 print("SHA-256:",digest.hexdigest())
-                return
+                return {'path':str(output),'bytes':total,'sha256':digest.hexdigest()}
         raise RuntimeError("Too many redirects")
 
 async def main(args):
