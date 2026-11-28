@@ -62,3 +62,7 @@ All three previously unresolved headers are now resolved using the corrected ext
 ## v0.10.2 flow and grouping
 
 Original bundle rechecked. 84,599 relative branch sites and 34,802 closure references audited; no invalid targets reported by normal-flow approximation. 174,556 basic-block candidates. Exception edges and full generator semantics remain unmodeled. 9,820 object sites grouped into 7,121 ordered or 7,010 unordered content groups, no source sites excluded. Eight more app tables. See [flow and grouping](flow-groups.md).
+
+## v0.10.3 exception and constant audit
+
+All 2,062 exception-handler records validate, including Catch target instruction. Conservative exception graph reaches 18,487 additional instructions; 6,938 remain unreached by the approximation, not proven dead. Local constant tracking found 17,360 candidate writes including 670 nonadjacent origins and 19 multi-write groups preliminarily reviewed. Generator, cross-block tracking, broader candidate and module review remain open. See [exception audit](exception-audit.md).

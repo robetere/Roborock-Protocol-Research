@@ -239,3 +239,37 @@ class Tests(unittest.TestCase):
         self.assertEqual(sum(t["groups"] for t in c["grouping"]["by_kind"].values()),7010)
         self.assertEqual(len(c["tables"]),8)
         ET.parse(root/"diagrams/a144/enum-grouping.svg")
+
+    def test_exception_audit(self):
+        import json,struct,sys
+        from pathlib import Path
+        import xml.etree.ElementTree as ET
+        root=Path(__file__).resolve().parents[1]
+        sys.path.insert(0,str(root/"tools"))
+        try:
+            from audit_hbc_exceptions import audit,local_writes
+            b=bytearray(180)
+            struct.pack_into("<QI",b,0,0x1f1903c103bc1fc6,96)
+            struct.pack_into("<I",b,32,len(b))
+            struct.pack_into("<I",b,40,1)
+            struct.pack_into("<4I",b,128,144,7,156,0x08000000)
+            b[144:151]=bytes([95,0,93,1,92,1,136])
+            struct.pack_into("<4I",b,156,1,0,2,2)
+            d=audit(bytes(b))
+            self.assertEqual(d["errors"],[])
+            self.assertEqual(d["counts"]["valid_handler_records"],1)
+            self.assertEqual(d["counts"]["catch_opcode_targets"],1)
+            self.assertEqual(d["counts"]["exception_edge_recovered"],2)
+            struct.pack_into("<I",b,168,3)
+            self.assertTrue(audit(bytes(b))["errors"])
+            ins={0:(3,(0,),2),2:(110,(1,5),5),5:(8,(2,1),8),8:(64,(0,2,1),13)}
+            self.assertEqual(local_writes(ins,{0})[0]["constant_offset"],2)
+            self.assertFalse(local_writes(ins,{0})[0]["adjacent"])
+            self.assertEqual(local_writes(ins,{0,8}),[])
+        finally:
+            sys.path.pop(0)
+        c=json.loads((root/"catalogues/a144-exceptions-v0.10.3.json").read_text())
+        self.assertEqual(c["counts"]["handler_records"],2062)
+        self.assertEqual(c["counts"]["normal_unreached"]-c["counts"]["exception_edge_recovered"],6938)
+        self.assertEqual(len(c["multi_write_review"]),19)
+        ET.parse(root/"diagrams/a144/hermes-exception-record.svg")

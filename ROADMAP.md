@@ -65,3 +65,6 @@ No backlog item is approved for execution merely by inclusion.
 
 - [x] Normal-flow branch and explicit function-reference boundary audit; exact literal grouping
 - [ ] Exception-aware control flow, generator semantics, cross-block register tracking and semantic module attribution
+
+- [x] Exception table layout and conservative exception-edge audit; bounded local constant tracking; 19 multi-write groups preliminarily classified
+- [ ] Generator semantics, cross-block register tracking, full module attribution and candidate disposition

@@ -2,10 +2,11 @@
 
 Independent research into Roborock binary maps, sensor telemetry, hardware capabilities and undocumented enumerations.
 
-**Experimental snapshot 0.10.2 — 28 November 2026.** Static findings are not guarantees of firmware behaviour. Not affiliated with Roborock; no worldwide-first claim.
+**Experimental snapshot 0.10.3 — 28 November 2026.** Static findings are not guarantees of firmware behaviour. Not affiliated with Roborock; no worldwide-first claim.
 
 - [Download a model-specific plugin](docs/plugin-download.md) — generic downloader with regional product selection.
 - [Static analysis roadmap](ROADMAP.md) — active phase and acceptance gate.
+- [Exception and local constant audit](docs/a144/exception-audit.md) — handler layout, structural validation and candidate review.
 - [Normal-flow and candidate grouping audit](docs/a144/flow-groups.md) — branch target validation and exact literal grouping.
 - [Extended enumeration inventory](docs/a144/enum-extended.md) — mixed literals, arrays, writes and switch-target validation.
 - [Enumeration inventory](docs/a144/enum-inventory.md) — 2,438 literal candidates, reproducible scanner and additional enum tables.

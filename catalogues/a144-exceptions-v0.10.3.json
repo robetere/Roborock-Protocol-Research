@@ -1,0 +1,191 @@
+{
+  "schema": 1,
+  "revision": "0.10.3",
+  "source": {
+    "model": "roborock.vacuum.a144",
+    "product_id": 146,
+    "version": 96,
+    "bundle_sha256": "9267b5c5e5f265a3e6394b95bbf617510b8d4dacbbf2cdae03a974029e33f204",
+    "plugin_sha256": "4ab99db127106ce2116ab010fcafda3b740df4faea6f0f609237f7ddb059ce1b"
+  },
+  "counts": {
+    "functions": 34803,
+    "normal_unreached": 25425,
+    "exception_aware_unreached": 6938,
+    "exception_edge_recovered": 18487,
+    "local_constant_writes": 17360,
+    "nonadjacent_constant_writes": 670,
+    "fresh_object_constant_writes": 12512,
+    "fresh_objects_with_multiple_constant_writes": 19,
+    "handler_functions": 1596,
+    "handler_records": 2062,
+    "valid_handler_records": 2062,
+    "catch_opcode_targets": 2062
+  },
+  "errors": [],
+  "handler_layout": {
+    "header": "u32 count",
+    "record_bytes": 12,
+    "fields": [
+      [
+        "start",
+        0,
+        4
+      ],
+      [
+        "end_exclusive",
+        4,
+        4
+      ],
+      [
+        "target",
+        8,
+        4
+      ]
+    ],
+    "note": "All offsets relative to function bytecode; end may equal function bytecode size. Table aligned to 4 bytes. Extended header follows its actual packed layout."
+  },
+  "reference": "https://github.com/P1sec/hermes-dec/blob/2e796663e1fedb93dca51060797ebf3327b3fedb/src/hermes_dec/parsers/hbc_file_parser.py",
+  "multi_write_review": [
+    {
+      "function_id": 6532,
+      "object_offset": 516,
+      "constant_write_count": 2,
+      "observation": "layout properties",
+      "disposition": "preliminary classification"
+    },
+    {
+      "function_id": 7636,
+      "object_offset": 545,
+      "constant_write_count": 2,
+      "observation": "layout properties",
+      "disposition": "preliminary classification"
+    },
+    {
+      "function_id": 11848,
+      "object_offset": 43,
+      "constant_write_count": 57,
+      "observation": "graphics node type library enumeration",
+      "disposition": "preliminary classification"
+    },
+    {
+      "function_id": 13263,
+      "object_offset": 98,
+      "constant_write_count": 3,
+      "observation": "interpolation/extrapolation library labels",
+      "disposition": "preliminary classification"
+    },
+    {
+      "function_id": 14150,
+      "object_offset": 430,
+      "constant_write_count": 2,
+      "observation": "map UI bookkeeping",
+      "disposition": "preliminary classification"
+    },
+    {
+      "function_id": 15052,
+      "object_offset": 246,
+      "constant_write_count": 2,
+      "observation": "layout properties",
+      "disposition": "preliminary classification"
+    },
+    {
+      "function_id": 17412,
+      "object_offset": 956,
+      "constant_write_count": 2,
+      "observation": "image dimensions",
+      "disposition": "preliminary classification"
+    },
+    {
+      "function_id": 17641,
+      "object_offset": 1340,
+      "constant_write_count": 2,
+      "observation": "SVG rendering attributes",
+      "disposition": "preliminary classification"
+    },
+    {
+      "function_id": 18312,
+      "object_offset": 79,
+      "constant_write_count": 2,
+      "observation": "visibility/editing flags",
+      "disposition": "preliminary classification"
+    },
+    {
+      "function_id": 18376,
+      "object_offset": 79,
+      "constant_write_count": 2,
+      "observation": "visibility/editing flags",
+      "disposition": "preliminary classification"
+    },
+    {
+      "function_id": 18424,
+      "object_offset": 17,
+      "constant_write_count": 2,
+      "observation": "visibility/editing flags",
+      "disposition": "preliminary classification"
+    },
+    {
+      "function_id": 22050,
+      "object_offset": 2084,
+      "constant_write_count": 2,
+      "observation": "SVG rendering attributes",
+      "disposition": "preliminary classification"
+    },
+    {
+      "function_id": 22050,
+      "object_offset": 2653,
+      "constant_write_count": 2,
+      "observation": "SVG rendering attributes",
+      "disposition": "preliminary classification"
+    },
+    {
+      "function_id": 22119,
+      "object_offset": 49,
+      "constant_write_count": 9,
+      "observation": "network library connection type enumeration",
+      "disposition": "preliminary classification"
+    },
+    {
+      "function_id": 22119,
+      "object_offset": 147,
+      "constant_write_count": 4,
+      "observation": "network library cellular generation enumeration",
+      "disposition": "preliminary classification"
+    },
+    {
+      "function_id": 24830,
+      "object_offset": 3644,
+      "constant_write_count": 2,
+      "observation": "layout properties",
+      "disposition": "preliminary classification"
+    },
+    {
+      "function_id": 25627,
+      "object_offset": 21,
+      "constant_write_count": 2,
+      "observation": "carpet setting request construction; parameter-dependent, not an enum; further RPC review",
+      "disposition": "preliminary classification"
+    },
+    {
+      "function_id": 30789,
+      "object_offset": 301,
+      "constant_write_count": 2,
+      "observation": "loading/refresh flags",
+      "disposition": "preliminary classification"
+    },
+    {
+      "function_id": 32909,
+      "object_offset": 658,
+      "constant_write_count": 2,
+      "observation": "scroll view properties",
+      "disposition": "preliminary classification"
+    }
+  ],
+  "limitations": [
+    "All protected instructions conservatively linked to catch target; overapproximates actual throws.",
+    "Remaining 6,938 instructions are not proven dead. Generator semantics remain simplified.",
+    "Local constant origins only; facts reset on block leaders and unmodelled opcodes. No cross-block dataflow or complete object reconstruction.",
+    "19 multi-write candidates preliminarily inspected, not full module attribution or complete candidate disposition.",
+    "No runtime evidence."
+  ]
+}

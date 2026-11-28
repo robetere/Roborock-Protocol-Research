@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.10.3 — 2026-11-28
+
+Validate 2,062 exception records across 1,596 functions; conservative exception edges account for 18,487 previously unreached instructions. Track 17,360 local constant-write candidates, 670 nonadjacent origins. Preliminary classification of 19 multi-write groups, original exception record diagram and offline tool. No runtime testing; cross-block dataflow remains open.
+
 ## 0.10.2 — 2026-11-28
 
 Normal-flow boundary audit (84,599 relative branch sites, 34,802 closure references), literal grouping (7,010 unordered content groups with all 9,820 sites preserved), eight additional application tables, offline review tools. Exception/generator semantics, dynamic data-flow and candidate disposition remain open.
