@@ -38,3 +38,7 @@ Central RPC module and default/alternate method tables located. 388 distinct nam
 ## v0.6 read-consumer sweep
 
 134 lexical read candidates indexed; 118 matched to 105 wrapper names, 95 have result co-occurrence hints. 26 selected response consumers inspected, five UI/batch gates traced. Remaining candidates need register/data-flow review; name matching is not a call graph. Three unresolved function headers remain. See [read consumers](read-consumers.md). No runtime testing.
+
+## v0.7 timeline and map consumers
+
+19 selected event display branches (including unresolved helper meanings), keyed and packed cleaning settings, dynamic-map difference and data consumer traces, preliminary particular-status bitset construction. Source hashes rechecked. Full payload dictionary, timestamp units, difference discriminator semantics, complete selector ordering and dock/estimate scaling remain open. See [timeline and dynamic map](timeline-dynamic-map.md).

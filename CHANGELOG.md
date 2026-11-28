@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.0 — 2026-11-28
+
+Trace timeline event envelope and 19 display branches, two cleaning-setting encodings, dynamic-map nonce/data ID and particular-status selector construction. Four original diagrams, offline packed-setting decoder and synthetic tests. Raw units, full selector ordering and physical support unresolved.
+
 ## 0.6.0 — 2026-11-28
 
 Read-oriented coverage ledger: 134 names, 118 matched to 105 wrapper names, 95 with result-property co-occurrence. 26 selected response traces including revisits, five capability gates, three original diagrams. Voxel debug getter observed as a status switch, not established point cloud data. Static only.

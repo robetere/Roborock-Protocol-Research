@@ -108,3 +108,21 @@ class Tests(unittest.TestCase):
         self.assertFalse(any(v["hardware_verified"] for v in d["method_coverage"].values()))
         for name in ("map-beautification-status","offline-map-status","clean-timeline"):
             ET.parse(root/"diagrams/a144"/(name+".svg"))
+
+    def test_timeline_map_catalogue(self):
+        import json,importlib.util
+        import xml.etree.ElementTree as ET
+        from pathlib import Path
+        root=Path(__file__).resolve().parents[1]
+        d=json.loads((root/"catalogues/a144-timeline-map-v0.7.json").read_text())
+        self.assertEqual(len(d["timeline"]["event_display_branches"]),19)
+        self.assertFalse(d["hardware_verified"])
+        spec=importlib.util.spec_from_file_location("timeline_settings",root/"tools/decode_timeline_settings.py")
+        m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
+        a=m.decode_packed_settings(3|(9<<4)|(5<<8)|(12<<12)|(2<<17)|(7<<20))
+        self.assertEqual((a["format_selector"],a["fan_before_conversion"],a["water_before_conversion"],a["mop_route_before_conversion"],a["sequence_type"],a["mop_type_raw"],a["mop_power_raw"]),(0,103,209,305,12,2,7))
+        b=m.decode_packed_settings(4|(45<<4)|(11<<10)|(3<<14)|(1<<16))
+        self.assertEqual((b["format_selector"],b["fan_before_conversion"],b["water_before_conversion"],b["mop_route_before_conversion"],b["sequence_type"],b["mop_type_display"],b["mop_power_display"]),(1,104,245,311,3,-1,-1))
+        with self.assertRaises(ValueError):m.decode_packed_settings(-1)
+        for name in ("timeline-event","timeline-settings-0","timeline-settings-1","dynamic-map"):
+            ET.parse(root/"diagrams/a144"/(name+".svg"))

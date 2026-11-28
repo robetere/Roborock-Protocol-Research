@@ -1,0 +1,406 @@
+{
+  "schema": 1,
+  "revision": "0.7.0",
+  "source": {
+    "model": "roborock.vacuum.a144",
+    "product_id": 146,
+    "zip_sha256": "4ab99db127106ce2116ab010fcafda3b740df4faea6f0f609237f7ddb059ce1b",
+    "bundle_sha256": "9267b5c5e5f265a3e6394b95bbf617510b8d4dacbbf2cdae03a974029e33f204",
+    "hermes_version": 96
+  },
+  "evidence": "static consumer traces",
+  "hardware_verified": false,
+  "timeline": {
+    "methods": [
+      "get_rt_clean_detail",
+      "get_clean_detail"
+    ],
+    "consumer": 17502,
+    "request_shapes": {
+      "live": {
+        "type": 0,
+        "from": "app-computed offset"
+      },
+      "history": {
+        "begin": "startTime",
+        "type": 0,
+        "id": 0,
+        "from": "app-computed offset"
+      }
+    },
+    "response_fields": [
+      "result.more",
+      "result.events",
+      "result.from"
+    ],
+    "event_fields": {
+      "i": {
+        "meaning": "event kind selector",
+        "function": 17539,
+        "offset": 20
+      },
+      "t": {
+        "meaning": "ordering field; units unknown",
+        "function": 17503,
+        "offset": 6
+      },
+      "e": {
+        "meaning": "event-specific keyed payload",
+        "function": 17504,
+        "offset": 37
+      }
+    },
+    "event_display_branches": {
+      "11": {
+        "function": 17539,
+        "branch_offset": 2695,
+        "interpretation": "Conditional robot state transition; low battery, error, remote/tidy UI branches",
+        "resource_refs": "clean_node_robot_error; clean_node_low_battery_to_back_charge",
+        "conditional": true
+      },
+      "13": {
+        "function": 17539,
+        "branch_offset": 2590,
+        "interpretation": "Cleaning display branch; exact meaning unresolved",
+        "resource_refs": "main_page_clean_3",
+        "conditional": true
+      },
+      "21": {
+        "function": 17539,
+        "branch_offset": 896,
+        "interpretation": "Cleaning setting/mode changes",
+        "resource_refs": "clean_node_manual_switch_cparam; clean_node_voice_switch_cparam",
+        "conditional": true
+      },
+      "22": {
+        "function": 17539,
+        "branch_offset": 2238,
+        "interpretation": "Conditional quiet cleaning or pet deep cleaning",
+        "resource_refs": "clean_node_silent_reduce_clean; clean_node_pet_deep_clean",
+        "conditional": true
+      },
+      "45": {
+        "function": 17539,
+        "branch_offset": 818,
+        "interpretation": "Mop raised for carpet",
+        "resource_refs": "clean_node_mop_up_clean_carpet",
+        "conditional": true
+      },
+      "46": {
+        "function": 17539,
+        "branch_offset": 740,
+        "interpretation": "Chassis raised for carpet",
+        "resource_refs": "clean_node_underpan_up_clean_carpet",
+        "conditional": true
+      },
+      "52": {
+        "function": 17539,
+        "branch_offset": 4033,
+        "interpretation": "Mop washing family, conditional mode/temperature display",
+        "resource_refs": "WashTowelModeMap",
+        "conditional": true
+      },
+      "54": {
+        "function": 17539,
+        "branch_offset": 3896,
+        "interpretation": "Dust collection",
+        "resource_refs": "dust_collection_title",
+        "conditional": true
+      },
+      "55": {
+        "function": 17539,
+        "branch_offset": 3821,
+        "interpretation": "Mop installation",
+        "resource_refs": "clean_node_setup_mop",
+        "conditional": true
+      },
+      "56": {
+        "function": 17539,
+        "branch_offset": 3746,
+        "interpretation": "Mop removal",
+        "resource_refs": "clean_node_unsetup_mop",
+        "conditional": true
+      },
+      "57": {
+        "function": 17539,
+        "branch_offset": 3450,
+        "interpretation": "Mop changing",
+        "resource_refs": "clean_node_mop_change_finish_desc",
+        "conditional": true
+      },
+      "63": {
+        "function": 17539,
+        "branch_offset": 2380,
+        "interpretation": "Skip cleaning area",
+        "resource_refs": "clean_node_skip_clean_area",
+        "conditional": true
+      },
+      "64": {
+        "function": 17539,
+        "branch_offset": 486,
+        "interpretation": "Object tidying, conditional on payload",
+        "resource_refs": "clean_node_tidyup_content",
+        "conditional": true
+      },
+      "65": {
+        "function": 17539,
+        "branch_offset": 232,
+        "interpretation": "Object movement, conditional on payload",
+        "resource_refs": "clean_node_move_content; status_move_object",
+        "conditional": true
+      },
+      "31310": {
+        "function": 17539,
+        "branch_offset": 2546,
+        "interpretation": "Mop device description; meaning unresolved",
+        "resource_refs": "getMopDevieceDesc",
+        "conditional": true
+      },
+      "34210": {
+        "function": 17539,
+        "branch_offset": 2502,
+        "interpretation": "Mop device description; meaning unresolved",
+        "resource_refs": "getMopDevieceDesc",
+        "conditional": true
+      },
+      "41312": {
+        "function": 17539,
+        "branch_offset": 2419,
+        "interpretation": "Switch to pure cleaning",
+        "resource_refs": "clean_node_switch_to_pure_clean",
+        "conditional": true
+      },
+      "44212": {
+        "function": 17539,
+        "branch_offset": 2419,
+        "interpretation": "Switch to pure cleaning",
+        "resource_refs": "clean_node_switch_to_pure_clean",
+        "conditional": true
+      },
+      "342610": {
+        "function": 17539,
+        "branch_offset": 2458,
+        "interpretation": "Mop device description; meaning unresolved",
+        "resource_refs": "getMopDevieceDesc",
+        "conditional": true
+      }
+    },
+    "other_branches": {
+      "25": {
+        "function": 17508,
+        "offset": 56,
+        "note": "Used alongside event 21 for cleaning setting processing; no independent display label assigned."
+      },
+      "47": {
+        "function": 17504,
+        "offset": 50,
+        "payload_keys": [
+          0
+        ],
+        "observed_values": [
+          471,
+          472,
+          473,
+          474,
+          475,
+          476
+        ],
+        "note": "Used in object-related array processing; exact meaning untraced."
+      }
+    },
+    "payload_examples": {
+      "11": [
+        1,
+        112
+      ],
+      "52": [
+        521,
+        522,
+        523
+      ],
+      "54": [
+        541
+      ],
+      "65": [
+        651,
+        652
+      ],
+      "note": "Numeric keys in e; value meanings remain conditional and not fully traced."
+    }
+  },
+  "cleaning_settings": {
+    "keyed": {
+      "function": 17542,
+      "keys": {
+        "3": "cleanMode raw plus 100",
+        "4": "waterMode raw plus 200, then convertWaterMode",
+        "5": "mopMode raw plus 300",
+        "6": "cleanCount",
+        "9": "mopType (fallback -1)",
+        "11": "mopPower"
+      },
+      "note": "App handles absent values; no claim of exact defaults outside traced branches."
+    },
+    "packed": {
+      "function": 17543,
+      "layouts": {
+        "common": [
+          [
+            "fan_raw",
+            0,
+            4,
+            100
+          ],
+          [
+            "format_selector",
+            16,
+            1,
+            0
+          ],
+          [
+            "mop_type_raw",
+            17,
+            3,
+            0
+          ],
+          [
+            "mop_power_raw",
+            20,
+            3,
+            0
+          ]
+        ],
+        "format0": [
+          [
+            "water_raw",
+            4,
+            4,
+            200
+          ],
+          [
+            "mop_route_raw",
+            8,
+            4,
+            300
+          ],
+          [
+            "sequence_type",
+            12,
+            4,
+            0
+          ]
+        ],
+        "format1": [
+          [
+            "water_raw",
+            4,
+            6,
+            200
+          ],
+          [
+            "mop_route_raw",
+            10,
+            4,
+            300
+          ],
+          [
+            "sequence_type",
+            14,
+            2,
+            0
+          ]
+        ]
+      },
+      "note": "Unsigned independent representation; app water conversion remains separate; raw zero mop type/power displayed as -1. Bits 23+ untraced."
+    }
+  },
+  "dynamic_map": {
+    "diff": {
+      "consumer": 10383,
+      "call_offset": 392,
+      "request": {
+        "nonce": "cached map nonce",
+        "round": "Date.getTime()"
+      },
+      "response_path": "outer result passed to parseMapDiff (10386)",
+      "fields": [
+        "result",
+        "nonce",
+        "diff",
+        "robot_data"
+      ],
+      "result_values": [
+        0,
+        1,
+        2
+      ],
+      "note": "Nested result discriminator controls conditional refresh and difference handling; exact meanings not assigned. App uses cached nonce and guards localization/request state."
+    },
+    "data": {
+      "consumer": 10396,
+      "call_offset": 245,
+      "response_fields": [
+        "result.nonce",
+        "result.data_id",
+        "result.data"
+      ],
+      "parse_function": 10399,
+      "parser_function": 19286,
+      "note": "Per-data-ID state and update result govern merging/reload. Format of all data IDs and payload encoding not yet established.",
+      "parsed_keys": [
+        "floorMap",
+        "obstacles",
+        "dirtyNew",
+        "dirtyRect",
+        "patrol",
+        "petPatrol",
+        "objPatrol"
+      ],
+      "path_update": {
+        "function": 10394,
+        "data_id": 3,
+        "fields": [
+          "robot",
+          "mopPath",
+          "path",
+          "pathArg"
+        ],
+        "note": "Dedicated update branch for ID 3; not assertion that all ID 3 responses have all four fields."
+      }
+    },
+    "privacy": "No live map payloads, images, device details, or commands used."
+  },
+  "particular_status": {
+    "consumer": 8458,
+    "selector_function": 8455,
+    "bit_set_function": 8456,
+    "encoding": "BigInt bitset from index in ordered states Map; formatted as uppercase hex chunks; exact full ordering and chunk width require further verification",
+    "wrapper": "get_particular_status",
+    "parameter_shape": "{data: selector}",
+    "selected_names": [
+      "State",
+      "Battery",
+      "CleanTime",
+      "ErrorCode",
+      "InCleaning",
+      "InFreshState",
+      "CameraStatus",
+      "HomeSecConnectStatus",
+      "EnableHomeSecPassword",
+      "MonitorStatus",
+      "AdbumperStatus",
+      "VoiceChatStatus",
+      "DockError",
+      "RobotCommonStatus",
+      "CleanTidyStatus",
+      "Events",
+      "InMotionState"
+    ],
+    "note": "Names used by mechanical-arm status consumer; do not infer numeric bit positions from selection order. No camera or arm activation."
+  },
+  "limitations": [
+    "Partial display branch meanings only, no exhaustive event dictionary.",
+    "No timestamp units, firmware support, or runtime observations.",
+    "No proprietary code or actual user telemetry included."
+  ]
+}

@@ -24,3 +24,7 @@
 - [x] First property-reference sweep across 134 read-oriented method candidates
 - [x] Selected cleaning, dock, object-description, map setting and debug response traces
 - [ ] Review remaining candidate callers and indirect references, exact event item structures and raw units
+
+- [x] Initial timeline event envelope and selected display branches; packed settings decoder
+- [x] Trace dynamic-map nonce, data ID and update consumers
+- [ ] Exhaustive event payload dictionary and timestamp units; dynamic map diff schema; complete particular-status selector ordering
