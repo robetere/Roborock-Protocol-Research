@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "revision": "0.9.0",
+  "source": {
+    "apk_sha256": "f26660665dcb39b4688e976d16ff2dc270f31867780c3b1628f0263a6fa03203",
+    "plugin_sha256": "4ab99db127106ce2116ab010fcafda3b740df4faea6f0f609237f7ddb059ce1b",
+    "bundle_sha256": "9267b5c5e5f265a3e6394b95bbf617510b8d4dacbbf2cdae03a974029e33f204",
+    "version": 96
+  },
+  "scope": "a144 index.android.bundle only",
+  "functions": 34803,
+  "boundary_walk_complete": 34803,
+  "instruction_count": 1238750,
+  "distinct_observed_opcodes": 158,
+  "overflow_headers": [
+    {
+      "id": 0,
+      "header_offset": 13299300,
+      "code_offset": 8307808,
+      "byte_count": 120867
+    },
+    {
+      "id": 647,
+      "header_offset": 13300032,
+      "code_offset": 8496543,
+      "byte_count": 5816
+    },
+    {
+      "id": 2423,
+      "header_offset": 13301480,
+      "code_offset": 8715233,
+      "byte_count": 5847
+    },
+    {
+      "id": 12623,
+      "header_offset": 13307684,
+      "code_offset": 9951434,
+      "byte_count": 5477
+    },
+    {
+      "id": 21568,
+      "header_offset": 13313948,
+      "code_offset": 11391717,
+      "byte_count": 21424
+    },
+    {
+      "id": 22144,
+      "header_offset": 13314624,
+      "code_offset": 11500630,
+      "byte_count": 3587
+    }
+  ],
+  "resolved_prior_header_ids": [
+    647,
+    2423,
+    12623
+  ],
+  "integer_object_candidates": 1615,
+  "named_assignment_candidates": 1212,
+  "independent_reference": {
+    "repo": "P1sec/hermes-dec",
+    "commit": "2e796663e1fedb93dca51060797ebf3327b3fedb",
+    "files": [
+      "src/hermes_dec/parsers/hbc_file_parser.py",
+      "src/hermes_dec/parsers/hbc_opcodes/hbc95.py"
+    ],
+    "opcode_formats_compared": 192,
+    "format_discrepancies": 0,
+    "reference_opcode_count": 206,
+    "additional_opcodes_observed": 0
+  },
+  "limitations": [
+    "Reference table compared and second boundary walk performed, not full independent decoder execution.",
+    "No control-flow, jump target, exception table or semantic validation established.",
+    "Other APK bundles and full enumeration dispositions remain open."
+  ]
+}

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.9.0 — 2026-11-28
+
+Correct extended header extraction; all 34,803 a144 function boundaries reached; independent opcode reference comparison; offline header audit helper. Static-first roadmap with gated dynamic/LAB phases and deferred firmware/GUI work. Full independent disassembler run and semantic coverage remain open.
+
 ## 0.8.0 — 2026-11-28
 
 69 status indices, further wash submode, dynamic-map and dock display traces; cleaning estimate display units; APK native library triage; experimental read-only firmware acquisition helper. No live package retrieval, robot update or native execution. Remaining gaps explicit.

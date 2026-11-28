@@ -148,3 +148,24 @@ class Tests(unittest.TestCase):
         self.assertEqual(m.metadata({"version":"02.52.86","updatable":False,"token":"secret"}),{"version":"02.52.86","updatable":False})
         for name in ("particular-status-order","estimate-units"):
             ET.parse(root/"diagrams/a144"/(name+".svg"))
+
+    def test_bytecode_audit_header(self):
+        import struct, json, importlib.util
+        from pathlib import Path
+        root=Path(__file__).resolve().parents[1]
+        spec=importlib.util.spec_from_file_location("audit_hbc_headers",root/"tools/audit_hbc_headers.py")
+        m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
+        b=bytearray(200)
+        struct.pack_into("<QI",b,0,0x1f1903c103bc1fc6,96)
+        struct.pack_into("<I",b,32,len(b))
+        struct.pack_into("<I",b,40,1)
+        struct.pack_into("<4I",b,128,160,0,0x7a000000,0x20000000)
+        struct.pack_into("<7I",b,160,192,1,1,0,160,0,0)
+        d=m.audit(bytes(b),[""])
+        self.assertEqual(d["validated_headers_or_boundaries"],1)
+        self.assertEqual(d["overflow_headers"][0]["header_offset"],160)
+        self.assertEqual(d["instructions"],1)
+        with self.assertRaises(ValueError):m.audit(b"bad")
+        c=json.loads((root/"catalogues/a144-bytecode-audit-v0.9.json").read_text())
+        self.assertEqual(c["functions"],c["boundary_walk_complete"])
+        self.assertEqual(c["resolved_prior_header_ids"],[647,2423,12623])

@@ -2,10 +2,12 @@
 
 Independent research into Roborock binary maps, sensor telemetry, hardware capabilities and undocumented enumerations.
 
-**Experimental snapshot 0.8.0 — 28 November 2026.** Static findings are not guarantees of firmware behaviour. Not affiliated with Roborock; no worldwide-first claim.
+**Experimental snapshot 0.9.0 — 28 November 2026.** Static findings are not guarantees of firmware behaviour. Not affiliated with Roborock; no worldwide-first claim.
 
 - [Download a model-specific plugin](docs/plugin-download.md) — generic downloader with regional product selection.
-- [Firmware acquisition (experimental)](docs/firmware-acquisition.md) — read-only metadata and optional authorised package acquisition.
+- [Static analysis roadmap](ROADMAP.md) — active phase and acceptance gate.
+- [Bytecode audit](docs/a144/bytecode-audit.md) — all a144 function boundaries reached; reference comparison.
+- [Firmware acquisition (deferred, experimental)](docs/firmware-acquisition.md) — existing tool retained in backlog.
 - [Static follow-up](docs/a144/static-followup.md) — 69 status indices, cleaning estimate units, dynamic map and native inventory.
 - [Timeline and dynamic map](docs/a144/timeline-dynamic-map.md) — event branches, two packed setting formats, incremental map consumers and diagrams.
 - [Read-oriented RPC consumer audit](docs/a144/read-consumers.md) — 134-candidate coverage ledger, selected response schemas and capability gates.

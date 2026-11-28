@@ -46,3 +46,7 @@ Central RPC module and default/alternate method tables located. 388 distinct nam
 ## v0.8 six-area follow-up
 
 69-entry selective-status ordering recovered; chunk mask/shift constants still open. Additional wash submode lookup (not proven timeline IDs), dynamic diff object fields and dock display exceptions documented. Estimate display area/time units traced. 91 APK native libraries inventoried, six ELF metadata records, zero .so in a144 plugin. Native function bodies not audited. Firmware discovery endpoint identified and experimental acquisition helper added; no actual package URL or firmware image obtained. See [static follow-up](static-followup.md).
+
+## v0.9 correction
+
+All three previously unresolved headers are now resolved using the corrected extended-header offset extraction. All 34,803 a144 function boundaries reached, 1,238,750 instruction boundaries, 158 observed opcodes. 192 operand definitions match pinned hermes-dec reference, no extra 192–205 opcodes observed. Candidate counts unchanged. Full independent decoder execution, control-flow validation and enumeration dispositions remain open. See [bytecode audit](bytecode-audit.md).
