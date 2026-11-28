@@ -12,7 +12,6 @@
 - [ ] Passive hardware validation
 - [ ] S7 and other model comparison
 - [ ] Independent reproduction
-- [ ] Separate firmware research
 
 - [x] Trace generic hexadecimal capability decoder and selected callers
 - [x] Extract packed dock/robot/washing/mop-change status fields
@@ -31,6 +30,4 @@
 
 - [x] Recover 69-entry ordered selective-status map and cleaning estimate display units
 - [x] First native library inventory and selected ELF metadata checks
-- [x] Experimental read-only firmware acquisition helper
-- [ ] Live firmware metadata check (no pairing or update), package retrieval if exposed
 - [ ] Remaining timeline and dock semantics, dynamic map patch layout, selector chunk constants, native JNI tracing and function bodies

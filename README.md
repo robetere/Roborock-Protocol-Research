@@ -11,7 +11,6 @@ Independent research into Roborock binary maps, sensor telemetry, hardware capab
 - [Extended enumeration inventory](docs/a144/enum-extended.md) — mixed literals, arrays, writes and switch-target validation.
 - [Enumeration inventory](docs/a144/enum-inventory.md) — 2,438 literal candidates, reproducible scanner and additional enum tables.
 - [Bytecode audit](docs/a144/bytecode-audit.md) — all a144 function boundaries reached; reference comparison.
-- [Firmware acquisition (deferred, experimental)](docs/firmware-acquisition.md) — existing tool retained in backlog.
 - [Static follow-up](docs/a144/static-followup.md) — 69 status indices, cleaning estimate units, dynamic map and native inventory.
 - [Timeline and dynamic map](docs/a144/timeline-dynamic-map.md) — event branches, two packed setting formats, incremental map consumers and diagrams.
 - [Read-oriented RPC consumer audit](docs/a144/read-consumers.md) — 134-candidate coverage ledger, selected response schemas and capability gates.

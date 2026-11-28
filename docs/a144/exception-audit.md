@@ -64,4 +64,4 @@ Omit summary for local function/offset metadata. No literal values or proprietar
 
 ## Next
 
-Generator resume semantics, cross-block reaching definitions and dynamic object construction, conditional comparison chains, module attribution and full candidate dispositions. Static analysis remains active; no firmware acquisition, dynamic analysis or LAB.
+Generator resume semantics, cross-block reaching definitions and dynamic object construction, conditional comparison chains, module attribution and full candidate dispositions. Static analysis remains active; no dynamic analysis or LAB.

@@ -10,7 +10,7 @@ downloads/
 .venv/
 __pycache__/
 
-# Firmware candidates and private local data
+# Other private local data
 *.bin
 *.img
 *.fw

@@ -18,11 +18,11 @@ Reproducible inventory of 1,615 integer and 823 string buffered objects, 16 imme
 
 ## 0.9.0 — 2026-11-28
 
-Correct extended header extraction; all 34,803 a144 function boundaries reached; independent opcode reference comparison; offline header audit helper. Static-first roadmap with gated dynamic/LAB phases and deferred firmware/GUI work. Full independent disassembler run and semantic coverage remain open.
+Correct extended header extraction; all 34,803 a144 function boundaries reached; independent opcode reference comparison; offline header audit helper. Static-first roadmap with gated dynamic/LAB phases and deferred GUI work. Full independent disassembler run and semantic coverage remain open.
 
 ## 0.8.0 — 2026-11-28
 
-69 status indices, further wash submode, dynamic-map and dock display traces; cleaning estimate display units; APK native library triage; experimental read-only firmware acquisition helper. No live package retrieval, robot update or native execution. Remaining gaps explicit.
+69 status indices, further wash submode, dynamic-map and dock display traces; cleaning estimate display units; APK native library triage. No robot update or native execution. Remaining gaps explicit.
 
 ## 0.7.0 — 2026-11-28
 
@@ -42,7 +42,7 @@ Trace hexadecimal capability decoder, selected capability consumers and packed d
 
 ## 0.3.0 — 2026-11-28
 
-Initial broad a144 literal scan, 108 capability-index names, 40 domain tables, full 59-block visual layout atlas, coverage ledger, contributor issue template. Static evidence only; remaining enum forms and firmware not complete.
+Initial broad a144 literal scan, 108 capability-index names, 40 domain tables, full 59-block visual layout atlas, coverage ledger, contributor issue template. Static evidence only; remaining enum forms not complete.
 
 ## 0.2.0 — 2026-11-28
 

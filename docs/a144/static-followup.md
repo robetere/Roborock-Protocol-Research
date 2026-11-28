@@ -113,10 +113,6 @@ The supplied a144 plugin has zero .so files; the base APK has 91 arm64-v8a .so m
 
 The Hermes worker exports native runtime and function-call interfaces. The codec library exports JNI_OnLoad; the next pass should trace its registrations and Java callers, then review native function bodies. No assumption of firmware contents or video bypass functionality.
 
-## Firmware acquisition
-
-See [read-only acquisition guide](../firmware-acquisition.md). The firmware metadata endpoint is device-specific; an actual firmware package is not yet obtained.
-
 ## Remaining work
 
-Timeline payloads, dynamic map full patch structure, complete dock/error mappings, selector chunk constants, native call graph and firmware internals remain open. Static evidence is not runtime confirmation.
+Timeline payloads, dynamic map full patch structure, complete dock/error mappings, selector chunk constants, and native call graph remain open. Static evidence is not runtime confirmation.

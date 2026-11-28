@@ -242,20 +242,5 @@
     ],
     "method": "ZIP member inventory, SHA-256 and readelf dynamic dependencies / selected exports; no binary execution",
     "note": "APK mobile libraries are not robot firmware. Native bodies and JNI call graph not fully analysed."
-  },
-  "firmware": {
-    "apk_dex": "classes4.dex",
-    "discovery_path": "ota/firmware/{duid}/updatev2",
-    "evidence": "DEX string and python-roborock OtaApi.get_firmware_info",
-    "metadata_fields": [
-      "version",
-      "current_version",
-      "updatable",
-      "desc",
-      "release_time",
-      "force_update"
-    ],
-    "package_url": "not established",
-    "note": "Official account device-specific metadata, not generic model catalogue. No firmware upload, update, beta enrollment, flashing or robot command."
   }
 }

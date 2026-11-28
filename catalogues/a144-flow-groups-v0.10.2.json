@@ -179,6 +179,6 @@
     "Unreached instructions are not evidence of dead code.",
     "Grouping is exact decoded JSON content, not semantic equivalence. Key order and all sites retained separately. No automatic exclusions or cross-namespace merging.",
     "Counts from local scan of original hashed bundle; published grouping helper needs independent reproduction.",
-    "No runtime testing, firmware acquisition, or native execution."
+    "No runtime testing, or native execution."
   ]
 }

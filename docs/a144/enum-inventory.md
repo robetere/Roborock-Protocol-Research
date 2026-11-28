@@ -235,4 +235,4 @@ These are internal named constants in the same module. Do not assign them to the
 
 ## Next
 
-Resolve all candidate dispositions against historical catalogues, trace dynamically populated objects and mixed literals, inspect the immediate-switch target tables and comparison chains, and independently reproduce candidate counts. No runtime activity or firmware acquisition.
+Resolve all candidate dispositions against historical catalogues, trace dynamically populated objects and mixed literals, inspect the immediate-switch target tables and comparison chains, and independently reproduce candidate counts. No runtime activity.

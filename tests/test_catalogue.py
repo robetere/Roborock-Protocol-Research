@@ -127,7 +127,7 @@ class Tests(unittest.TestCase):
         for name in ("timeline-event","timeline-settings-0","timeline-settings-1","dynamic-map"):
             ET.parse(root/"diagrams/a144"/(name+".svg"))
 
-    def test_static_followup_and_firmware_tool(self):
+    def test_static_followup(self):
         import importlib.util,json
         import xml.etree.ElementTree as ET
         from pathlib import Path
@@ -139,13 +139,6 @@ class Tests(unittest.TestCase):
         self.assertEqual(d["native"]["apk_native_so_count"],91)
         self.assertEqual(d["native"]["plugin_native_so_count"],0)
         self.assertFalse(d["hardware_verified"])
-        spec=importlib.util.spec_from_file_location("get_firmware",root/"tools/get_firmware.py")
-        m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
-        self.assertEqual(m.candidate_urls({"firmwareUrl":"https://example.test/fw.bin","imageUrl":"https://example.test/image.png","downloadUrl":"http://example.test/fw.bin"}),["https://example.test/fw.bin"])
-        self.assertFalse(m.https_url("https://user:secret@example.test/x"))
-        self.assertFalse(m.https_url("file:///tmp/x"))
-        self.assertFalse(m.safe_label("../a144"))
-        self.assertEqual(m.metadata({"version":"02.52.86","updatable":False,"token":"secret"}),{"version":"02.52.86","updatable":False})
         for name in ("particular-status-order","estimate-units"):
             ET.parse(root/"diagrams/a144"/(name+".svg"))
 

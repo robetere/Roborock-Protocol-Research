@@ -17,7 +17,6 @@ Use the plugin downloader. Hash the ZIP, index.android.bundle and readable map p
 | Mop errors | open | enumerate error/suberror pairs |
 | Low space / threshold | open | type bindings and units |
 | Other enum forms | open | dynamic, string, switch, native modules |
-| Firmware | separate | not assessed |
 
 ## Control Station follow-up (not implemented)
 
@@ -45,7 +44,7 @@ Central RPC module and default/alternate method tables located. 388 distinct nam
 
 ## v0.8 six-area follow-up
 
-69-entry selective-status ordering recovered; chunk mask/shift constants still open. Additional wash submode lookup (not proven timeline IDs), dynamic diff object fields and dock display exceptions documented. Estimate display area/time units traced. 91 APK native libraries inventoried, six ELF metadata records, zero .so in a144 plugin. Native function bodies not audited. Firmware discovery endpoint identified and experimental acquisition helper added; no actual package URL or firmware image obtained. See [static follow-up](static-followup.md).
+69-entry selective-status ordering recovered; chunk mask/shift constants still open. Additional wash submode lookup (not proven timeline IDs), dynamic diff object fields and dock display exceptions documented. Estimate display area/time units traced. 91 APK native libraries inventoried, six ELF metadata records, zero .so in a144 plugin. Native function bodies not audited. See [static follow-up](static-followup.md).
 
 ## v0.9 correction
 
