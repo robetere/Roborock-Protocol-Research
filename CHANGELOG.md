@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.0 — 2026-11-28
+
+Initial RPC dictionary: 102 default and 57 alternate symbolic entries, 242 direct literal candidates, 388 distinct names after deduplication. 27 selected app parameter traces; partial response consumers including nine cleaning-estimate fields. Original call-chain and response diagrams. Static only, no robot execution or compatibility claims.
+
 ## 0.4.0 — 2026-11-28
 
 Trace hexadecimal capability decoder, selected capability consumers and packed dss/rss/wash_status/common_status fields. Document nested cleaning status and drying display units; add five original bit diagrams and offline decoder tests. No live capability values, mode semantics or raw rdt units claimed.

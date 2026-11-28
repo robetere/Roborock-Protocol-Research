@@ -1,0 +1,6279 @@
+{
+  "schema": 1,
+  "revision": "0.5.0",
+  "source": {
+    "model": "roborock.vacuum.a144",
+    "product_id": 146,
+    "zip_sha256": "4ab99db127106ce2116ab010fcafda3b740df4faea6f0f609237f7ddb059ce1b",
+    "bundle_sha256": "9267b5c5e5f265a3e6394b95bbf617510b8d4dacbbf2cdae03a974029e33f204",
+    "hermes_version": 96
+  },
+  "evidence": "static",
+  "scan": {
+    "method_table_function": 8615,
+    "default_offset": 298,
+    "alternate_offset": 282,
+    "wrapper_module": 5259,
+    "exported_closures": 342,
+    "wrappers_with_literal_or_symbol_candidate": 336,
+    "direct_wrapper_literal_candidates": 242,
+    "direct_wrapper_literal_references": 250,
+    "raw_snake_case_string_candidates": 519,
+    "referenced_strings": 409,
+    "literal_referenced_strings": 316,
+    "unique_dictionary_names": 388,
+    "method": "Heuristic instruction walk; literal scan restricted to central exported wrappers using shared dispatch environment slot. Excluded two evident parameter-key strings. Direct entries are candidates until operand/consumer tracing; no claim of exhaustive dynamic or native methods."
+  },
+  "tables": {
+    "default": {
+      "GetProp": "get_prop",
+      "GetStatus": "get_status",
+      "GetMap": "get_map",
+      "GetMapAndroid": "get_map_v1",
+      "GetMapV2": "get_map_v2",
+      "GetCustomMode": "get_custom_mode",
+      "SetCustomMode": "set_custom_mode",
+      "GetWaterBoxMode": "get_water_box_custom_mode",
+      "SetWaterBoxMode": "set_water_box_custom_mode",
+      "GetCleanSummary": "get_clean_summary",
+      "GetCleanRecord": "get_clean_record",
+      "DelCleanRecord": "del_clean_record",
+      "GetTidyUpSummary": "app_tidy_up_record_summary",
+      "GetTidyUpRecord": "app_tidy_up_record_detail",
+      "DelTidyUpRecord": "app_delete_tidy_up_record",
+      "GetTidyUpRecordMap": "app_get_tidy_up_map",
+      "GetCleanRecordMap": "get_clean_record_map",
+      "GetCleanRecordMapV2": "get_clean_record_map_v2",
+      "GetSupplies": "get_consumable",
+      "GetTimer": "get_timer",
+      "SetTimer": "set_timer",
+      "DelTimer": "del_timer",
+      "UpdTimer": "upd_timer",
+      "GetDndTimer": "get_dnd_timer",
+      "GetMultiDndTimer": "get_multi_dnd_timer",
+      "SetDndTimer": "set_dnd_timer",
+      "SetMultiDndTimer": "set_multi_dnd_timer",
+      "CloseDndTimer": "close_dnd_timer",
+      "AppStart": "app_start",
+      "AppPause": "app_pause",
+      "AppStop": "app_stop",
+      "AppSpot": "app_spot",
+      "AppCharge": "app_charge",
+      "AppRemoteControlMove": "app_rc_move",
+      "AppRemoteControlStart": "app_rc_start",
+      "AppRemoteControlEnd": "app_rc_end",
+      "ResetSupplies": "reset_consumable",
+      "TimerStart": "start_clean",
+      "GetSerialNumber": "get_serial_number",
+      "FindMe": "find_me",
+      "EnableLogUpload": "enable_log_upload",
+      "GetLogUploadStatus": "get_log_upload_status",
+      "SetSoundPackage": "dnld_install_sound",
+      "GetSoundPackageProgress": "get_sound_progress",
+      "GetCurrentSoundPackage": "get_current_sound",
+      "GetTimezone": "get_timezone",
+      "SetTimezone": "set_timezone",
+      "SetAppTimezone": "set_app_timezone",
+      "StartZonedClean": "app_zoned_clean",
+      "StopZonedClean": "stop_zoned_clean",
+      "ResumeZonedClean": "app_resume_zoned_clean",
+      "GotoTarget": "app_goto_target",
+      "GotoTargetStop": "stop_goto_target",
+      "GetCarpetMode": "get_carpet_mode",
+      "SetCarpetMode": "set_carpet_mode",
+      "GetSoundVolume": "get_sound_volume",
+      "SetSoundVolume": "change_sound_volume",
+      "TestSoundVolume": "test_sound_volume",
+      "AppWakeupRobot": "app_wakeup_robot",
+      "GetFWFeatures": "get_fw_features",
+      "GetRobotLocale": "app_get_locale",
+      "StartEditMap": "start_edit_map",
+      "EndEditMap": "end_edit_map",
+      "ResetMap": "reset_map",
+      "SaveMap": "save_map",
+      "SetLabStatus": "set_lab_status",
+      "SetSwitchMapMode": "set_switch_map_mode",
+      "GetFreshMap": "get_fresh_map",
+      "GetPersistMap": "get_persist_map",
+      "UseOldMap": "use_old_map",
+      "UseNewMap": "use_new_map",
+      "SplitSegment": "split_segment",
+      "MergeSegment": "merge_segment",
+      "NameSegment": "name_segment",
+      "SegmentClean": "app_segment_clean",
+      "StopSegmentClean": "stop_segment_clean",
+      "ResumeSegmentClean": "resume_segment_clean",
+      "GetRoomMapping": "get_room_mapping",
+      "GetRecoverMaps": "get_recover_maps",
+      "GetRecoverMap": "get_recover_map",
+      "RecoverMap": "recover_map",
+      "GetMapStatus": "get_map_status",
+      "GetSegmentStatus": "get_segment_status",
+      "DeleteSelectMap": "del_map",
+      "SetServerTimer": "set_server_timer",
+      "DeleteServerTimer": "del_server_timer",
+      "UpdateServerTimer": "upd_server_timer",
+      "GetServerTimer": "get_server_timer",
+      "UserUploadLog": "user_upload_log",
+      "GetNetworkInfo": "get_network_info",
+      "SetFdsEndpoint": "set_fds_endpoint",
+      "GetInitStatus": "app_get_init_status",
+      "ManualSegmentMap": "manual_segment_map",
+      "GetLedStatus": "get_led_status",
+      "SetLedStatus": "set_led_status",
+      "SetCustomCleanMode": "set_customize_clean_mode",
+      "GetCustomCleanMode": "get_customize_clean_mode",
+      "GetMultiMapsList": "get_multi_maps_list",
+      "GetMultiMap": "get_multi_map",
+      "RecoverMultiMap": "recover_multi_map",
+      "NameMultiMap": "name_multi_map",
+      "LoadMultiMap": "load_multi_map"
+    },
+    "alternate": {
+      "GetProp": "user.get_prop",
+      "GetStatus": "app_get_status",
+      "GetMap": "user.app_get_map",
+      "GetMapAndroid": "user.get_map_v1",
+      "GetMapV2": "user.get_map_v2",
+      "GetCustomMode": "user.get_custom_mode",
+      "SetCustomMode": "user.set_custom_mode",
+      "GetCleanSummary": "user.get_clean_summary",
+      "GetCleanRecord": "user.get_clean_record",
+      "GetCleanRecordMap": "user.get_clean_record_map",
+      "GetCleanRecordMapV2": "user.get_clean_record_map_v2",
+      "GetSupplies": "user.get_consumable",
+      "GetTimer": "user.get_timer",
+      "SetTimer": "user.set_timer",
+      "DelTimer": "user.del_timer",
+      "UpdTimer": "user.upd_timer",
+      "GetDndTimer": "user.get_dnd_timer",
+      "GetMultiDndTimer": "get_multi_dnd_timer",
+      "SetDndTimer": "user.set_dnd_timer",
+      "SetMultiDndTimer": "set_multi_dnd_timer",
+      "CloseDndTimer": "user.close_dnd_timer",
+      "AppStart": "user.app_start",
+      "AppPause": "user.app_pause",
+      "AppSpot": "user.app_spot",
+      "AppCharge": "user.app_home",
+      "AppRemoteControlMove": "user.app_rc_move",
+      "AppRemoteControlStart": "user.app_rc_start",
+      "AppRemoteControlEnd": "user.app_rc_end",
+      "ResetSupplies": "user.reset_consumable",
+      "TimerStart": "user.start_clean",
+      "GetSerialNumber": "user.get_serial_number",
+      "FindMe": "user.find_me",
+      "EnableLogUpload": "user.enable_log_upload",
+      "GetLogUploadStatus": "user.get_log_upload_status",
+      "SetSoundPackage": "user.dnld_install_sound",
+      "GetSoundPackageProgress": "user.get_sound_progress",
+      "GetCurrentSoundPackage": "user.get_current_sound",
+      "GetTimezone": "user.get_timezone",
+      "SetTimezone": "user.set_timezone",
+      "StartZonedClean": "user.app_zoned_clean",
+      "StopZonedClean": "user.stop_zoned_clean",
+      "ResumeZonedClean": "user.app_resume_zoned_clean",
+      "GotoTarget": "user.app_goto_target",
+      "GotoTargetStop": "user.stop_goto_target",
+      "GetCarpetMode": "user.get_carpet_mode",
+      "SetCarpetMode": "user.set_carpet_mode",
+      "GetSoundVolume": "user.get_sound_volume",
+      "SetSoundVolume": "user.change_sound_volume",
+      "TestSoundVolume": "user.test_sound_volume",
+      "AppWakeupRobot": "user.app_wakeup_robot",
+      "SegmentClean": "app_segment_clean",
+      "StopSegmentClean": "stop_segment_clean",
+      "ResumeSegmentClean": "resume_segment_clean",
+      "SetServerTimer": "set_server_timer",
+      "DeleteServerTimer": "del_server_timer",
+      "UpdateServerTimer": "upd_server_timer",
+      "GetServerTimer": "get_server_timer"
+    }
+  },
+  "dispatch": {
+    "module": 5259,
+    "common_wrapper_function": 5267,
+    "normal_bridge_property": "callMethod",
+    "spec_wrapper_function": 5263,
+    "notes": "Dispatch selects paths using application predicates. Static extraction is not a supported transport contract; do not send methods based on catalogue."
+  },
+  "methods": {
+    "add_mop_template_params": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5453,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_amethyst_drain_all_water": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5478,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_amethyst_self_check": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5477,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_arm_direction_move": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5504,
+          "offset": 19
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_arm_in_compartment": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5565,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_arm_move": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5505,
+          "offset": 41
+        },
+        {
+          "function_id": 5570,
+          "offset": 55
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_arm_out_compartment": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5567,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_arm_recover": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5506,
+          "offset": 17
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_backup_file_to_server": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5507,
+          "offset": 62
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_change_camera": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5508,
+          "offset": 19
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_charge": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [
+          "AppCharge"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_copy_program": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5509,
+          "offset": 81
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_del_server_backup_file": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5510,
+          "offset": 62
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_delete_program": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5511,
+          "offset": 73
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_delete_tidy_up_record": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [
+          "DelTidyUpRecord"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_delete_wifi": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5483,
+          "offset": 18
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_empty_inbuilt_water_tank": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5479,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_empty_rinse_tank_water": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5613,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_exhibition_action": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5512,
+          "offset": 25
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_exhibition_enter_exit": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5513,
+          "offset": 19
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_get_arm_joints_data": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5537,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_get_basic_info": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5538,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "wrapper_traced",
+      "response_status": "consumer_partial"
+    },
+    "app_get_carpet_deep_clean_status": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5481,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "wrapper_traced",
+      "response_status": "untraced"
+    },
+    "app_get_clean_estimate_info": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5475,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "wrapper_traced",
+      "response_status": "consumer_partial"
+    },
+    "app_get_dryer_setting": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5468,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "wrapper_traced",
+      "response_status": "consumer_partial"
+    },
+    "app_get_init_status": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [
+          "GetInitStatus"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "wrapper_traced",
+      "response_status": "consumer_partial"
+    },
+    "app_get_locale": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [
+          "GetRobotLocale"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_get_program": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5514,
+          "offset": 73
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_get_program_runtime": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5515,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_get_program_soundlist": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5516,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_get_programs_summary": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5517,
+          "offset": 31
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_get_robot_setting": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5533,
+          "offset": 18
+        },
+        {
+          "function_id": 5535,
+          "offset": 29
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "wrapper_traced",
+      "response_status": "untraced"
+    },
+    "app_get_robot_setting_array": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5534,
+          "offset": 18
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "wrapper_traced",
+      "response_status": "untraced"
+    },
+    "app_get_segment_clean_subdivision": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5550,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "wrapper_traced",
+      "response_status": "untraced"
+    },
+    "app_get_status": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": [
+          "GetStatus"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_get_tidy_up_map": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [
+          "GetTidyUpRecordMap"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_get_tidy_up_zones": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5553,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_get_wifi_list": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5482,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_get_zoned_clean_subdivision": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5563,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "wrapper_traced",
+      "response_status": "untraced"
+    },
+    "app_goto_target": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [
+          "GotoTarget"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5383,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_grip": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5566,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_ignore_dirty_objects": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5576,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_keep_alive": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5591,
+          "offset": 55
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_keep_easter_egg": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5462,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_migration_server_backup_file": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5519,
+          "offset": 42
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_modify_program": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5520,
+          "offset": 81
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_omission_area_replenish": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5618,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_open_gripper": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5522,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_pause": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [
+          "AppPause"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_pick_up": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5568,
+          "offset": 19
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_pick_up_enter_exit": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5564,
+          "offset": 19
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_program_enter_exit": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5523,
+          "offset": 73
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_put_down": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5569,
+          "offset": 19
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_rc_end": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [
+          "AppRemoteControlEnd"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_rc_lds_lifting": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5518,
+          "offset": 19
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_rc_mop": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5521,
+          "offset": 19
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_rc_move": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [
+          "AppRemoteControlMove"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_rc_roller_mop": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5526,
+          "offset": 19
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_rc_roller_mop_cover": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5525,
+          "offset": 19
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_rc_start": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [
+          "AppRemoteControlStart"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_rc_stop": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5370,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_recover_server_backup_file": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5524,
+          "offset": 62
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_resolve_prompt": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5572,
+          "offset": 19
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_resume": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5573,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_resume_build_map": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5340,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_resume_patrol": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5574,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_resume_zoned_clean": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [
+          "ResumeZonedClean"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_save_beautification_pic": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5598,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_save_program": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5527,
+          "offset": 66
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_segment_clean": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [
+          "SegmentClean"
+        ],
+        "alternate": [
+          "SegmentClean"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_segment_clean_subdivision": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5580,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_set_beautify_blocks": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5577,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_set_carpet_deep_clean_status": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5480,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_set_clean_mop_power": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5592,
+          "offset": 19
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_set_clean_mop_type": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5593,
+          "offset": 19
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_set_clean_sequence_type": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5585,
+          "offset": 203
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_set_cross_carpet_cleaning_status": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5583,
+          "offset": 18
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_set_curtains": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5575,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_set_dirty_replenish_clean_status": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5588,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_set_door_sill_blocks": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5350,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_set_dryer_setting": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5469,
+          "offset": 80
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_set_dryer_status": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5470,
+          "offset": 18
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_set_dynamic_config": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5473,
+          "offset": 35
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_set_ignore_stuck_point": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5359,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_set_low_space_zones": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5578,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_set_priority_carpet_cleaning_status": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5495,
+          "offset": 18
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_set_robot_setting": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5581,
+          "offset": 25
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_set_robot_setting_array": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5582,
+          "offset": 25
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_set_smart_cliff_forbidden": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5360,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_set_smart_door_sill": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5351,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_set_tidy_up_zones": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5599,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_skip_current_cleaning_area": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5496,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_spot": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [
+          "AppSpot"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_start": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [
+          "AppStart"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_start_build_map": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5339,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_start_collect_dust": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5405,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_start_easter_egg": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5461,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_start_object_patrol": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5610,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_start_patrol": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5611,
+          "offset": 27
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_start_pet_patrol": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5612,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_start_program": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5528,
+          "offset": 66
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_start_replenish_clean_area": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5497,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_start_tidy_up": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5614,
+          "offset": 19
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_start_wash": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5410,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_stop": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [
+          "AppStop"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_stop_collect_dust": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5406,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_stop_grasp": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5529,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_stop_wash": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5411,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_switch_dock_cool_fan": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5589,
+          "offset": 18
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_tidy_up_record_detail": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [
+          "GetTidyUpRecord"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_tidy_up_record_summary": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [
+          "GetTidyUpSummary"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_update_unsave_map": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5467,
+          "offset": 19
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_wakeup_robot": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [
+          "AppWakeupRobot"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_zoned_clean": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [
+          "StartZonedClean"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "app_zoned_clean_subdivision": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5617,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "change_sound_volume": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [
+          "SetSoundVolume"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "check_homesec_password": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5382,
+          "offset": 19
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "climbing_to_designated_floor": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5530,
+          "offset": 19
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "close_dnd_timer": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [
+          "CloseDndTimer"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "close_valley_electricity_timer": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5466,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "del_clean_record": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [
+          "DelCleanRecord"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "del_map": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [
+          "DeleteSelectMap"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "del_mop_template_params": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5455,
+          "offset": 18
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "del_server_timer": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [
+          "DeleteServerTimer"
+        ],
+        "alternate": [
+          "DeleteServerTimer"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "del_timer": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [
+          "DelTimer"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "delete_all_voice_history": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5501,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "dnld_install_sound": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [
+          "SetSoundPackage"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "enable_homesec_voice": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5442,
+          "offset": 19
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "enable_log_upload": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [
+          "EnableLogUpload"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "end_edit_map": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [
+          "EndEditMap"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "find_me": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [
+          "FindMe"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_ap_mic_led_status": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5560,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_auto_delivery_cleaning_fluid": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5488,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_camera_status": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5341,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_carpet_clean_mode": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5388,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_carpet_mode": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [
+          "GetCarpetMode"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_child_lock_status": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5386,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_clean_detail": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5539,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_clean_follow_ground_material_status": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5425,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_clean_motor_mode": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5409,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_clean_record": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [
+          "GetCleanRecord"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "wrapper_traced",
+      "response_status": "untraced"
+    },
+    "get_clean_record_map": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [
+          "GetCleanRecordMap"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_clean_record_map_v2": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [
+          "GetCleanRecordMapV2"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_clean_sequence": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5363,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_clean_summary": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [
+          "GetCleanSummary"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "wrapper_traced",
+      "response_status": "untraced"
+    },
+    "get_collision_avoid_status": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5427,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_consumable": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [
+          "GetSupplies"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_current_sound": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [
+          "GetCurrentSoundPackage"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_custom_mode": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [
+          "GetCustomMode"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_customize_clean_mode": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [
+          "GetCustomCleanMode"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_debug_voxel_map": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5554,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_device_ice": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5378,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_device_sdp": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5377,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_dirty_object_detect_status": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5541,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "wrapper_traced",
+      "response_status": "untraced"
+    },
+    "get_dnd_timer": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [
+          "GetDndTimer"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_dock_info": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5484,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "wrapper_traced",
+      "response_status": "consumer_partial"
+    },
+    "get_dust_collection_mode": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5431,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "wrapper_traced",
+      "response_status": "untraced"
+    },
+    "get_dust_collection_switch_status": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5415,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_dynamic_data": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5487,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "wrapper_traced",
+      "response_status": "untraced"
+    },
+    "get_dynamic_map_diff": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5486,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "wrapper_traced",
+      "response_status": "untraced"
+    },
+    "get_fan_motor_work_timeout": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5421,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_flow_led_status": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5429,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "wrapper_traced",
+      "response_status": "untraced"
+    },
+    "get_fresh_map": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [
+          "GetFreshMap"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_fw_features": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [
+          "GetFWFeatures"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "wrapper_traced",
+      "response_status": "untraced"
+    },
+    "get_gap_deep_clean_status": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5542,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_handle_leak_water_status": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5562,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_homesec_connect_status": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5381,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "wrapper_traced",
+      "response_status": "untraced"
+    },
+    "get_identify_furniture_status": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5358,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_identify_ground_material_status": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5355,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_led_status": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [
+          "GetLedStatus"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_log_upload_status": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [
+          "GetLogUploadStatus"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_map": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [
+          "GetMap"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_map_beautification_status": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5417,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_map_status": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [
+          "GetMapStatus"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_map_v1": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [
+          "GetMapAndroid"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_map_v2": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [
+          "GetMapV2"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_mop_motor_status": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5423,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_mop_reverse_pwm_values": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5492,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_mop_template_params_by_id": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5452,
+          "offset": 18
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_mop_template_params_summary": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5451,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_multi_dnd_timer": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [
+          "GetMultiDndTimer"
+        ],
+        "alternate": [
+          "GetMultiDndTimer"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_multi_map": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [
+          "GetMultiMap"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_multi_maps_list": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [
+          "GetMultiMapsList"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_network_info": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [
+          "GetNetworkInfo"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_offline_map_status": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5491,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_optimize_battery_status": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5545,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_particular_status": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5546,
+          "offset": 18
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "wrapper_traced",
+      "response_status": "consumer_partial"
+    },
+    "get_persist_map": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [
+          "GetPersistMap"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_pet_supplies_deep_clean_status": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5547,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_prop": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [
+          "GetProp"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_random_pkey": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5390,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_recover_map": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [
+          "GetRecoverMap"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_recover_maps": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [
+          "GetRecoverMaps"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_right_brush_stretch_status": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5549,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "wrapper_traced",
+      "response_status": "consumer_partial"
+    },
+    "get_room_mapping": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [
+          "GetRoomMapping"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_rt_clean_detail": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5548,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_scenes_valid_tids": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5446,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_segment_status": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [
+          "GetSegmentStatus"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_serial_number": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [
+          "GetSerialNumber"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_server_timer": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [
+          "GetServerTimer"
+        ],
+        "alternate": [
+          "GetServerTimer"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_smart_wash_params": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5448,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "wrapper_traced",
+      "response_status": "untraced"
+    },
+    "get_sound_progress": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [
+          "GetSoundPackageProgress"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_sound_volume": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [
+          "GetSoundVolume"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_status": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [
+          "GetStatus"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "wrapper_traced",
+      "response_status": "untraced"
+    },
+    "get_stretch_tag_status": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5540,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "wrapper_traced",
+      "response_status": "consumer_partial"
+    },
+    "get_testid": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5361,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_timer": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [
+          "GetTimer"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_timer_detail": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5344,
+          "offset": 20
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_timer_summary": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5343,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_timezone": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [
+          "GetTimezone"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_turn_server": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5373,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_type_identify_description": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5555,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_valley_electricity_timer": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5465,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_voice_history": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5500,
+          "offset": 27
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_voice_history_summary": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5499,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_voice_service_switch": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5502,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_wash_debug_params": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5432,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "get_wash_towel_mode": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5450,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "wrapper_traced",
+      "response_status": "consumer_partial"
+    },
+    "get_wash_towel_params": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5440,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "wrapper_traced",
+      "response_status": "untraced"
+    },
+    "get_wash_water_temperature": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5561,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "wrapper_traced",
+      "response_status": "consumer_partial"
+    },
+    "get_water_box_custom_mode": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [
+          "GetWaterBoxMode"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "load_multi_map": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [
+          "LoadMultiMap"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "manual_bak_map": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5471,
+          "offset": 19
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "manual_segment_map": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [
+          "ManualSegmentMap"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "merge_segment": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [
+          "MergeSegment"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "name_multi_map": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [
+          "NameMultiMap"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "name_segment": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [
+          "NameSegment"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "play_audio": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5389,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "recover_map": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [
+          "RecoverMap"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "recover_multi_map": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [
+          "RecoverMultiMap"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5472,
+          "offset": 19
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "reset_consumable": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [
+          "ResetSupplies"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "reset_homesec_password": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5380,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "reset_map": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [
+          "ResetMap"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5402,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "resolve_error": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5441,
+          "offset": 19
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "resume_segment_clean": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [
+          "ResumeSegmentClean"
+        ],
+        "alternate": [
+          "ResumeSegmentClean"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "reunion_scenes": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5443,
+          "offset": 18
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "save_furnitures": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5356,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "save_map": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [
+          "SaveMap"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5347,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "save_map_remind": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5579,
+          "offset": 27
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "send_ice_to_robot": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5375,
+          "offset": 19
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_airdry_hours": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5413,
+          "offset": 19
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_ap_mic_led_status": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5606,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_app_timezone": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [
+          "SetAppTimezone"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_auto_delivery_cleaning_fluid": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5489,
+          "offset": 18
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_camera_status": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5342,
+          "offset": 20
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_carpet_area": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5352,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_carpet_clean_mode": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5387,
+          "offset": 19
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_carpet_mode": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [
+          "SetCarpetMode"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_ces_action": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5494,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_child_lock_status": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5385,
+          "offset": 19
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_clean_follow_ground_material_status": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5424,
+          "offset": 18
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_clean_motor_mode": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5293,
+          "offset": 35
+        },
+        {
+          "function_id": 5407,
+          "offset": 182
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_clean_repeat_times": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5584,
+          "offset": 19
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_clean_sequence": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5362,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_collision_avoid_status": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5426,
+          "offset": 18
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_corner_clean_mode": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5498,
+          "offset": 26
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_custom_mode": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [
+          "SetCustomMode"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_customize_clean_mode": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [
+          "SetCustomCleanMode"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_debug_voxel_map": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5600,
+          "offset": 18
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_dirty_object_detect_status": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5587,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_dnd_timer": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [
+          "SetDndTimer"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_dnd_timer_actions": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5476,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_dust_collection_mode": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5430,
+          "offset": 18
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_dust_collection_switch_status": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5414,
+          "offset": 18
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_fan_motor_work_timeout": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5420,
+          "offset": 19
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_fds_endpoint": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [
+          "SetFdsEndpoint"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_flow_led_status": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5428,
+          "offset": 18
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_gap_deep_clean_status": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5590,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_handle_leak_water_status": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5608,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_homesec_password": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5379,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_identify_furniture_status": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5357,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_identify_ground_material_status": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5354,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_ignore_carpet_zone": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5349,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_ignore_identify_area": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5397,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_lab_status": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [
+          "SetLabStatus"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_led_status": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [
+          "SetLedStatus"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_map_beautification_status": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5416,
+          "offset": 18
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_mop_mode": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5408,
+          "offset": 20
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_mop_motor_status": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5422,
+          "offset": 18
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_mop_reverse_pwm_values": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5493,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_mop_template_id": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5457,
+          "offset": 19
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_multi_dnd_timer": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [
+          "SetMultiDndTimer"
+        ],
+        "alternate": [
+          "SetMultiDndTimer"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_offline_map_status": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5490,
+          "offset": 26
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_optimize_battery_status": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5595,
+          "offset": 18
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_pet_supplies_deep_clean_status": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5596,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_right_brush_stretch_status": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5597,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_scenes_segments": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5444,
+          "offset": 18
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_scenes_zones": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5445,
+          "offset": 18
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_segment_ground_material": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5353,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_server_timer": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [
+          "SetServerTimer"
+        ],
+        "alternate": [
+          "SetServerTimer"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_smart_wash_params": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5447,
+          "offset": 27
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_stretch_tag_status": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5586,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_switch_map_mode": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [
+          "SetSwitchMapMode"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_timer": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [
+          "SetTimer"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_timezone": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [
+          "SetTimezone"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_user_privacy": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5601,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_valley_electricity_timer": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5464,
+          "offset": 41
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_voice_chat_volume": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5474,
+          "offset": 19
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_voice_service_switch": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5503,
+          "offset": 18
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_wash_debug_params": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5433,
+          "offset": 19
+        },
+        {
+          "function_id": 5434,
+          "offset": 19
+        },
+        {
+          "function_id": 5435,
+          "offset": 19
+        },
+        {
+          "function_id": 5436,
+          "offset": 19
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_wash_towel_mode": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5449,
+          "offset": 19
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_wash_towel_params": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5437,
+          "offset": 18
+        },
+        {
+          "function_id": 5438,
+          "offset": 18
+        },
+        {
+          "function_id": 5439,
+          "offset": 19
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_wash_water_temperature": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5607,
+          "offset": 19
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_water_box_custom_mode": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [
+          "SetWaterBoxMode"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "set_water_box_distance_off": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5458,
+          "offset": 19
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "sort_mop_template_params": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5456,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "split_segment": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [
+          "SplitSegment"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "start_camera_preview": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5371,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "start_clean": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [
+          "TimerStart"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "start_edit_map": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [
+          "StartEditMap"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "start_new_easter_egg": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5609,
+          "offset": 17
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "start_voice_chat": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5459,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "start_wash_then_charge": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5288,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "stop_camera_preview": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5372,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "stop_fan_motor_work": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5412,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "stop_goto_target": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [
+          "GotoTargetStop"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "stop_segment_clean": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [
+          "StopSegmentClean"
+        ],
+        "alternate": [
+          "StopSegmentClean"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "stop_voice_chat": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5460,
+          "offset": 69
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "stop_zoned_clean": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [
+          "StopZonedClean"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "switch_video_quality": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5376,
+          "offset": 19
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "switch_water_mark": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5463,
+          "offset": 19
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "sync_rooms_info": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5615,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "test_get_enable_wakeup": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5556,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "test_get_move_in_place": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5557,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "test_get_voice_keep_seconds": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5558,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "test_get_voice_list": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5559,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "test_set_enable_wakeup": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5602,
+          "offset": 19
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "test_set_move_in_place": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5603,
+          "offset": 19
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "test_set_voice_keep_seconds": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5604,
+          "offset": 19
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "test_sound_volume": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [
+          "TestSoundVolume"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "test_voice_speaking": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5605,
+          "offset": 25
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "upd_server_timer": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [
+          "UpdateServerTimer"
+        ],
+        "alternate": [
+          "UpdateServerTimer"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "upd_timer": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [
+          "UpdTimer"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "update_dock": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5485,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "update_mop_template_params": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5454,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "update_type_identify_description": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5616,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "upload_data_for_debug_mode": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5419,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "upload_photo": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": []
+      },
+      "direct_literal_refs": [
+        {
+          "function_id": 5404,
+          "offset": 9
+        }
+      ],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "use_new_map": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [
+          "UseNewMap"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "use_old_map": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [
+          "UseOldMap"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "user.app_get_map": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": [
+          "GetMap"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "user.app_goto_target": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": [
+          "GotoTarget"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "user.app_home": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": [
+          "AppCharge"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "user.app_pause": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": [
+          "AppPause"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "user.app_rc_end": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": [
+          "AppRemoteControlEnd"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "user.app_rc_move": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": [
+          "AppRemoteControlMove"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "user.app_rc_start": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": [
+          "AppRemoteControlStart"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "user.app_resume_zoned_clean": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": [
+          "ResumeZonedClean"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "user.app_spot": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": [
+          "AppSpot"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "user.app_start": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": [
+          "AppStart"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "user.app_wakeup_robot": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": [
+          "AppWakeupRobot"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "user.app_zoned_clean": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": [
+          "StartZonedClean"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "user.change_sound_volume": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": [
+          "SetSoundVolume"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "user.close_dnd_timer": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": [
+          "CloseDndTimer"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "user.del_timer": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": [
+          "DelTimer"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "user.dnld_install_sound": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": [
+          "SetSoundPackage"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "user.enable_log_upload": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": [
+          "EnableLogUpload"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "user.find_me": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": [
+          "FindMe"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "user.get_carpet_mode": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": [
+          "GetCarpetMode"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "user.get_clean_record": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": [
+          "GetCleanRecord"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "user.get_clean_record_map": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": [
+          "GetCleanRecordMap"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "user.get_clean_record_map_v2": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": [
+          "GetCleanRecordMapV2"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "user.get_clean_summary": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": [
+          "GetCleanSummary"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "user.get_consumable": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": [
+          "GetSupplies"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "user.get_current_sound": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": [
+          "GetCurrentSoundPackage"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "user.get_custom_mode": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": [
+          "GetCustomMode"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "user.get_dnd_timer": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": [
+          "GetDndTimer"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "user.get_log_upload_status": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": [
+          "GetLogUploadStatus"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "user.get_map_v1": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": [
+          "GetMapAndroid"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "user.get_map_v2": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": [
+          "GetMapV2"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "user.get_prop": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": [
+          "GetProp"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "user.get_serial_number": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": [
+          "GetSerialNumber"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "user.get_sound_progress": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": [
+          "GetSoundPackageProgress"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "user.get_sound_volume": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": [
+          "GetSoundVolume"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "user.get_timer": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": [
+          "GetTimer"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "user.get_timezone": {
+      "classification": "read_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": [
+          "GetTimezone"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "user.reset_consumable": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": [
+          "ResetSupplies"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "user.set_carpet_mode": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": [
+          "SetCarpetMode"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "user.set_custom_mode": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": [
+          "SetCustomMode"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "user.set_dnd_timer": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": [
+          "SetDndTimer"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "user.set_timer": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": [
+          "SetTimer"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "user.set_timezone": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": [
+          "SetTimezone"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "user.start_clean": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": [
+          "TimerStart"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "user.stop_goto_target": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": [
+          "GotoTargetStop"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "user.stop_zoned_clean": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": [
+          "StopZonedClean"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "user.test_sound_volume": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [],
+        "alternate": [
+          "TestSoundVolume"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "user.upd_timer": {
+      "classification": "write_or_action_candidate",
+      "table_symbols": {
+        "default": [],
+        "alternate": [
+          "UpdTimer"
+        ]
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    },
+    "user_upload_log": {
+      "classification": "unclassified",
+      "table_symbols": {
+        "default": [
+          "UserUploadLog"
+        ],
+        "alternate": []
+      },
+      "direct_literal_refs": [],
+      "hardware_verified": false,
+      "params_status": "untraced",
+      "response_status": "untraced"
+    }
+  },
+  "traces": {
+    "app_get_init_status": {
+      "wrapper_function": 5324,
+      "wrapper_name": "getInitStatus",
+      "parameter_shape": "[]",
+      "response_path": "result[0]",
+      "response_note": "sw_version,local_info,new_feature_info_str and related initial status fields; see v0.4",
+      "consumer_function": 171,
+      "scope": "static app wrapper, not wire acceptance"
+    },
+    "get_fw_features": {
+      "wrapper_function": 5322,
+      "wrapper_name": "getFWFeatures",
+      "parameter_shape": "[]",
+      "response_path": null,
+      "response_note": null,
+      "consumer_function": null,
+      "scope": "static app wrapper, not wire acceptance"
+    },
+    "get_clean_summary": {
+      "wrapper_function": 5314,
+      "wrapper_name": "getCleanSummary",
+      "parameter_shape": "[]",
+      "response_path": null,
+      "response_note": null,
+      "consumer_function": null,
+      "scope": "static app wrapper, not wire acceptance"
+    },
+    "get_clean_record": {
+      "wrapper_function": 5315,
+      "wrapper_name": "getCleanRecord",
+      "parameter_shape": "[argument1]",
+      "response_path": null,
+      "response_note": null,
+      "consumer_function": null,
+      "scope": "static app wrapper, not wire acceptance"
+    },
+    "get_status": {
+      "wrapper_function": 5275,
+      "wrapper_name": "getStatus",
+      "parameter_shape": "[Methods.GetStatus] (sent through Methods.GetProp)",
+      "response_path": null,
+      "response_note": "Important: this wrapper actually calls get_prop with a get_status selector, not standalone get_status.",
+      "consumer_function": null,
+      "scope": "static app wrapper, not wire acceptance"
+    },
+    "app_get_clean_estimate_info": {
+      "wrapper_function": 5475,
+      "wrapper_name": "getCleanEstimateInfo",
+      "parameter_shape": "{}",
+      "response_path": "result.clean_estimate",
+      "response_note": "total_area,remaining_area,total_battery,remaining_battery,total_time,remaining_time,percent,clean_time_rate,battery_consumption_rate",
+      "consumer_function": 25944,
+      "scope": "static app wrapper, not wire acceptance"
+    },
+    "get_dock_info": {
+      "wrapper_function": 5484,
+      "wrapper_name": "getDockInfo",
+      "parameter_shape": "{}",
+      "response_path": "result",
+      "response_note": "Cached as dockInfo; gated by Dock.supportGetDockInfo; exact subfields not yet traced.",
+      "consumer_function": 6061,
+      "scope": "static app wrapper, not wire acceptance"
+    },
+    "app_get_dryer_setting": {
+      "wrapper_function": 5468,
+      "wrapper_name": "getDryerSetting",
+      "parameter_shape": "[]",
+      "response_path": "result",
+      "response_note": "dryerSetConvert consumer; exact raw fields not established.",
+      "consumer_function": 15801,
+      "scope": "static app wrapper, not wire acceptance"
+    },
+    "get_dynamic_map_diff": {
+      "wrapper_function": 5486,
+      "wrapper_name": "getMapDiffDynamic",
+      "parameter_shape": "argument1 unchanged",
+      "response_path": null,
+      "response_note": null,
+      "consumer_function": null,
+      "scope": "static app wrapper, not wire acceptance"
+    },
+    "get_dynamic_data": {
+      "wrapper_function": 5487,
+      "wrapper_name": "getMapDataDynamic",
+      "parameter_shape": "argument1 unchanged",
+      "response_path": null,
+      "response_note": null,
+      "consumer_function": null,
+      "scope": "static app wrapper, not wire acceptance"
+    },
+    "get_particular_status": {
+      "wrapper_function": 5546,
+      "wrapper_name": "getParticulaStatus",
+      "parameter_shape": "{data: argument1}",
+      "response_path": "result",
+      "response_note": "Specific data selectors require further tracing.",
+      "consumer_function": 8458,
+      "scope": "static app wrapper, not wire acceptance"
+    },
+    "app_get_basic_info": {
+      "wrapper_function": 5538,
+      "wrapper_name": "getBasicInfoBatch",
+      "parameter_shape": "argument1 unchanged",
+      "response_path": "result",
+      "response_note": "Batch response contains per-method keys including get_dock_info and get_timezone.",
+      "consumer_function": 6052,
+      "scope": "static app wrapper, not wire acceptance"
+    },
+    "app_get_robot_setting": {
+      "wrapper_function": 5533,
+      "wrapper_name": "getAppRobotSetting",
+      "parameter_shape": "{name: argument1}",
+      "response_path": null,
+      "response_note": "Alternate wrapper 5535 maps names to an array of objects with name keys (5536).",
+      "consumer_function": null,
+      "scope": "static app wrapper, not wire acceptance"
+    },
+    "app_get_robot_setting_array": {
+      "wrapper_function": 5534,
+      "wrapper_name": "getAppRobotSettingArray",
+      "parameter_shape": "{name: argument1}",
+      "response_path": null,
+      "response_note": null,
+      "consumer_function": null,
+      "scope": "static app wrapper, not wire acceptance"
+    },
+    "get_dust_collection_mode": {
+      "wrapper_function": 5431,
+      "wrapper_name": "getDustCollectionMode",
+      "parameter_shape": "[]",
+      "response_path": null,
+      "response_note": null,
+      "consumer_function": null,
+      "scope": "static app wrapper, not wire acceptance"
+    },
+    "get_wash_towel_params": {
+      "wrapper_function": 5440,
+      "wrapper_name": "getWashTowel",
+      "parameter_shape": "[]",
+      "response_path": null,
+      "response_note": null,
+      "consumer_function": null,
+      "scope": "static app wrapper, not wire acceptance"
+    },
+    "get_wash_towel_mode": {
+      "wrapper_function": 5450,
+      "wrapper_name": "getWashTowelMode",
+      "parameter_shape": "{}",
+      "response_path": "result",
+      "response_note": "Consumer references wash_mode; exact full shape untraced.",
+      "consumer_function": 15778,
+      "scope": "static app wrapper, not wire acceptance"
+    },
+    "get_wash_water_temperature": {
+      "wrapper_function": 5561,
+      "wrapper_name": "getWashTowelTemperature",
+      "parameter_shape": "{}",
+      "response_path": "result",
+      "response_note": null,
+      "consumer_function": 15782,
+      "scope": "static app wrapper, not wire acceptance"
+    },
+    "get_right_brush_stretch_status": {
+      "wrapper_function": 5549,
+      "wrapper_name": "getRightBrushStrechOut",
+      "parameter_shape": "{}",
+      "response_path": "result.status",
+      "response_note": "UI maps equality to 1 to rightBrushStretch. This is a setting, not proof of actual actuator position.",
+      "consumer_function": 24500,
+      "scope": "static app wrapper, not wire acceptance"
+    },
+    "get_stretch_tag_status": {
+      "wrapper_function": 5540,
+      "wrapper_name": "getCornerMopStrechOut",
+      "parameter_shape": "{}",
+      "response_path": "result.status",
+      "response_note": "UI compares to 1; not proof of physical extension.",
+      "consumer_function": 24509,
+      "scope": "static app wrapper, not wire acceptance"
+    },
+    "get_dirty_object_detect_status": {
+      "wrapper_function": 5541,
+      "wrapper_name": "getDirtyObjDetect",
+      "parameter_shape": "{}",
+      "response_path": null,
+      "response_note": null,
+      "consumer_function": null,
+      "scope": "static app wrapper, not wire acceptance"
+    },
+    "app_get_segment_clean_subdivision": {
+      "wrapper_function": 5550,
+      "wrapper_name": "getSegmentCleaningModes",
+      "parameter_shape": "argument1 unchanged",
+      "response_path": null,
+      "response_note": null,
+      "consumer_function": null,
+      "scope": "static app wrapper, not wire acceptance"
+    },
+    "app_get_zoned_clean_subdivision": {
+      "wrapper_function": 5563,
+      "wrapper_name": "getZoneCleaningModes",
+      "parameter_shape": "argument1 unchanged",
+      "response_path": null,
+      "response_note": null,
+      "consumer_function": null,
+      "scope": "static app wrapper, not wire acceptance"
+    },
+    "get_smart_wash_params": {
+      "wrapper_function": 5448,
+      "wrapper_name": "getSmartWashParams",
+      "parameter_shape": "{}",
+      "response_path": null,
+      "response_note": null,
+      "consumer_function": null,
+      "scope": "static app wrapper, not wire acceptance"
+    },
+    "get_flow_led_status": {
+      "wrapper_function": 5429,
+      "wrapper_name": "getFlowSettingStatus",
+      "parameter_shape": "[]",
+      "response_path": null,
+      "response_note": null,
+      "consumer_function": null,
+      "scope": "static app wrapper, not wire acceptance"
+    },
+    "app_get_carpet_deep_clean_status": {
+      "wrapper_function": 5481,
+      "wrapper_name": "getCarpetDeepClean",
+      "parameter_shape": "{}",
+      "response_path": null,
+      "response_note": null,
+      "consumer_function": null,
+      "scope": "static app wrapper, not wire acceptance"
+    },
+    "get_homesec_connect_status": {
+      "wrapper_function": 5381,
+      "wrapper_name": "getHomeSecConnectStatus",
+      "parameter_shape": "[]",
+      "response_path": null,
+      "response_note": null,
+      "consumer_function": null,
+      "scope": "static app wrapper, not wire acceptance"
+    }
+  },
+  "limitations": [
+    "Default and alternate naming tables are distinct; alternative is selected by model/product checks; exact branch selection not asserted for a144.",
+    "Classification is lexical except where explicitly traced; get-prefixed methods may still have side effects or privacy implications.",
+    "No firmware acceptance or model capability confirmed. No execution, retries, experimental commands or automatic probing."
+  ]
+}

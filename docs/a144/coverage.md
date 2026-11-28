@@ -30,3 +30,7 @@ See [contribution guide](../../CONTRIBUTING.md). Start with one open field or en
 ## v0.4 consumer trace update
 
 Generic capability hex encoding is statically resolved (function 5803); the complete predicate set and actual robot capability profile are not. Packed dss/rss/wash_status/common_status fields traced, polarity and detailed enum meanings open. Nested cleaning_info and derived-state processing identified. Drying display variable uses seconds, but raw rdt mapping unresolved. See [consumer traces](consumer-traces.md). No runtime testing in this pass.
+
+## v0.5 RPC sweep
+
+Central RPC module and default/alternate method tables located. 388 distinct names indexed, including 242 direct candidates; 27 selected parameter shapes traced (one is a selector rather than direct call). Remaining data flow, response schemas, safety and capability checks, dynamic/native methods and firmware acceptance are open. See [RPC dictionary](rpc-dictionary.md). No runtime requests.

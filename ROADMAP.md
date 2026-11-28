@@ -17,3 +17,6 @@
 - [x] Trace generic hexadecimal capability decoder and selected callers
 - [x] Extract packed dock/robot/washing/mop-change status fields
 - [ ] Trace remaining capability predicates, exact RPC bindings, raw drying timer, dock subfield meanings
+
+- [x] Initial central RPC wrapper/module inventory, two naming tables and selected read-oriented parameter/response traces
+- [ ] Trace remaining direct and symbolic wrappers, dynamic/native paths, model-specific predicates and read-only field units

@@ -73,3 +73,19 @@ class Tests(unittest.TestCase):
         c=json.loads((root/"catalogues/a144-consumers-v0.4.json").read_text())
         for record in c["packed_status"]:
             self.assertEqual([list(x) for x in m.FIELDS[record["name"]]],record["fields"])
+
+    def test_rpc_dictionary(self):
+        import json
+        from pathlib import Path
+        d=json.loads((Path(__file__).resolve().parents[1]/"catalogues/a144-rpc-v0.5.json").read_text())
+        self.assertEqual(len(d["tables"]["default"]),102)
+        self.assertEqual(len(d["tables"]["alternate"]),57)
+        self.assertEqual(len(d["methods"]),388)
+        self.assertEqual(sum(bool(m["direct_literal_refs"]) for m in d["methods"].values()),242)
+        self.assertEqual(sum(len(m["direct_literal_refs"]) for m in d["methods"].values()),250)
+        self.assertEqual(len(d["traces"]),27)
+        self.assertEqual(d["traces"]["app_get_clean_estimate_info"]["parameter_shape"],"{}")
+        self.assertEqual(d["traces"]["app_get_dryer_setting"]["parameter_shape"],"[]")
+        self.assertFalse(any(m["hardware_verified"] for m in d["methods"].values()))
+        self.assertEqual(d["tables"]["default"]["AppCharge"],"app_charge")
+        self.assertEqual(d["tables"]["alternate"]["AppCharge"],"user.app_home")
