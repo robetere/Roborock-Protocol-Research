@@ -1,0 +1,184 @@
+{
+  "schema": 1,
+  "revision": "0.10.2",
+  "source": {
+    "model": "roborock.vacuum.a144",
+    "product_id": 146,
+    "version": 96,
+    "bundle_sha256": "9267b5c5e5f265a3e6394b95bbf617510b8d4dacbbf2cdae03a974029e33f204",
+    "plugin_sha256": "4ab99db127106ce2116ab010fcafda3b740df4faea6f0f609237f7ddb059ce1b"
+  },
+  "flow": {
+    "functions": 34803,
+    "instructions": 1238750,
+    "relative_branches": 84599,
+    "closure_refs": 34802,
+    "normal_flow_unreached_instructions": 25425,
+    "basic_block_candidates": 174556,
+    "functions_with_normal_flow_gaps": 2262,
+    "generator_resume_sites": 1773,
+    "switch_sites": 16,
+    "switch_entries": 391,
+    "problems": 0
+  },
+  "grouping": {
+    "sites": 9820,
+    "ordered": {
+      "groups": 7121,
+      "repeated_groups": 904,
+      "additional_sites": 2699,
+      "largest_group": 149,
+      "groups_with_distinct_names": 113
+    },
+    "unordered": {
+      "groups": 7010,
+      "repeated_groups": 921,
+      "additional_sites": 2810,
+      "largest_group": 149,
+      "groups_with_distinct_names": 137
+    },
+    "by_kind": {
+      "integer": {
+        "groups": 734,
+        "repeated_groups": 167,
+        "additional_sites": 881
+      },
+      "string": {
+        "groups": 553,
+        "repeated_groups": 123,
+        "additional_sites": 270
+      },
+      "other": {
+        "groups": 5723,
+        "repeated_groups": 631,
+        "additional_sites": 1659
+      }
+    }
+  },
+  "tables": {
+    "TaskListState": {
+      "function_id": 9990,
+      "offset": 542,
+      "values": {
+        "Normal": 0,
+        "Editing": 1,
+        "Adding": 2,
+        "AddingTemplate": 3
+      },
+      "scope": "task list UI state"
+    },
+    "CommandCardType": {
+      "function_id": 9990,
+      "offset": 562,
+      "values": {
+        "Custom": 0,
+        "Recommend": 1,
+        "Add": 2,
+        "Sort": 3
+      },
+      "scope": "scene card UI category"
+    },
+    "MapModelInCleanMode": {
+      "function_id": 14143,
+      "offset": 660,
+      "values": {
+        "Global_Clean": "Global_Clean",
+        "Segment_Clean_Edit": "Segment_Clean_Edit",
+        "Zone_Clean_Edit": "Zone_Clean_Edit",
+        "Segment_Clean_Read_Only": "Segment_Clean_Read_Only",
+        "Zone_Clean_Read_Only": "Zone_Clean_Read_Only",
+        "Global_Clean_With_Clean_Type": "Global_Clean_With_Clean_Type",
+        "Segment_Clean_Edit_With_Timer": "Segment_Clean_Edit_With_Timer",
+        "Segment_Clean_Edit_With_Clean_Type": "Segment_Clean_Edit_With_Clean_Type",
+        "Segment_Clean_Read_Only_With_Clean_Type": "Segment_Clean_Read_Only_With_Clean_Type",
+        "Segment_Clean_Sequential_Edit_With_Clean_Type": "Segment_Clean_Sequential_Edit_With_Clean_Type",
+        "Segment_Clean_Sequential_Read_Only_With_Clean_Type": "Segment_Clean_Sequential_Read_Only_With_Clean_Type",
+        "Segment_Clean_Sequential_Edit": "Segment_Clean_Sequential_Edit",
+        "Segment_Clean_Sequential_Read_Only": "Segment_Clean_Sequential_Read_Only",
+        "Clean_Type_Edit": "Clean_Type_Edit",
+        "Segment_Edit": "Segment_Edit",
+        "Wall_FBZ_Edit": "Wall_FBZ_Edit",
+        "Goto_Edit": "Goto_Edit",
+        "Reset_Map": "Reset_Map",
+        "Carpet_Edit_Ignore": "Carpet_Edit_Ignore",
+        "Patrol_Read_Only": "Patrol_Read_Only",
+        "Patrol_Edit": "Patrol_Edit"
+      },
+      "scope": "map interaction UI contexts, not robot states"
+    },
+    "RectPanType": {
+      "function_id": 14940,
+      "offset": 155,
+      "duplicate_sites": [
+        {
+          "function_id": 18210,
+          "offset": 464
+        }
+      ],
+      "values": {
+        "PanTypeMove": 1,
+        "PanTypeScale": 2,
+        "PanTypeRotate": 4,
+        "PanTypeMoveWall": 8,
+        "PanTypeDragEnd": 16,
+        "PanTypeDelete": 32,
+        "PanTypeScaleLT": 64,
+        "PanTypeScaleLB": 128,
+        "PanTypeScaleRT": 256,
+        "PanTypeSave": 512
+      },
+      "scope": "map rectangle interaction bit values; identical second literal is not proof of shared consumer"
+    },
+    "DockShowSource": {
+      "function_id": 17363,
+      "offset": 491,
+      "values": {
+        "Home": "home",
+        "Map": "map"
+      },
+      "scope": "dock display source"
+    },
+    "DecryptorType": {
+      "function_id": 21296,
+      "offset": 363,
+      "values": {
+        "gzip": "gzip",
+        "Lz4": "Lz4"
+      },
+      "scope": "named compression/decoding choices; no confirmed payload or encryption binding"
+    },
+    "TimerTypes": {
+      "function_id": 29971,
+      "offset": 153,
+      "values": {
+        "Smart": "smart",
+        "Clean": "clean",
+        "Patrol": "patrol"
+      },
+      "scope": "timer UI categories"
+    },
+    "MatterStatus": {
+      "function_id": 34058,
+      "offset": 194,
+      "values": {
+        "KeyNotExit": "KeyNotExit",
+        "KeyCorrupt": "KeyCorrupt",
+        "KeyDownloading": "KeyDownloading",
+        "KeyDownloadSuccess": "KeyDownloadSuccess",
+        "KeyDownloadFailure": "KeyDownloadFailure",
+        "Preparing": "Preparing",
+        "Ready": "Ready",
+        "Joined": "Joined",
+        "RPCError": "RPCError"
+      },
+      "scope": "Matter application status labels, not proof of hardware support"
+    }
+  },
+  "limitations": [
+    "Normal-flow approximation, not semantic control-flow verification: exception edges not modeled, generator resume edges simplified, indirect call graph unresolved.",
+    "Unreached instructions are not evidence of dead code.",
+    "Grouping is exact decoded JSON content, not semantic equivalence. Key order and all sites retained separately. No automatic exclusions or cross-namespace merging.",
+    "Counts from local scan of original hashed bundle; published grouping helper needs independent reproduction.",
+    "No runtime testing, firmware acquisition, or native execution."
+  ]
+}

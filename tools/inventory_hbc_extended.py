@@ -9,7 +9,7 @@ FMT=',BHHHH,BHHII,B,BB,BHHH,BHHI,BH,BB,II,BB,BB,BB,BB,'+','.join(['BBB']*23)+',B
 FMTS=FMT.split(',')
 STYLE=re.compile(r'^(?:(?:min|max)?(?:width|height)|(?:padding|margin|border|shadow|font|flex|lineHeight|letterSpacing|elevation|opacity|zIndex|gap|top|bottom|left|right).*)$',re.I)
 
-def scan(b):
+def scan(b, include_fingerprints=False):
     if len(b)<128 or struct.unpack_from('<QI',b)!=(0x1f1903c103bc1fc6,96):
         raise ValueError('Hermes v96 only')
     if struct.unpack_from('<I',b,32)[0]!=len(b):
@@ -100,7 +100,12 @@ def scan(b):
             if all(isinstance(k,str) and STYLE.fullmatch(k) for k in ks):bucket='layout_like'
             elif set(ks)=={'a','k','ix'}:bucket='animation_like'
             else:bucket='review'
-            rows.append(dict(function=j,offset=off,kind=kind,name=name,assignment_offset=assignment,entries=len(obj),bucket=bucket))
+            row=dict(function=j,offset=off,kind=kind,name=name,assignment_offset=assignment,entries=len(obj),bucket=bucket)
+            if include_fingerprints:
+                for sort,key in ((True,"content_fingerprint"),(False,"ordered_fingerprint")):
+                    canonical=json.dumps(obj,sort_keys=sort,ensure_ascii=True,separators=(",",":"))
+                    row[key]=hashlib.sha256(canonical.encode()).hexdigest()
+            rows.append(row)
     return dict(sha256=hashlib.sha256(b).hexdigest(),functions=fn,decoded=stats['functions'],errors=errors,literal_errors=stats['literal_errors'],rows=rows,switch_sites=switches,extra=extra,writes=writes,array_errors=stats['array_errors'])
 
 if __name__=='__main__':

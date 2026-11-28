@@ -58,3 +58,7 @@ All three previously unresolved headers are now resolved using the corrected ext
 ## v0.10.1 expanded inventory
 
 9,820 object candidates, 2,934 buffered arrays and 18,139 adjacent literal/write pairs (overlapping site categories). All 16 immediate-switch tables structurally validated (391 entries plus defaults). Ten additional literal tables documented. Per-candidate dispositions, switch semantics, full control flow and independent reproduction remain open. See [extended inventory](enum-extended.md).
+
+## v0.10.2 flow and grouping
+
+Original bundle rechecked. 84,599 relative branch sites and 34,802 closure references audited; no invalid targets reported by normal-flow approximation. 174,556 basic-block candidates. Exception edges and full generator semantics remain unmodeled. 9,820 object sites grouped into 7,121 ordered or 7,010 unordered content groups, no source sites excluded. Eight more app tables. See [flow and grouping](flow-groups.md).

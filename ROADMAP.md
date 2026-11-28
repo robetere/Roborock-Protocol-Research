@@ -62,3 +62,6 @@ No backlog item is approved for execution merely by inclusion.
 
 - [x] Expanded mixed/other object, array and adjacent-write candidate scan; validate immediate-switch targets
 - [ ] Semantic switch classification and per-candidate dispositions; non-adjacent/dynamic data-flow tracing
+
+- [x] Normal-flow branch and explicit function-reference boundary audit; exact literal grouping
+- [ ] Exception-aware control flow, generator semantics, cross-block register tracking and semantic module attribution

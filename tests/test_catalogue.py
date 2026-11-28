@@ -206,3 +206,36 @@ class Tests(unittest.TestCase):
         self.assertEqual(len(m.FMTS),206)
         with self.assertRaises(ValueError):m.scan(b"bad")
         ET.parse(root/"diagrams/a144/enum-coverage.svg")
+
+    def test_flow_and_grouping(self):
+        import json,struct,sys
+        from pathlib import Path
+        import xml.etree.ElementTree as ET
+        root=Path(__file__).resolve().parents[1]
+        sys.path.insert(0,str(root/"tools"))
+        try:
+            from audit_hbc_flow import flow
+            from group_enum_candidates import group,statistics
+            b=bytearray(160)
+            struct.pack_into("<QI",b,0,0x1f1903c103bc1fc6,96)
+            struct.pack_into("<I",b,32,len(b))
+            struct.pack_into("<I",b,40,1)
+            struct.pack_into("<4I",b,128,144,4,0,0)
+            b[144:148]=bytes([142,2,92,0])
+            d=flow(bytes(b))
+            self.assertEqual(d["counts"]["relative_branches"],1)
+            self.assertEqual(d["problems"],[])
+            b[145]=3
+            self.assertTrue(flow(bytes(b))["problems"])
+            row=dict(function=1,offset=2,kind="integer",name="A",assignment_offset=3,entries=2,bucket="review",fp="x")
+            g=group([row,dict(row,function=2,name="B")],"fp")
+            self.assertEqual(statistics(g)["additional_sites"],1)
+            self.assertEqual(statistics(g)["groups_with_distinct_names"],1)
+        finally:
+            sys.path.pop(0)
+        c=json.loads((root/"catalogues/a144-flow-groups-v0.10.2.json").read_text())
+        self.assertEqual(c["flow"]["relative_branches"],84599)
+        self.assertEqual(c["grouping"]["unordered"]["groups"]+c["grouping"]["unordered"]["additional_sites"],9820)
+        self.assertEqual(sum(t["groups"] for t in c["grouping"]["by_kind"].values()),7010)
+        self.assertEqual(len(c["tables"]),8)
+        ET.parse(root/"diagrams/a144/enum-grouping.svg")

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.10.2 — 2026-11-28
+
+Normal-flow boundary audit (84,599 relative branch sites, 34,802 closure references), literal grouping (7,010 unordered content groups with all 9,820 sites preserved), eight additional application tables, offline review tools. Exception/generator semantics, dynamic data-flow and candidate disposition remain open.
+
 ## 0.10.1 — 2026-11-28
 
 Extended literal inventory (9,820 object sites, 2,934 array sites, 18,139 adjacent write candidates), 391 immediate-switch entries validated against instruction boundaries, ten additional display/UI tables. Not an exhaustive semantic review.
