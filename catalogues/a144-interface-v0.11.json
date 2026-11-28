@@ -1,0 +1,400 @@
+{
+  "schema": 1,
+  "revision": "0.11.0",
+  "source": {
+    "apk_sha256": "f26660665dcb39b4688e976d16ff2dc270f31867780c3b1628f0263a6fa03203",
+    "plugin_sha256": "4ab99db127106ce2116ab010fcafda3b740df4faea6f0f609237f7ddb059ce1b",
+    "bundle_sha256": "9267b5c5e5f265a3e6394b95bbf617510b8d4dacbbf2cdae03a974029e33f204",
+    "map_parser_sha256": "bbcf3bcf1a5d2ed7dad0f80fc9ff0fe60119a384055d96aa784a732f3908193d",
+    "model": "roborock.vacuum.a144",
+    "product_id": 146,
+    "hermes_version": 96
+  },
+  "evidence": "static",
+  "hardware_verified": false,
+  "telemetry": [
+    {
+      "field": "rdt",
+      "unit": "s",
+      "function_id": 8423,
+      "offset": 5,
+      "note": "Copied to dryRemainTime; 8409 offsets 993–1090 divide by 60 or 3600."
+    },
+    {
+      "field": "dry_status",
+      "unit": "raw",
+      "function_id": 8392,
+      "offset": 182,
+      "note": "Equals 1 in a conditional branch; do not infer current drying from configuration or state alone."
+    },
+    {
+      "field": "clean_area",
+      "unit": "mm²",
+      "function_id": 8419,
+      "offset": 44,
+      "note": "fromSqmmToSqm (parser line 3962 divides by 1e6 and rounds)."
+    },
+    {
+      "field": "clean_percent",
+      "unit": "percent",
+      "function_id": 8419,
+      "offset": 180,
+      "note": "Presence used for support; nonnegative positive value stored; app also resets for resume flag None."
+    },
+    {
+      "field": "clean_time",
+      "unit": "raw",
+      "function_id": 8419,
+      "offset": 66,
+      "note": "Parsed integer. Duration unit not proved by this function alone."
+    },
+    {
+      "field": "extra_time",
+      "unit": "raw",
+      "function_id": 8419,
+      "offset": 103,
+      "note": "Parsed integer; not established as remaining cleaning time."
+    },
+    {
+      "field": "subdivision_sets",
+      "unit": "raw",
+      "function_id": 8419,
+      "offset": 140,
+      "note": "Copied if present; exact semantics open."
+    },
+    {
+      "field": "sub_zone",
+      "unit": "raw",
+      "function_id": 8419,
+      "offset": 168,
+      "note": "Copied to subZone."
+    },
+    {
+      "field": "last_clean_t",
+      "unit": "Unix seconds (app interpretation)",
+      "function_id": 8419,
+      "offset": 306,
+      "note": "Date.getTime()/1000 minus last_clean_t, divided by 3600."
+    },
+    {
+      "field": "replenish_mode",
+      "unit": "raw",
+      "function_id": 8419,
+      "offset": 337,
+      "note": "Copied to supplementCleanStatus."
+    },
+    {
+      "field": "wash_interval",
+      "unit": "s",
+      "function_id": 15879,
+      "offset": 11,
+      "note": "Divides by 60 before parseInt; configuration not cycle countdown."
+    },
+    {
+      "field": "smart_wash",
+      "unit": "raw",
+      "function_id": 15879,
+      "offset": 44,
+      "note": "App performs model-dependent mode conversion."
+    },
+    {
+      "field": "status",
+      "unit": "raw",
+      "function_id": 15880,
+      "offset": 18,
+      "note": "Dryer setting converted to Boolean isStartDryerSwitchOn."
+    },
+    {
+      "field": "on.dry_time",
+      "unit": "raw",
+      "function_id": 15880,
+      "offset": 41,
+      "note": "Mode key looked up in air-dry or dryer configuration; not live rdt; units not inferred."
+    }
+  ],
+  "batch": {
+    "method": "app_get_basic_info",
+    "wrapper": 5538,
+    "consumer": 6052,
+    "parameter_key": "cmds",
+    "request_offset": 109,
+    "response_path": "result.<selector>",
+    "new_batch_selectors": [
+      "get_basic_switch_info",
+      "get_basic_carpet_info"
+    ],
+    "note": "Two names are batch selectors, not verified standalone RPC methods. Basic carpet result passed to CarpetConfig.decode; switch result parsed base16 when string then passed to SwitchConfig.decode. No request sent."
+  },
+  "packed": {
+    "carpet": {
+      "fields": [
+        [
+          "userModified",
+          0,
+          1
+        ],
+        [
+          "userSetIndex",
+          1,
+          6
+        ],
+        [
+          "carpetId",
+          7,
+          8
+        ],
+        [
+          "deepClean",
+          15,
+          1
+        ],
+        [
+          "addPdressure",
+          16,
+          1
+        ],
+        [
+          "priorityClean",
+          17,
+          3
+        ],
+        [
+          "cleanMode",
+          20,
+          3
+        ],
+        [
+          "longHaired",
+          23,
+          1
+        ],
+        [
+          "sidebrushlift",
+          24,
+          1
+        ],
+        [
+          "detectwire",
+          25,
+          1
+        ],
+        [
+          "shape",
+          26,
+          3
+        ],
+        [
+          "pileType",
+          29,
+          3
+        ]
+      ],
+      "definition_function": 17779,
+      "definition_offset": 966,
+      "export_offset": 1134,
+      "consumer_functions": [
+        21288,
+        21289
+      ],
+      "note": "Raw flags for map carpet configuration; not physical observations. Original spelling addPdressure preserved."
+    },
+    "switch": {
+      "fields": [
+        [
+          "autoTearDownMop",
+          0,
+          1
+        ],
+        [
+          "reserved",
+          1,
+          10
+        ],
+        [
+          "uncleanedAreaReminderStatus",
+          11,
+          1
+        ]
+      ],
+      "definition_function": 21284,
+      "definition_offset": 131,
+      "consumer_functions": [
+        21292,
+        21293
+      ],
+      "note": "Bits 1–10 reserved; bits >=12 untraced. Numeric or hex-string value in batch consumer 6052."
+    }
+  },
+  "selector": {
+    "indices": {
+      "0": "State",
+      "1": "Battery",
+      "2": "CleanTime",
+      "3": "CleanArea",
+      "4": "ErrorCode",
+      "5": "InCleaning",
+      "6": "InReturning",
+      "7": "InFreshState",
+      "8": "LabStatus",
+      "9": "WaterBoxStatus",
+      "10": "BackType",
+      "11": "WashPhase",
+      "12": "WashReady",
+      "13": "WashStatus",
+      "14": "FanPower",
+      "15": "DNDEnabled",
+      "16": "MapStatus",
+      "17": "Locating",
+      "18": "LockStatus",
+      "19": "WaterBoxMode",
+      "20": "DistanceOff",
+      "21": "WaterBoxCarriageStatus",
+      "22": "MopForbiddenEnable",
+      "23": "CameraStatus",
+      "24": "HomeSecConnectStatus",
+      "25": "EnableHomeSecPassword",
+      "26": "MonitorStatus",
+      "27": "AdbumperStatus",
+      "28": "WaterShortage",
+      "29": "DockType",
+      "30": "DustCollectionStatus",
+      "31": "DustCollectionSwitchStatus",
+      "32": "AvoidCount",
+      "33": "MopMode",
+      "34": "VoiceChatStatus",
+      "35": "DebugMode",
+      "36": "NavDuringwarmup",
+      "37": "CollisionAvoidStatus",
+      "38": "SwitchMapMode",
+      "39": "DockError",
+      "40": "ChargingStatus",
+      "41": "UnsaveMapReason",
+      "42": "UnsaveMapFlag",
+      "43": "DryStatus",
+      "44": "RemainDryTime",
+      "45": "CleanPercent",
+      "46": "ExtraTime",
+      "47": "RobotSensorStatus",
+      "48": "DockSensorStatus",
+      "49": "RobotCommonStatus",
+      "50": "LastCleanTime",
+      "51": "CornerCleanMode",
+      "52": "ReplenishCurrentMode",
+      "53": "CleanRepeatTimes",
+      "54": "RemainKeepCleaningTime",
+      "55": "SubdivisionSetCount",
+      "56": "IsExitDock",
+      "57": "SterilizeStatus",
+      "58": "RemainSterilizeTime",
+      "59": "DTofStatus",
+      "60": "CleanSequenceType",
+      "61": "CleaningInfo",
+      "62": "CleanTidyStatus",
+      "63": "AssistCleanStatus",
+      "64": "Events",
+      "65": "PetReminding",
+      "66": "SubErrorCode",
+      "67": "CleanMopType",
+      "68": "InMotionState"
+    },
+    "ordered_map_function": 8379,
+    "bigint_table_offset": 8275184,
+    "bigint_values": [
+      0,
+      1,
+      64
+    ],
+    "functions": [
+      8455,
+      8456
+    ],
+    "encoding": "OR selected insertion-index bits in BigInt; split into 64-bit chunks, each 16 uppercase hexadecimal digits, most-significant chunk first. Empty selection renders 16 zeros. Wire acceptance and response key mapping unverified."
+  },
+  "dynamic_map": {
+    "parser_lines": [
+      1341,
+      3866,
+      4097,
+      4154
+    ],
+    "outer": "base64 then contiguous little-endian blocks, each type u16, header_length u16, payload_length u32",
+    "app_validator_note": "nonzero combined length, accumulated sum equals buffer length, rejects if checkCount===5, so nonempty inputs of at most four blocks; outer app validator can accept empty input, offline validator deliberately rejects it. App does not impose all proposed strict bounds.",
+    "record_lengths": [
+      {
+        "id": 25,
+        "name": "furnitures",
+        "stride": 23,
+        "count_offset": 8,
+        "parser_line": 5214
+      },
+      {
+        "id": 27,
+        "name": "enemies",
+        "stride": 6,
+        "count_offset": 8,
+        "parser_line": 5247
+      },
+      {
+        "id": 29,
+        "name": "stuckpts",
+        "stride": 6,
+        "count_offset": 8,
+        "parser_line": 5273
+      },
+      {
+        "id": 30,
+        "name": "clffbz",
+        "stride": 16,
+        "count_offset": 8,
+        "parser_line": 5288
+      },
+      {
+        "id": 31,
+        "name": "smartds",
+        "stride": 16,
+        "count_offset": 8,
+        "parser_line": 5303
+      },
+      {
+        "id": 36,
+        "name": "extZones",
+        "stride": 16,
+        "count_offset": 8,
+        "parser_line": 5353
+      }
+    ],
+    "nonce": {
+      "id": 34,
+      "header": "u32 count",
+      "stride": 5,
+      "fields": [
+        [
+          "type",
+          0,
+          1
+        ],
+        [
+          "nonceData",
+          1,
+          4
+        ]
+      ],
+      "parser_line": 5336
+    },
+    "cache_policy": "Proposed Control Station safeguard, not claimed official merge algorithm: reject malformed update atomically, retain absent layers, do not treat invalid empty result as deletion, distinguish explicit valid zero-count layer from omitted layer, require matching map identity and verified layer replacement semantics."
+  },
+  "apk_bridge": {
+    "dex": "classes4.dex",
+    "class": "com.roborock.smart.react.PluginSDKModule",
+    "observed_strings": [
+      "getMapData",
+      "getMapDataByPb",
+      "getMapDataByPbV2",
+      "getMapDataPbWithStrategy"
+    ],
+    "evidence": "DEX string presence and class-qualified inner class names; not a verified protobuf wire format or call graph."
+  },
+  "remaining": [
+    "Actual firmware support and response availability; particular status raw response key binding; dynamic patch identity and deletion rules; raw dock and timeline meanings; transport bridge call graph. No runtime requests, control changes, camera activation or Control Station integration."
+  ]
+}

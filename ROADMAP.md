@@ -66,3 +66,9 @@ No backlog item is approved for execution merely by inclusion.
 
 - [x] Exception table layout and conservative exception-edge audit; bounded local constant tracking; 19 multi-write groups preliminarily classified
 - [ ] Generator semantics, cross-block register tracking, full module attribution and candidate disposition
+
+## v0.11 interface-focused progress
+
+- [x] Confirm raw drying time, configured washing interval, status selector chunk format and batch setting response consumption.
+- [x] Trace full carpet configuration and switch bit layout; document strict dynamic-record guards.
+- [ ] Target missed cleaning reasons, mop error/suberror consumers, path-type associations and relevant map bridge/native transport. Retain unverified wire semantics and runtime-only questions.

@@ -65,3 +65,7 @@ Original bundle rechecked. 84,599 relative branch sites and 34,802 closure refer
 ## v0.10.3 exception and constant audit
 
 All 2,062 exception-handler records validate, including Catch target instruction. Conservative exception graph reaches 18,487 additional instructions; 6,938 remain unreached by the approximation, not proven dead. Local constant tracking found 17,360 candidate writes including 670 nonadjacent origins and 19 multi-write groups preliminarily reviewed. Generator, cross-block tracking, broader candidate and module review remain open. See [exception audit](exception-audit.md).
+
+## v0.11 interface-focused update
+
+Verified source hashes and traced raw rdt to drying countdown seconds; wash_interval conversion and status fields; get_basic_switch_info and get_basic_carpet_info as batch selectors; full 32-bit carpet field layout, switch bits, 64-bit selective-status chunk encoding. Worker dynamic validator and six explicit length-check guards documented, with stricter offline validator including nonceData. APK map-bridge names located in classes4.dex, semantics open. See [interface findings](interface-focused.md). Physical support and safe merge semantics remain unverified.

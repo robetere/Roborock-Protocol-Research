@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.11.0 — 2026-11-28
+
+Interface-focused static research: raw drying countdown, status display units and wash interval, two additional batch selectors, 32-bit carpet and switch settings, complete selector chunk encoding, dynamic-map record validation, APK bridge leads. Offline helpers, synthetic tests and two original diagrams. No robot requests or Control Station changes.
+
 ## Plugin tooling 1.0.0 — 2026-11-28
 
 Desktop plugin downloader with visible email, masked verification code, searchable regional product catalogue, bounded HTTPS downloads, hash reporting, duplicate handling and offline extraction of known analysis files. Existing CLI retained. Synthetic backend and Tk integration tests included.
