@@ -1,0 +1,456 @@
+{
+  "version": "0.1.0",
+  "namespace": "a15",
+  "model": "roborock.vacuum.a15",
+  "source": {
+    "archive": "roborock.vacuum.a15-23-plugin.zip",
+    "archive_sha256": "ae3f8fc4d88dfe33f73fabc78ef6a7c360d517305dace64fced439e77644a680",
+    "bundle": "index.android.bundle",
+    "bundle_sha256": "7beb615ea0cb80b9fc325956e0e17dde5dab9814b5c3cf3e7cede46a13ba4269",
+    "hermes_version": 96,
+    "functions": 25204,
+    "decoded_boundaries": 25204,
+    "errors": 0,
+    "switch_sites": 10
+  },
+  "stats": {
+    "tables": 24,
+    "entries": 131,
+    "command_candidates": 17
+  },
+  "enums": [
+    {
+      "name": "UnsaveMapReason",
+      "source_function": 6004,
+      "literal_instruction_offset": 2404,
+      "values": {
+        "Saved": 0,
+        "ChargerOffset": 1,
+        "Relocation": 2,
+        "ReachMaxFloorCount": 3,
+        "Unfinished": 4,
+        "DidNotStartFromCharger": 5,
+        "DidNotReturnToCharger": 6,
+        "MapSaveNoOpen": 7,
+        "MapMess": 8
+      },
+      "hardware_verified": false
+    },
+    {
+      "name": "UnsaveMapHandle",
+      "source_function": 6004,
+      "literal_instruction_offset": 2424,
+      "values": {
+        "Ignore": 0,
+        "Update": 1,
+        "Load": 2,
+        "Done": 3
+      },
+      "hardware_verified": false
+    },
+    {
+      "name": "CarPetCleanModeSettingMap",
+      "source_function": 6598,
+      "literal_instruction_offset": 748,
+      "values": {
+        "CarpetDynamicAdaptionMode": 3,
+        "CarpetIgnoreMode": 2,
+        "CarpetSelfAdaptionMode": 1,
+        "CarpetAvoidMode": 0
+      },
+      "hardware_verified": false
+    },
+    {
+      "name": "DustCollectionModeSettingMap",
+      "source_function": 6598,
+      "literal_instruction_offset": 1342,
+      "values": {
+        "DustCollectionModeSmart": 0,
+        "DustCollectionModeQuick": 1,
+        "DustCollectionModeDaily": 2,
+        "DustCollectionModeStrong": 3,
+        "DustCollectionModeMax": 4
+      },
+      "hardware_verified": false
+    },
+    {
+      "name": "WashTowelModeMap",
+      "source_function": 6598,
+      "literal_instruction_offset": 1560,
+      "values": {
+        "WashTowelModeQuick": 0,
+        "WashTowelModeDaily": 1,
+        "WashTowelModeDeep": 2,
+        "WashTowelModeSuperDeep": 8,
+        "WashTowelModeSmart": 10
+      },
+      "hardware_verified": false
+    },
+    {
+      "name": "BackWashModeMap",
+      "source_function": 6598,
+      "literal_instruction_offset": 1778,
+      "values": {
+        "BackWashModeSmart": 0,
+        "BackWashModeCustom": 1,
+        "BackWashModeLevel": 2
+      },
+      "hardware_verified": false
+    },
+    {
+      "name": "CleanModeTabType",
+      "source_function": 6764,
+      "literal_instruction_offset": 995,
+      "values": {
+        "NONE": 0,
+        "SMART": 1,
+        "PURE_MOP": 2,
+        "PURE_CLEAN": 3,
+        "CLEAN_MOP": 4,
+        "CUSTOM": 5
+      },
+      "hardware_verified": false
+    },
+    {
+      "name": "CarpetEditMode",
+      "source_function": 9494,
+      "literal_instruction_offset": 550,
+      "values": {
+        "CarpetIgnore": 1,
+        "CarpetAdd": 2
+      },
+      "hardware_verified": false
+    },
+    {
+      "name": "MoppingType",
+      "source_function": 9530,
+      "literal_instruction_offset": 782,
+      "values": {
+        "MOPPING_TYPE_NONE": 1,
+        "MOPPING_TYPE_PURE": 2,
+        "MOPPING_TYPE_BOTH_IN_CLEAN": 7,
+        "MOPPING_TYPE_BOTH_IN_MOP": 6,
+        "MOPPING_TYPE_BOTH_BOTH": 0
+      },
+      "hardware_verified": false
+    },
+    {
+      "name": "CleanRectType",
+      "source_function": 9530,
+      "literal_instruction_offset": 802,
+      "values": {
+        "Normal": 0,
+        "Extra": 1
+      },
+      "hardware_verified": false
+    },
+    {
+      "name": "MapElementShow",
+      "source_function": 9530,
+      "literal_instruction_offset": 1300,
+      "values": {
+        "NONE": 0,
+        "NAME_TAG": 1,
+        "CUSTOM_ORDER": 2,
+        "FLOOR_CARPET": 4,
+        "FURNITURE": 8,
+        "OBSTACLE": 16
+      },
+      "hardware_verified": false
+    },
+    {
+      "name": "DockType",
+      "source_function": 9530,
+      "literal_instruction_offset": 6916,
+      "values": {
+        "Other": -1,
+        "Normal": 0
+      },
+      "hardware_verified": false
+    },
+    {
+      "name": "CleanSettingMode",
+      "source_function": 9889,
+      "literal_instruction_offset": 338,
+      "values": {
+        "SilentClean": 101,
+        "StandardClean": 102,
+        "StrongClean": 103,
+        "MaxClean": 104,
+        "NoClean": 105,
+        "MaxPlus": 108
+      },
+      "hardware_verified": false
+    },
+    {
+      "name": "WaterSettingMode",
+      "source_function": 9889,
+      "literal_instruction_offset": 362,
+      "values": {
+        "NoWater": 200,
+        "LowWater": 201,
+        "MediumWater": 202,
+        "HighWater": 203,
+        "Custom": 207,
+        "MaxWater": 208
+      },
+      "hardware_verified": false
+    },
+    {
+      "name": "MopSettingMode",
+      "source_function": 9889,
+      "literal_instruction_offset": 386,
+      "values": {
+        "Normal": 300,
+        "Intensive": 301,
+        "SlowIntensive": 303,
+        "Fast": 304
+      },
+      "hardware_verified": false
+    },
+    {
+      "name": "GarnetMopMode",
+      "source_function": 9889,
+      "literal_instruction_offset": 410,
+      "values": {
+        "Dry": 3,
+        "Normal": 1,
+        "Wet": 2
+      },
+      "hardware_verified": false
+    },
+    {
+      "name": "TaskListState",
+      "source_function": 10050,
+      "literal_instruction_offset": 489,
+      "values": {
+        "Normal": 0,
+        "Editing": 1,
+        "Adding": 2,
+        "AddingTemplate": 3
+      },
+      "hardware_verified": false
+    },
+    {
+      "name": "RobotStateCode",
+      "source_function": 10080,
+      "literal_instruction_offset": 1301,
+      "values": {
+        "UNKNOWN": 0,
+        "INITIAL": 1,
+        "SLEEPING": 2,
+        "WAITING": 3,
+        "REMOTE": 4,
+        "CLEAN": 5,
+        "BACK_TO_DOCK": 6,
+        "SEARCH_FOR_DOCK": 7,
+        "CHARGING": 8,
+        "CHARGE_ERROR": 9,
+        "PAUSE": 10,
+        "SPOT_CLEAN": 11,
+        "MALFUNCTIONING": 12,
+        "PREPARE_SHUTDOWN": 13,
+        "UPDATING": 14,
+        "RUB_TO_DOCK": 15,
+        "GOTO_TARGET": 16,
+        "ZONED_CLEAN": 17,
+        "SEGMENT_CLEAN": 18,
+        "ZONED_PAUSE": 99,
+        "FULL_CHARGE": 100,
+        "OFF_LINE": 101,
+        "UNKNOWN_STATUES": 102
+      },
+      "hardware_verified": false
+    },
+    {
+      "name": "InCleaningStatus",
+      "source_function": 10080,
+      "literal_instruction_offset": 1321,
+      "values": {
+        "COMPLETE": 0,
+        "GLOBAL_CLEAN_NOT_COMPLETE": 1,
+        "ZONE_CLEAN_NOT_COMPLETE": 2,
+        "SEGMENT_CLEAN_NOT_COMPLETE": 3
+      },
+      "hardware_verified": false
+    },
+    {
+      "name": "mapOpErrorCode",
+      "source_function": 10080,
+      "literal_instruction_offset": 1373,
+      "values": {
+        "VENDOR_ERROR_CODE": -10000,
+        "PROCESS_BUSY_ERROR_CODE": -10001,
+        "ERROR_ACCESS_DENIED": -10002,
+        "ERROR_ACTION_LOCKED": -10003,
+        "ERROR_ACTION_TIMEOUT": -10004,
+        "PARAM_ERROR": -10005,
+        "OPERATION_FAILED": -10006,
+        "BAD_REQUEST": -10007
+      },
+      "hardware_verified": false
+    },
+    {
+      "name": "CleanTypeCode",
+      "source_function": 10080,
+      "literal_instruction_offset": 3609,
+      "values": {
+        "CLEAN_TYPE_ALL_ZONE": 1,
+        "CLEAN_TYPE_DRAW_ZONE": 2,
+        "CLEAN_TYPE_SELECT_ZONE": 3,
+        "CLEAN_TYPE_QUICK_BUILD": 4,
+        "CLEAN_TYPE_VIDEO_PATROL": 5,
+        "CLEAN_TYPE_PET_PATROL": 6
+      },
+      "hardware_verified": false
+    },
+    {
+      "name": "RepeatIndexMap",
+      "source_function": 11645,
+      "literal_instruction_offset": 801,
+      "values": {
+        "Once": 0,
+        "Everyday": 1,
+        "Weekdays": 2,
+        "Weekends": 3
+      },
+      "hardware_verified": false
+    },
+    {
+      "name": "MapEditSteps",
+      "source_function": 13088,
+      "literal_instruction_offset": 460,
+      "values": {
+        "SwitchOff": 0,
+        "NoMap": 1,
+        "Unsaved": 2,
+        "Saved": 3,
+        "Segmented": 4,
+        "Unknown": -1
+      },
+      "hardware_verified": false
+    },
+    {
+      "name": "MapSaveActionSheetMode",
+      "source_function": 13144,
+      "literal_instruction_offset": 527,
+      "values": {
+        "Default": 0,
+        "SaveNewMapInSingleFloor": 1,
+        "SingleFloorWithoutSave": 2,
+        "KeepMap": 3
+      },
+      "hardware_verified": false
+    }
+  ],
+  "commands": [
+    {
+      "name": "app_start",
+      "string_id": 3736,
+      "evidence": "Exact string table occurrence; callsite and parameter semantics not established",
+      "hardware_verified": false
+    },
+    {
+      "name": "app_pause",
+      "string_id": 12073,
+      "evidence": "Exact string table occurrence; callsite and parameter semantics not established",
+      "hardware_verified": false
+    },
+    {
+      "name": "app_stop",
+      "string_id": 18355,
+      "evidence": "Exact string table occurrence; callsite and parameter semantics not established",
+      "hardware_verified": false
+    },
+    {
+      "name": "app_charge",
+      "string_id": 10457,
+      "evidence": "Exact string table occurrence; callsite and parameter semantics not established",
+      "hardware_verified": false
+    },
+    {
+      "name": "find_me",
+      "string_id": 18735,
+      "evidence": "Exact string table occurrence; callsite and parameter semantics not established",
+      "hardware_verified": false
+    },
+    {
+      "name": "app_spot",
+      "string_id": 4215,
+      "evidence": "Exact string table occurrence; callsite and parameter semantics not established",
+      "hardware_verified": false
+    },
+    {
+      "name": "app_segment_clean",
+      "string_id": 11254,
+      "evidence": "Exact string table occurrence; callsite and parameter semantics not established",
+      "hardware_verified": false
+    },
+    {
+      "name": "app_zoned_clean",
+      "string_id": 18368,
+      "evidence": "Exact string table occurrence; callsite and parameter semantics not established",
+      "hardware_verified": false
+    },
+    {
+      "name": "set_custom_mode",
+      "string_id": 12982,
+      "evidence": "Exact string table occurrence; callsite and parameter semantics not established",
+      "hardware_verified": false
+    },
+    {
+      "name": "get_custom_mode",
+      "string_id": 9958,
+      "evidence": "Exact string table occurrence; callsite and parameter semantics not established",
+      "hardware_verified": false
+    },
+    {
+      "name": "set_water_box_custom_mode",
+      "string_id": 6769,
+      "evidence": "Exact string table occurrence; callsite and parameter semantics not established",
+      "hardware_verified": false
+    },
+    {
+      "name": "get_water_box_custom_mode",
+      "string_id": 18647,
+      "evidence": "Exact string table occurrence; callsite and parameter semantics not established",
+      "hardware_verified": false
+    },
+    {
+      "name": "set_mop_mode",
+      "string_id": 8132,
+      "evidence": "Exact string table occurrence; callsite and parameter semantics not established",
+      "hardware_verified": false
+    },
+    {
+      "name": "get_status",
+      "string_id": 18323,
+      "evidence": "Exact string table occurrence; callsite and parameter semantics not established",
+      "hardware_verified": false
+    },
+    {
+      "name": "get_consumable",
+      "string_id": 14778,
+      "evidence": "Exact string table occurrence; callsite and parameter semantics not established",
+      "hardware_verified": false
+    },
+    {
+      "name": "get_clean_summary",
+      "string_id": 18443,
+      "evidence": "Exact string table occurrence; callsite and parameter semantics not established",
+      "hardware_verified": false
+    },
+    {
+      "name": "get_clean_record",
+      "string_id": 10326,
+      "evidence": "Exact string table occurrence; callsite and parameter semantics not established",
+      "hardware_verified": false
+    }
+  ],
+  "limitations": [
+    "Plugin includes shared code and UI-only enumerations; presence does not prove a15 firmware support.",
+    "No plugin execution or robot requests performed.",
+    "Parameter encoding, response schema, and capability gating are not verified.",
+    "No proprietary plugin or assets published."
+  ]
+}

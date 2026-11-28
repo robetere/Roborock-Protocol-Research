@@ -30,3 +30,7 @@ Independent research into Roborock binary maps, sensor telemetry, hardware capab
 Related work: [python-roborock](https://github.com/Python-roborock/python-roborock), [Local Roborock Server technical write-up](https://python-roborock.github.io/local_roborock_server/technical_writeup/), [LocalRock](https://github.com/DonSidro/LocalRock), [Valetudo](https://github.com/Hypfer/Valetudo), [Vacuum Map Parser](https://github.com/PiotrMachowski/Python-package-vacuum-map-parser-roborock), [Hermes-dec](https://github.com/P1sec/hermes-dec).
 
 Publish original analysis, factual mappings and synthetic data only. No proprietary packages, decompiled code, private maps or credentials. MIT applies to original project material, not third-party software.
+
+## S7 research
+
+[Initial a15 plugin findings](docs/a15-plugin-v0.1.md) · [Machine-readable catalogue](catalogues/a15-plugin-v0.1.json). Static evidence only; hardware support unverified.
