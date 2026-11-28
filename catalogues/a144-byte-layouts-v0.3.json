@@ -1,0 +1,1615 @@
+{
+  "schema": 1,
+  "source": {
+    "model": "roborock.vacuum.a144",
+    "product_id": 146,
+    "zip_sha256": "4ab99db127106ce2116ab010fcafda3b740df4faea6f0f609237f7ddb059ce1b",
+    "bundle_sha256": "9267b5c5e5f265a3e6394b95bbf617510b8d4dacbbf2cdae03a974029e33f204",
+    "parser_sha256": "bbcf3bcf1a5d2ed7dad0f80fc9ff0fe60119a384055d96aa784a732f3908193d"
+  },
+  "offsets": "Payload-relative unless noted. Widths are bytes. Unknown/unread explicitly labelled. Diagrams not scaled for very large or variable-width fields. Integer signedness and physical units need consumer checks.",
+  "prefix": {
+    "fields": [
+      [
+        "Type",
+        2
+      ],
+      [
+        "Header length",
+        2
+      ],
+      [
+        "Payload length",
+        4
+      ]
+    ],
+    "source_line": 4146,
+    "main_header_extra": [
+      [
+        "Major",
+        2
+      ],
+      [
+        "Minor",
+        2
+      ],
+      [
+        "Index",
+        4
+      ],
+      [
+        "Sequence",
+        4
+      ]
+    ],
+    "note": "Header length includes prefix; total map length verified by source validator. Do not assume all devices use this exact header."
+  },
+  "blocks": {
+    "1": {
+      "name": "charger",
+      "parser_line": 4902,
+      "note": "Single pose",
+      "fields": [
+        [
+          "X",
+          4
+        ],
+        [
+          "Y",
+          4
+        ],
+        [
+          "Angle",
+          4
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "2": {
+      "name": "map",
+      "parser_line": 4915,
+      "note": "Raw map payload; extra header blockNum/top/left/height/width each 4 bytes",
+      "fields": [
+        [
+          "Map cells",
+          "N"
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "3": {
+      "name": "path",
+      "parser_line": 4922,
+      "note": "Record stride from header; num/size/angle each 4 bytes",
+      "fields": [
+        [
+          "X",
+          2
+        ],
+        [
+          "Y",
+          2
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "4": {
+      "name": "pathGoto",
+      "parser_line": 4937,
+      "note": "Same as block 3",
+      "fields": [
+        [
+          "X",
+          2
+        ],
+        [
+          "Y",
+          2
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "5": {
+      "name": "pathGotoPlan",
+      "parser_line": 4952,
+      "note": "Same as block 3",
+      "fields": [
+        [
+          "X",
+          2
+        ],
+        [
+          "Y",
+          2
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "6": {
+      "name": "zones",
+      "parser_line": 4967,
+      "note": "8-byte record",
+      "fields": [
+        [
+          "X1",
+          2
+        ],
+        [
+          "Y1",
+          2
+        ],
+        [
+          "X2",
+          2
+        ],
+        [
+          "Y2",
+          2
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "7": {
+      "name": "target",
+      "parser_line": 4979,
+      "note": "Single coordinate pair",
+      "fields": [
+        [
+          "X",
+          2
+        ],
+        [
+          "Y",
+          2
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "8": {
+      "name": "robot",
+      "parser_line": 4991,
+      "note": "Single pose",
+      "fields": [
+        [
+          "X",
+          4
+        ],
+        [
+          "Y",
+          4
+        ],
+        [
+          "Angle",
+          4
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "9": {
+      "name": "fbzs",
+      "parser_line": 5004,
+      "note": "16-byte record",
+      "fields": [
+        [
+          "Corner 1 XY",
+          4
+        ],
+        [
+          "Corner 2 XY",
+          4
+        ],
+        [
+          "Corner 3 XY",
+          4
+        ],
+        [
+          "Corner 4 XY",
+          4
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "10": {
+      "name": "walls",
+      "parser_line": 5015,
+      "note": "8-byte record",
+      "fields": [
+        [
+          "X1",
+          2
+        ],
+        [
+          "Y1",
+          2
+        ],
+        [
+          "X2",
+          2
+        ],
+        [
+          "Y2",
+          2
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "11": {
+      "name": "blocks",
+      "parser_line": 5030,
+      "note": "One byte per entry",
+      "fields": [
+        [
+          "Block ID",
+          1
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "12": {
+      "name": "mfbzs",
+      "parser_line": 5041,
+      "note": "16-byte record",
+      "fields": [
+        [
+          "Corner 1 XY",
+          4
+        ],
+        [
+          "Corner 2 XY",
+          4
+        ],
+        [
+          "Corner 3 XY",
+          4
+        ],
+        [
+          "Corner 4 XY",
+          4
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "13": {
+      "name": "obstaclesOld",
+      "parser_line": 5052,
+      "note": "5-byte record",
+      "fields": [
+        [
+          "X",
+          2
+        ],
+        [
+          "Y",
+          2
+        ],
+        [
+          "Type",
+          1
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "14": {
+      "name": "ignoredObstaclesOld",
+      "parser_line": 5063,
+      "note": "5-byte record",
+      "fields": [
+        [
+          "X",
+          2
+        ],
+        [
+          "Y",
+          2
+        ],
+        [
+          "Type",
+          1
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "15": {
+      "name": "obstacles",
+      "parser_line": 5074,
+      "note": "16-byte variant or >=28 bytes; optional fields at 28 and 32",
+      "fields": [
+        [
+          "X",
+          2
+        ],
+        [
+          "Y",
+          2
+        ],
+        [
+          "Type",
+          2
+        ],
+        [
+          "Percent",
+          2
+        ],
+        [
+          "Avoid count",
+          4
+        ],
+        [
+          "Image ref (16-byte variant)",
+          4
+        ]
+      ],
+      "variants": [
+        [
+          [
+            "X",
+            2
+          ],
+          [
+            "Y",
+            2
+          ],
+          [
+            "Type",
+            2
+          ],
+          [
+            "Percent",
+            2
+          ],
+          [
+            "Avoid count",
+            4
+          ],
+          [
+            "Image ref",
+            16
+          ],
+          [
+            "Unknown (optional)",
+            4
+          ],
+          [
+            "Unknown (optional)",
+            4
+          ]
+        ]
+      ],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "16": {
+      "name": "ignoredObstacles",
+      "parser_line": 5108,
+      "note": "6-byte record; final byte not read",
+      "fields": [
+        [
+          "X",
+          2
+        ],
+        [
+          "Y",
+          2
+        ],
+        [
+          "Type",
+          1
+        ],
+        [
+          "Unread",
+          1
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "17": {
+      "name": "carpetMap",
+      "parser_line": 5120,
+      "note": "Raw byte array",
+      "fields": [
+        [
+          "Carpet bytes",
+          "N"
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "18": {
+      "name": "mopPath",
+      "parser_line": 5134,
+      "note": "Byte array",
+      "fields": [
+        [
+          "Mask entry",
+          1
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "19": {
+      "name": "cfbzs",
+      "parser_line": 5145,
+      "note": "16-byte record",
+      "fields": [
+        [
+          "Corner 1 XY",
+          4
+        ],
+        [
+          "Corner 2 XY",
+          4
+        ],
+        [
+          "Corner 3 XY",
+          4
+        ],
+        [
+          "Corner 4 XY",
+          4
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "20": {
+      "name": "pathType",
+      "parser_line": 5156,
+      "note": "First byte only",
+      "fields": [
+        [
+          "Type",
+          1
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "21": {
+      "name": "smartZones",
+      "parser_line": 5163,
+      "note": "18-byte record",
+      "fields": [
+        [
+          "Zone ID",
+          2
+        ],
+        [
+          "Range (4 u16)",
+          8
+        ],
+        [
+          "Unread",
+          8
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "22": {
+      "name": "customCarpet",
+      "parser_line": 5177,
+      "note": "16-byte record",
+      "fields": [
+        [
+          "Corner 1 XY",
+          4
+        ],
+        [
+          "Corner 2 XY",
+          4
+        ],
+        [
+          "Corner 3 XY",
+          4
+        ],
+        [
+          "Corner 4 XY",
+          4
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "23": {
+      "name": "clfbzs",
+      "parser_line": 5188,
+      "note": "16-byte record",
+      "fields": [
+        [
+          "Corner 1 XY",
+          4
+        ],
+        [
+          "Corner 2 XY",
+          4
+        ],
+        [
+          "Corner 3 XY",
+          4
+        ],
+        [
+          "Corner 4 XY",
+          4
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "24": {
+      "name": "floorMap",
+      "parser_line": 5199,
+      "note": "Per-room byte array",
+      "fields": [
+        [
+          "Floor value",
+          1
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "25": {
+      "name": "furnitures",
+      "parser_line": 5210,
+      "note": "23-byte record",
+      "fields": [
+        [
+          "Corner 1 XY",
+          4
+        ],
+        [
+          "Corner 2 XY",
+          4
+        ],
+        [
+          "Corner 3 XY",
+          4
+        ],
+        [
+          "Corner 4 XY",
+          4
+        ],
+        [
+          "Percent",
+          2
+        ],
+        [
+          "Type",
+          1
+        ],
+        [
+          "Subtype",
+          1
+        ],
+        [
+          "Edit",
+          1
+        ],
+        [
+          "ID",
+          1
+        ],
+        [
+          "Has angle",
+          1
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "26": {
+      "name": "dockType",
+      "parser_line": 5236,
+      "note": "Whole payload integer; width not fixed",
+      "fields": [
+        [
+          "Dock type",
+          "N"
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "27": {
+      "name": "enemies",
+      "parser_line": 5243,
+      "note": "6-byte record",
+      "fields": [
+        [
+          "X",
+          2
+        ],
+        [
+          "Y",
+          2
+        ],
+        [
+          "Unresolved",
+          2
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "28": {
+      "name": "dsfbz",
+      "parser_line": 5258,
+      "note": "16-byte record",
+      "fields": [
+        [
+          "Corner 1 XY",
+          4
+        ],
+        [
+          "Corner 2 XY",
+          4
+        ],
+        [
+          "Corner 3 XY",
+          4
+        ],
+        [
+          "Corner 4 XY",
+          4
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "29": {
+      "name": "stuckpts",
+      "parser_line": 5269,
+      "note": "6-byte record",
+      "fields": [
+        [
+          "X",
+          2
+        ],
+        [
+          "Y",
+          2
+        ],
+        [
+          "Unresolved",
+          2
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "30": {
+      "name": "clffbz",
+      "parser_line": 5284,
+      "note": "16-byte record",
+      "fields": [
+        [
+          "Corner 1 XY",
+          4
+        ],
+        [
+          "Corner 2 XY",
+          4
+        ],
+        [
+          "Corner 3 XY",
+          4
+        ],
+        [
+          "Corner 4 XY",
+          4
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "31": {
+      "name": "smartds",
+      "parser_line": 5299,
+      "note": "16-byte record",
+      "fields": [
+        [
+          "Corner 1 XY",
+          4
+        ],
+        [
+          "Corner 2 XY",
+          4
+        ],
+        [
+          "Corner 3 XY",
+          4
+        ],
+        [
+          "Corner 4 XY",
+          4
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "32": {
+      "name": "flDirec",
+      "parser_line": 5314,
+      "note": "3-byte record",
+      "fields": [
+        [
+          "Room ID",
+          1
+        ],
+        [
+          "Direction",
+          2
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "33": {
+      "name": "date",
+      "parser_line": 5328,
+      "note": "Whole payload integer; width not fixed",
+      "fields": [
+        [
+          "Date raw",
+          "N"
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "34": {
+      "name": "nonceData",
+      "parser_line": 5335,
+      "note": "5-byte record",
+      "fields": [
+        [
+          "Type",
+          1
+        ],
+        [
+          "Nonce value",
+          4
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "36": {
+      "name": "extZones",
+      "parser_line": 5349,
+      "note": "16-byte record",
+      "fields": [
+        [
+          "Corner 1 XY",
+          4
+        ],
+        [
+          "Corner 2 XY",
+          4
+        ],
+        [
+          "Corner 3 XY",
+          4
+        ],
+        [
+          "Corner 4 XY",
+          4
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "37": {
+      "name": "patrol",
+      "parser_line": 5364,
+      "note": "278-byte record; header taskId (4), num (1)",
+      "fields": [
+        [
+          "X",
+          2
+        ],
+        [
+          "Y",
+          2
+        ],
+        [
+          "Result",
+          1
+        ],
+        [
+          "Photo count",
+          1
+        ],
+        [
+          "8 image references",
+          256
+        ],
+        [
+          "8 trailing u16",
+          16
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "38": {
+      "name": "petPatrol",
+      "parser_line": 5383,
+      "note": "Single 262-byte prefix; header taskId (4)",
+      "fields": [
+        [
+          "X",
+          2
+        ],
+        [
+          "Y",
+          2
+        ],
+        [
+          "Result",
+          1
+        ],
+        [
+          "Photo count",
+          1
+        ],
+        [
+          "8 image references",
+          256
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "39": {
+      "name": "modeCarpet",
+      "parser_line": 5400,
+      "note": "Non-interleaved arrays: N sets of corners followed by N mode values",
+      "fields": [
+        [
+          "Corners array",
+          "16×N"
+        ],
+        [
+          "Mode array",
+          "4×N"
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "41": {
+      "name": "stroyPt",
+      "parser_line": 5416,
+      "note": "8-byte record",
+      "fields": [
+        [
+          "X",
+          2
+        ],
+        [
+          "Y",
+          2
+        ],
+        [
+          "Code",
+          4
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "42": {
+      "name": "dirtyRect",
+      "parser_line": 5433,
+      "note": "18-byte record",
+      "fields": [
+        [
+          "Type",
+          2
+        ],
+        [
+          "Corner 1 XY",
+          4
+        ],
+        [
+          "Corner 2 XY",
+          4
+        ],
+        [
+          "Corner 3 XY",
+          4
+        ],
+        [
+          "Corner 4 XY",
+          4
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "43": {
+      "name": "ignoreDirtyRect",
+      "parser_line": 5447,
+      "note": "18-byte record",
+      "fields": [
+        [
+          "Type",
+          2
+        ],
+        [
+          "Corner 1 XY",
+          4
+        ],
+        [
+          "Corner 2 XY",
+          4
+        ],
+        [
+          "Corner 3 XY",
+          4
+        ],
+        [
+          "Corner 4 XY",
+          4
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "44": {
+      "name": "brushPt",
+      "parser_line": 5461,
+      "note": "4-byte record",
+      "fields": [
+        [
+          "X",
+          2
+        ],
+        [
+          "Y",
+          2
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "45": {
+      "name": "dirtyNew",
+      "parser_line": 5476,
+      "note": "Derived stride; 34-byte prefix, optional status",
+      "fields": [
+        [
+          "Type",
+          2
+        ],
+        [
+          "Corner 1 XY",
+          4
+        ],
+        [
+          "Corner 2 XY",
+          4
+        ],
+        [
+          "Corner 3 XY",
+          4
+        ],
+        [
+          "Corner 4 XY",
+          4
+        ],
+        [
+          "Image ref",
+          16
+        ],
+        [
+          "Status (optional)",
+          1
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "46": {
+      "name": "mopErrPt",
+      "parser_line": 5495,
+      "note": "6-byte record",
+      "fields": [
+        [
+          "Error ID",
+          1
+        ],
+        [
+          "Suberror",
+          1
+        ],
+        [
+          "X",
+          2
+        ],
+        [
+          "Y",
+          2
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "47": {
+      "name": "eraserZone",
+      "parser_line": 5514,
+      "note": "Derived stride; 20-byte prefix",
+      "fields": [
+        [
+          "Type",
+          4
+        ],
+        [
+          "Corner 1 XY",
+          4
+        ],
+        [
+          "Corner 2 XY",
+          4
+        ],
+        [
+          "Corner 3 XY",
+          4
+        ],
+        [
+          "Corner 4 XY",
+          4
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "48": {
+      "name": "longCarpet",
+      "parser_line": 5528,
+      "note": "Derived stride; 12-byte prefix",
+      "fields": [
+        [
+          "ID",
+          4
+        ],
+        [
+          "Total",
+          4
+        ],
+        [
+          "Long-haired",
+          4
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "49": {
+      "name": "dsSides",
+      "parser_line": 5545,
+      "note": "Derived stride; variants with 4, 6, or at least 24 bytes read",
+      "fields": [
+        [
+          "ID",
+          1
+        ],
+        [
+          "Unknown",
+          1
+        ],
+        [
+          "Unknown",
+          1
+        ],
+        [
+          "Unknown",
+          1
+        ]
+      ],
+      "variants": [
+        [
+          [
+            "ID",
+            1
+          ],
+          [
+            "Unknown",
+            1
+          ],
+          [
+            "Unknown",
+            1
+          ],
+          [
+            "Unknown",
+            1
+          ],
+          [
+            "Unknown",
+            2
+          ],
+          [
+            "Unread",
+            2
+          ],
+          [
+            "Unknown",
+            4
+          ],
+          [
+            "Unknown",
+            4
+          ],
+          [
+            "Unknown",
+            4
+          ],
+          [
+            "Unknown",
+            4
+          ]
+        ]
+      ],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "50": {
+      "name": "steeringPt",
+      "parser_line": 5568,
+      "note": "Derived stride; first five bytes",
+      "fields": [
+        [
+          "X",
+          2
+        ],
+        [
+          "Y",
+          2
+        ],
+        [
+          "Type",
+          1
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "51": {
+      "name": "sensorInfo",
+      "parser_line": 5586,
+      "note": "Derived stride; first six bytes",
+      "fields": [
+        [
+          "X",
+          2
+        ],
+        [
+          "Y",
+          2
+        ],
+        [
+          "Sensor type",
+          1
+        ],
+        [
+          "Status",
+          1
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "52": {
+      "name": "lowSpaces",
+      "parser_line": 5606,
+      "note": "Derived stride; 20-byte prefix",
+      "fields": [
+        [
+          "Type",
+          4
+        ],
+        [
+          "Corner 1 XY",
+          4
+        ],
+        [
+          "Corner 2 XY",
+          4
+        ],
+        [
+          "Corner 3 XY",
+          4
+        ],
+        [
+          "Corner 4 XY",
+          4
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "53": {
+      "name": "tidyZones",
+      "parser_line": 5621,
+      "note": "Derived stride; 20-byte prefix",
+      "fields": [
+        [
+          "ID",
+          2
+        ],
+        [
+          "Type",
+          2
+        ],
+        [
+          "Corner 1 XY",
+          4
+        ],
+        [
+          "Corner 2 XY",
+          4
+        ],
+        [
+          "Corner 3 XY",
+          4
+        ],
+        [
+          "Corner 4 XY",
+          4
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "54": {
+      "name": "garbage",
+      "parser_line": 5638,
+      "note": "Derived stride; variable tag",
+      "fields": [
+        [
+          "Robot X",
+          2
+        ],
+        [
+          "Robot Y",
+          2
+        ],
+        [
+          "Bin X",
+          2
+        ],
+        [
+          "Bin Y",
+          2
+        ],
+        [
+          "Zone ID",
+          2
+        ],
+        [
+          "Bin ID",
+          2
+        ],
+        [
+          "Tag",
+          "N−12"
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "55": {
+      "name": "zoneLines",
+      "parser_line": 5664,
+      "note": "Region header then point records; point type consumes remaining stride",
+      "fields": [
+        [
+          "Region ID",
+          2
+        ],
+        [
+          "Point count",
+          2
+        ],
+        [
+          "Point stride",
+          2
+        ],
+        [
+          "Points",
+          "N×stride"
+        ]
+      ],
+      "variants": [
+        [
+          [
+            "X",
+            2
+          ],
+          [
+            "Y",
+            2
+          ],
+          [
+            "Point type",
+            "stride−4"
+          ]
+        ]
+      ],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "57": {
+      "name": "pathArg",
+      "parser_line": 5691,
+      "note": "Derived stride; first 4 bytes",
+      "fields": [
+        [
+          "Angle raw",
+          4
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "58": {
+      "name": "objPatrol",
+      "parser_line": 5704,
+      "note": "Single 262-byte prefix; header taskId (4)",
+      "fields": [
+        [
+          "X",
+          2
+        ],
+        [
+          "Y",
+          2
+        ],
+        [
+          "Result",
+          1
+        ],
+        [
+          "Photo count",
+          1
+        ],
+        [
+          "8 image references",
+          256
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "59": {
+      "name": "curtain",
+      "parser_line": 5721,
+      "note": "Derived stride; 20-byte prefix",
+      "fields": [
+        [
+          "Corner 1 XY",
+          4
+        ],
+        [
+          "Corner 2 XY",
+          4
+        ],
+        [
+          "Corner 3 XY",
+          4
+        ],
+        [
+          "Corner 4 XY",
+          4
+        ],
+        [
+          "Status",
+          2
+        ],
+        [
+          "Count",
+          2
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "60": {
+      "name": "missZone",
+      "parser_line": 5737,
+      "note": "Derived stride; first 29 bytes, optional mopPower at 30",
+      "fields": [
+        [
+          "ID",
+          1
+        ],
+        [
+          "Reason",
+          1
+        ],
+        [
+          "Count",
+          1
+        ],
+        [
+          "Seq type",
+          1
+        ],
+        [
+          "Fan",
+          2
+        ],
+        [
+          "Water",
+          2
+        ],
+        [
+          "Mop",
+          2
+        ],
+        [
+          "Mop type",
+          2
+        ],
+        [
+          "Corner 1 XY",
+          4
+        ],
+        [
+          "Corner 2 XY",
+          4
+        ],
+        [
+          "Corner 3 XY",
+          4
+        ],
+        [
+          "Corner 4 XY",
+          4
+        ],
+        [
+          "Repeat state",
+          1
+        ]
+      ],
+      "variants": [
+        [
+          [
+            "Prefix",
+            29
+          ],
+          [
+            "Unread",
+            1
+          ],
+          [
+            "Mop power",
+            1
+          ]
+        ]
+      ],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "99": {
+      "name": "dsTypeHeight",
+      "parser_line": 5771,
+      "note": "Derived stride; first 22 bytes",
+      "fields": [
+        [
+          "Corner 1 XY",
+          4
+        ],
+        [
+          "Corner 2 XY",
+          4
+        ],
+        [
+          "Corner 3 XY",
+          4
+        ],
+        [
+          "Corner 4 XY",
+          4
+        ],
+        [
+          "Height raw",
+          4
+        ],
+        [
+          "Type",
+          2
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    },
+    "1024": {
+      "name": "digest",
+      "parser_line": 5026,
+      "note": "Schema has no payload decoder",
+      "fields": [
+        [
+          "Opaque payload",
+          "N"
+        ]
+      ],
+      "variants": [],
+      "evidence": "static parser read",
+      "hardware_verified": false
+    }
+  }
+}

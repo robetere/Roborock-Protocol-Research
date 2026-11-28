@@ -31,3 +31,18 @@ class Tests(unittest.TestCase):
         self.assertFalse(d["hardware_verified"])
         self.assertEqual(d["map_records"]["24"]["rendered_types"]["4"],"tile-pattern")
         self.assertEqual(e["DoorSillDataType"]["values"]["SlidingRail"],3)
+
+    def test_visual_atlas_and_enum_audit(self):
+        import xml.etree.ElementTree as ET
+        d=json.loads((ROOT/"catalogues/a144-byte-layouts-v0.3.json").read_text())
+        base=json.loads((ROOT/"catalogues/protocol-v0.1.json").read_text())
+        self.assertEqual(set(d["blocks"]),set(base["shared"]["map_block_names"]))
+        for code,block in d["blocks"].items():
+            self.assertFalse(block["hardware_verified"])
+            ET.parse(ROOT/"diagrams/a144"/("block-"+code+".svg"))
+        self.assertEqual(d["blocks"]["51"]["fields"],[["X",2],["Y",2],["Sensor type",1],["Status",1]])
+        self.assertEqual(sum(n for _,n in d["blocks"]["25"]["fields"]),23)
+        e=json.loads((ROOT/"catalogues/a144-enums-v0.3.json").read_text())["tables"]
+        self.assertEqual(len(e["NewFeatureStrBit"]["values"]),108)
+        self.assertEqual(len(set(e["NewFeatureStrBit"]["values"].values())),107)
+        self.assertEqual(e["RobotStateCode"]["values"]["SEARCH_FOR_DOCK"],7)

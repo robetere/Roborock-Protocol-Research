@@ -1,0 +1,40 @@
+name: Protocol finding
+description: Contribute a traceable enum or map-layout observation
+title: '[Finding] '
+body:
+  - type: input
+    id: model
+    attributes:
+      label: Model and firmware (if known)
+    validations:
+      required: true
+  - type: input
+    id: hash
+    attributes:
+      label: Source SHA-256
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Namespace, values, offsets and evidence
+      description: Original findings only. No proprietary code, packages, real maps, credentials or signed URLs.
+    validations:
+      required: true
+  - type: dropdown
+    id: level
+    attributes:
+      label: Evidence level
+      options:
+        - Hypothesis
+        - Static
+        - Hardware observed
+        - Independently reproduced
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Reproduction and limitations
+    validations:
+      required: true

@@ -1,0 +1,28 @@
+# Research coverage — 0.3.0
+
+## Reproducibility
+
+Use the plugin downloader. Hash the ZIP, index.android.bundle and readable map parser; match catalogues before citing offsets. Use a Hermes v96-compatible disassembler. Scan constant integer-object constructions, locate their assignments, then trace consumer functions to actual parsed data and model-specific capability tests. Never execute the package. The first heuristic walk reached instruction boundaries in 34,800 of 34,803 function headers, with three header cases unresolved. It found 1,615 integer literal objects and 1,212 nearby named assignments; these counts include framework/style constants. This is a search inventory, **not proof that every enum is recovered or every instruction is decoded correctly**. Forty selected domain tables are published in v0.3; v0.1/v0.2 hold earlier tables. Dynamic assignments, switches, bitwise calculations, string values and native libraries require separate passes. No proprietary disassembly published.
+
+| Workstream | Status | What remains |
+|---|---|---|
+| Parser schema inventory | 59/59 named blocks indexed and illustrated | validate actual device records, header variants, signedness |
+| Integer literal sweep | initial whole-bundle heuristic pass | independent decoder cross-check, 3 unresolved headers, manual candidate review |
+| Capability indices | 108 named constants | trace bit packing, retrieve actual model profile, alias 89 |
+| Dedicated state enum | static | reconcile namespace with home-card and raw device status |
+| Dock / cleaning / carpet | static settings tables | wire field and supported-value binding, cycle-time semantics |
+| Sensor status | icon mapping static | physical meaning, unknown pairs |
+| Furniture / obstacles | static | percent scaling and real classification validation |
+| Missed cleaning reasons | open | trace consumer switch, repeat status |
+| Mop errors | open | enumerate error/suberror pairs |
+| Low space / threshold | open | type bindings and units |
+| Other enum forms | open | dynamic, string, switch, native modules |
+| Firmware | separate | not assessed |
+
+## Control Station follow-up (not implemented)
+
+Separate detected furniture, detected obstacles, manually placed furniture and sensor/hardware events layers. Native map footprint and edited flag remain distinct from manual scene geometry. Preserve stale/source indicators. No camera requirement and no command changes from static constants. Do not alter drive interlocks based on the state-name conflict.
+
+## Contribute
+
+See [contribution guide](../../CONTRIBUTING.md). Start with one open field or enumeration, state the model, source hash, parser line/function and offset, exact numeric mapping, expected consumer, confidence and safe reproduction. Reviewers should independently reproduce before promoting evidence. Keep unknown values in place; don't guess units.
