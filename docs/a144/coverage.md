@@ -26,3 +26,7 @@ Separate detected furniture, detected obstacles, manually placed furniture and s
 ## Contribute
 
 See [contribution guide](../../CONTRIBUTING.md). Start with one open field or enumeration, state the model, source hash, parser line/function and offset, exact numeric mapping, expected consumer, confidence and safe reproduction. Reviewers should independently reproduce before promoting evidence. Keep unknown values in place; don't guess units.
+
+## v0.4 consumer trace update
+
+Generic capability hex encoding is statically resolved (function 5803); the complete predicate set and actual robot capability profile are not. Packed dss/rss/wash_status/common_status fields traced, polarity and detailed enum meanings open. Nested cleaning_info and derived-state processing identified. Drying display variable uses seconds, but raw rdt mapping unresolved. See [consumer traces](consumer-traces.md). No runtime testing in this pass.

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.0 — 2026-11-28
+
+Trace hexadecimal capability decoder, selected capability consumers and packed dss/rss/wash_status/common_status fields. Document nested cleaning status and drying display units; add five original bit diagrams and offline decoder tests. No live capability values, mode semantics or raw rdt units claimed.
+
 ## 0.3.0 — 2026-11-28
 
 Initial broad a144 literal scan, 108 capability-index names, 40 domain tables, full 59-block visual layout atlas, coverage ledger, contributor issue template. Static evidence only; remaining enum forms and firmware not complete.

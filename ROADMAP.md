@@ -13,3 +13,7 @@
 - [ ] S7 and other model comparison
 - [ ] Independent reproduction
 - [ ] Separate firmware research
+
+- [x] Trace generic hexadecimal capability decoder and selected callers
+- [x] Extract packed dock/robot/washing/mop-change status fields
+- [ ] Trace remaining capability predicates, exact RPC bindings, raw drying timer, dock subfield meanings

@@ -2,9 +2,10 @@
 
 Independent research into Roborock binary maps, sensor telemetry, hardware capabilities and undocumented enumerations.
 
-**Experimental snapshot 0.3.0 — 28 November 2026.** Static findings are not guarantees of firmware behaviour. Not affiliated with Roborock; no worldwide-first claim.
+**Experimental snapshot 0.4.0 — 28 November 2026.** Static findings are not guarantees of firmware behaviour. Not affiliated with Roborock; no worldwide-first claim.
 
 - [Download a model-specific plugin](docs/plugin-download.md) — generic downloader with regional product selection.
+- [a144 capability encoding and packed status](docs/a144/consumer-traces.md) — traced consumers, bit diagrams and offline decoder.
 - [a144 visual byte atlas — all 59 blocks](docs/a144/byte-atlas.md)
 - [a144 enumeration reference — capabilities, states, cleaning and dock](docs/a144/enumerations.md)
 - [Coverage and open questions](docs/a144/coverage.md)

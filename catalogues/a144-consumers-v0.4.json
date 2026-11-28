@@ -1,0 +1,254 @@
+{
+  "schema": 1,
+  "revision": "0.4.0",
+  "source": {
+    "model": "roborock.vacuum.a144",
+    "product_id": 146,
+    "zip_sha256": "4ab99db127106ce2116ab010fcafda3b740df4faea6f0f609237f7ddb059ce1b",
+    "bundle_sha256": "9267b5c5e5f265a3e6394b95bbf617510b8d4dacbbf2cdae03a974029e33f204",
+    "hermes_version": 96
+  },
+  "evidence": "static consumer trace",
+  "hardware_verified": false,
+  "capability": {
+    "function": 5803,
+    "registered_in": {
+      "function": 5623,
+      "offset": 3801
+    },
+    "field": "newFeatureInfoStr",
+    "source_fields": [
+      {
+        "function": 106,
+        "offset": 155,
+        "name": "newFeatureSet"
+      },
+      {
+        "function": 171,
+        "offset": 921,
+        "name": "new_feature_info_str"
+      }
+    ],
+    "other_source_fields": [
+      {
+        "function": 106,
+        "offset": 113,
+        "name": "featureSet",
+        "target": "robotNewFeatures"
+      },
+      {
+        "function": 171,
+        "offset": 763,
+        "name": "feature_info",
+        "target": "robotFeatures"
+      },
+      {
+        "function": 171,
+        "offset": 869,
+        "name": "new_feature_info",
+        "target": "robotNewFeatures"
+      }
+    ],
+    "encoding": "hexadecimal string, index 0 is least-significant bit of rightmost digit; index i uses digit floor(i/4) from right and bit i%4",
+    "examples": [
+      {
+        "function": 5845,
+        "index": 79,
+        "name": "LdsLifting",
+        "binding": "generic helper"
+      },
+      {
+        "function": 33707,
+        "index": 86,
+        "name": "SupportMainBrushUpDown",
+        "binding": "generic helper"
+      },
+      {
+        "function": 5867,
+        "index": 148,
+        "name": "SupportWashPhasePumping",
+        "binding": "helper OR two model checks (BerylLite, CoralProSAw)"
+      }
+    ],
+    "legacy_checks": [
+      {
+        "function": 5759,
+        "name": "isSupportSetVolumeInCall",
+        "index": 0,
+        "note": "Requires nonempty length multiple of 8"
+      },
+      {
+        "function": 5762,
+        "name": "isCarpetDeepCleanSupported",
+        "index": 3
+      },
+      {
+        "function": 5765,
+        "name": "isCleanRouteFastModeSupported",
+        "index": 8
+      },
+      {
+        "function": 5766,
+        "name": "isSupportCliffZone",
+        "index": 9,
+        "note": "Requires nonempty length multiple of 8"
+      },
+      {
+        "function": 5790,
+        "name": "isDynamiclySkipCleanZoneSupported",
+        "index": 25,
+        "note": "Additional UI predicate"
+      },
+      {
+        "function": 5796,
+        "name": "isTwoKeyRealTimeVideoSupportedInCharging",
+        "index": 33
+      },
+      {
+        "function": 5802,
+        "name": "isVideoPatrolSupported",
+        "index": 48
+      }
+    ],
+    "note": "Missing data is not proof of unsupported hardware; no live model bits collected. NewFeatureStrBit entries have aliases and some UI predicates use additional model checks."
+  },
+  "packed_status": [
+    {
+      "name": "dss",
+      "function": 8423,
+      "fields": [
+        [
+          "isAMReady_raw",
+          0,
+          2
+        ],
+        [
+          "clearWaterBoxStatus",
+          2,
+          2
+        ],
+        [
+          "dirtyWaterBoxStatus",
+          4,
+          2
+        ],
+        [
+          "dustBagStatus",
+          6,
+          2
+        ],
+        [
+          "waterBoxFilterStatus",
+          8,
+          2
+        ],
+        [
+          "cleanFluidStatus",
+          10,
+          2
+        ],
+        [
+          "hatchDoorStatus",
+          12,
+          3
+        ],
+        [
+          "dockCoolFanStatus",
+          15,
+          2
+        ],
+        [
+          "oilCleanFluidStatus",
+          17,
+          2
+        ]
+      ],
+      "note": "Low two bits equal 2 before optional model override for isAMReady. App skips packed decoding on falsy dss; independent decoder preserves explicit zero as raw field values, not proof of normal conditions."
+    },
+    {
+      "name": "rss",
+      "function": 8423,
+      "fields": [
+        [
+          "robotRoller",
+          2,
+          1
+        ],
+        [
+          "robotGuidingGutter",
+          3,
+          1
+        ],
+        [
+          "robotSewageBox",
+          4,
+          1
+        ]
+      ],
+      "note": "Single bit values; physical polarity not established. App skips if falsy."
+    },
+    {
+      "name": "wash_status",
+      "function": 8423,
+      "fields": [
+        [
+          "washingTaskStatus",
+          0,
+          8
+        ],
+        [
+          "washingMode",
+          8,
+          24
+        ]
+      ],
+      "note": "Upper value obtained via right shift; 24-bit diagram assumes nonnegative uint32. App skips if falsy. Mode values not yet bound to separate wash settings enumeration."
+    },
+    {
+      "name": "common_status",
+      "function": 8393,
+      "fields": [
+        [
+          "changingMopStatus",
+          16,
+          3
+        ]
+      ],
+      "note": "Other bits not decoded here. App skips if falsy."
+    }
+  ],
+  "cleaning_info": {
+    "function": 8393,
+    "fields": [
+      "segment_id",
+      "target_segment_id",
+      "fan_power",
+      "water_box_status",
+      "mop_mode",
+      "mop_type",
+      "mop_power"
+    ],
+    "missing_fallback": -1,
+    "note": "Nested cleaning_info is copied when available; app has model-specific display conversions, so preserve raw values. State is transformed by getComputedState at offset 111; do not treat all displayed state values as raw."
+  },
+  "drying": {
+    "function": 8409,
+    "offsets": [
+      993,
+      999,
+      1002,
+      1055,
+      1061,
+      1067
+    ],
+    "field": "dryRemainTime",
+    "units": "seconds in app display variable (divided by 60 and 3600)",
+    "note": "Function 8423 resets app variable to zero if rdt is falsy; positive raw rdt assignment not established by this trace. Do not yet assert rdt units."
+  },
+  "initial_status": {
+    "function": 171,
+    "offset": 220,
+    "method": "getInitStatus",
+    "note": "Application wrapper only; exact transport method and parameters not recovered in this pass."
+  }
+}

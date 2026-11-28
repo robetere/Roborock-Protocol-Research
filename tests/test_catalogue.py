@@ -46,3 +46,30 @@ class Tests(unittest.TestCase):
         self.assertEqual(len(e["NewFeatureStrBit"]["values"]),108)
         self.assertEqual(len(set(e["NewFeatureStrBit"]["values"].values())),107)
         self.assertEqual(e["RobotStateCode"]["values"]["SEARCH_FOR_DOCK"],7)
+
+    def test_consumer_decoders(self):
+        import importlib.util
+        from pathlib import Path
+        root=Path(__file__).resolve().parents[1]
+        spec=importlib.util.spec_from_file_location("decode_status",root/"tools/decode_status.py")
+        m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
+        for i in range(155):
+            s=format(1<<i,"040x")
+            self.assertIs(m.capability_bit(s,i),True)
+            self.assertIs(m.capability_bit(s,(i+1)%155),False)
+        self.assertIsNone(m.capability_bit("",0))
+        self.assertIsNone(m.capability_bit("1",4))
+        self.assertIsNone(m.capability_bit("zz",0))
+        self.assertEqual(m.decode_field("wash_status",0x301),{"washingTaskStatus":1,"washingMode":3})
+        self.assertEqual(m.decode_field("rss",0x14),{"robotRoller":1,"robotGuidingGutter":0,"robotSewageBox":1})
+        self.assertEqual(m.decode_field("common_status",5<<16),{"changingMopStatus":5})
+        d=m.decode_field("dss",2|(3<<4)|(5<<12)|(2<<17))
+        self.assertTrue(d["isAMReady_before_override"])
+        self.assertEqual(d["dirtyWaterBoxStatus"],3)
+        self.assertEqual(d["hatchDoorStatus"],5)
+        self.assertEqual(d["oilCleanFluidStatus"],2)
+        with self.assertRaises(ValueError):m.decode_field("rss",True)
+        import json
+        c=json.loads((root/"catalogues/a144-consumers-v0.4.json").read_text())
+        for record in c["packed_status"]:
+            self.assertEqual([list(x) for x in m.FIELDS[record["name"]]],record["fields"])
