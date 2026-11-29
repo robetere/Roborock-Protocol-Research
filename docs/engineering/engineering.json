@@ -1,0 +1,49 @@
+{
+  "framework_version": "0.1.0",
+  "framework_revision": "94b78500f7f562444692272573b275deac62540d",
+  "source_globs": [
+    "tools/**/*.py",
+    "catalogues/**/*.json"
+  ],
+  "test_globs": [
+    "tests/**/*.py"
+  ],
+  "required_docs": [
+    "docs/engineering/README.md",
+    "docs/engineering/ADOPTION.md"
+  ],
+  "components": {
+    "Research": [
+      "catalogues/a144-byte-layouts-v0.3.json",
+      "catalogues/a144-bytecode-audit-v0.9.json",
+      "catalogues/a144-consumers-v0.4.json",
+      "catalogues/a144-enum-extended-v0.10.1.json",
+      "catalogues/a144-enum-inventory-v0.10.json",
+      "catalogues/a144-enums-v0.3.json",
+      "catalogues/a144-exceptions-v0.10.3.json",
+      "catalogues/a144-extended-v0.2.json",
+      "catalogues/a144-flow-groups-v0.10.2.json",
+      "catalogues/a144-interface-v0.11.json",
+      "catalogues/a144-read-consumers-v0.6.json",
+      "catalogues/a144-rpc-v0.5.json",
+      "catalogues/a144-static-v0.8.json",
+      "catalogues/a144-timeline-map-v0.7.json",
+      "catalogues/a15-plugin-v0.1.json",
+      "catalogues/protocol-v0.1.json",
+      "tools/audit_hbc_exceptions.py",
+      "tools/audit_hbc_flow.py",
+      "tools/audit_hbc_headers.py",
+      "tools/decode_interface.py",
+      "tools/decode_status.py",
+      "tools/decode_timeline_settings.py",
+      "tools/download_plugin.py",
+      "tools/group_enum_candidates.py",
+      "tools/inventory_hbc_enums.py",
+      "tools/inventory_hbc_extended.py",
+      "tools/plugin_acquisition.py",
+      "tools/research_gui.py"
+    ]
+  },
+  "requirements": "docs/engineering/shared-requirements.json",
+  "alignment": "docs/engineering/shared-alignment.json"
+}
