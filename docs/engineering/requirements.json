@@ -1,0 +1,44 @@
+[
+  {
+    "id": "PR-CAT-001",
+    "statement": "Preserve namespaced static catalogue identity and provenance.",
+    "implementation": [
+      "catalogues/a144-rpc-v0.5.json",
+      "catalogues/a15-plugin-v0.1.json"
+    ],
+    "tests": [
+      "tests/test_catalogue.py"
+    ],
+    "design": "CONTRIBUTING.md",
+    "issue": "robetere/Saros-Control-Station-Android#20",
+    "status": "not-assessed"
+  },
+  {
+    "id": "PR-INT-001",
+    "statement": "Retain synthetic validation for interface findings and unknown values.",
+    "implementation": [
+      "tools/decode_interface.py",
+      "catalogues/a144-interface-v0.11.json"
+    ],
+    "tests": [
+      "tests/test_interface.py"
+    ],
+    "design": "docs/a144/interface-focused.md",
+    "issue": "robetere/Saros-Control-Station-Android#20",
+    "status": "not-assessed"
+  },
+  {
+    "id": "PR-PRV-001",
+    "statement": "Only publish original research, not proprietary binaries, credentials or private maps.",
+    "implementation": [
+      "tools/plugin_acquisition.py",
+      "tools/download_plugin.py"
+    ],
+    "tests": [
+      "tests/test_plugin_gui.py"
+    ],
+    "design": "docs/plugin-download.md",
+    "issue": "robetere/Saros-Control-Station-Android#20",
+    "status": "not-assessed"
+  }
+]
