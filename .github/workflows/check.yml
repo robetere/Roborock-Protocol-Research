@@ -1,5 +1,9 @@
 name: Research checks
-on: [push, pull_request]
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:
@@ -10,6 +14,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+      - run: python tests/check_engineering_docs.py --out engineering-evidence
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: protocol-engineering-evidence
+          path: engineering-evidence/
       - run: python -m pip install aiohttp
       - run: sudo apt-get update && sudo apt-get install -y xvfb xauth python3-tk
       - run: python -m py_compile tools/download_plugin.py tools/plugin_acquisition.py tools/research_gui.py
