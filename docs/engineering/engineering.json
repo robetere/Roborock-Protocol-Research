@@ -41,7 +41,8 @@
       "tools/inventory_hbc_enums.py",
       "tools/inventory_hbc_extended.py",
       "tools/plugin_acquisition.py",
-      "tools/research_gui.py"
+      "tools/research_gui.py",
+      "tools/check_engineering.py"
     ]
   },
   "requirements": "docs/engineering/shared-requirements.json",
