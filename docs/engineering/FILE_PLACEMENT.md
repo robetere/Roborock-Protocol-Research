@@ -1,0 +1,5 @@
+# Research file placement and privacy
+- tools/: offline scanners/decoders and authorized plugin downloader/GUI; tests/: synthetic fixtures and validation; catalogues/: versioned machine-readable original findings with provenance; diagrams/: original SVGs; docs/: interpreted findings and methods; ROADMAP.md and CHANGELOG.md: separate planned and delivered work.
+- downloads/ is a local-only output area; keep original APK, plugin ZIP, extracted index.android.bundle, optional workermapparser.jx, disassembly, signed URLs and credentials outside Git. Hash exact inputs and record source version, model, function/offset, confidence and limits. No third-party package redistribution or private robot data.
+- GUI allows chosen private output/extraction folder, no overwrites; ZIP/hash validation is not publisher signature verification. Account authentication stays local. Keep offline evidence privately backed up.
+- Update catalogue, relevant diagram and prose together; use synthetic tests; unknowns remain explicit. Research findings do not authorize commands or imply hardware verification. No autonomous deployment or active robot requests in current static phase.

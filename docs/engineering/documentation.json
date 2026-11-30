@@ -1,0 +1,111 @@
+[
+  {
+    "role": "user-guide",
+    "applicability": "applicable",
+    "path": "docs/plugin-download.md",
+    "evidence": [
+      "tools/research_gui.py",
+      "tools/download_plugin.py",
+      "tests/test_plugin_gui.py"
+    ],
+    "owner": "Research maintainer",
+    "review": "pending",
+    "limitations": "Static and structural evidence only; semantic closure and hardware validation pending."
+  },
+  {
+    "role": "architecture",
+    "applicability": "applicable",
+    "path": "docs/research-workflow.md",
+    "evidence": [
+      "tools/inventory_hbc_enums.py",
+      "tools/audit_hbc_headers.py"
+    ],
+    "owner": "Research maintainer",
+    "review": "pending",
+    "limitations": "Static and structural evidence only; semantic closure and hardware validation pending."
+  },
+  {
+    "role": "interfaces-data",
+    "applicability": "applicable",
+    "path": "docs/a144/interface-focused.md",
+    "evidence": [
+      "catalogues/a144-interface-v0.11.json",
+      "tools/decode_interface.py",
+      "tests/test_interface.py"
+    ],
+    "owner": "Research maintainer",
+    "review": "pending",
+    "limitations": "Static and structural evidence only; semantic closure and hardware validation pending."
+  },
+  {
+    "role": "file-placement",
+    "applicability": "applicable",
+    "path": "docs/engineering/FILE_PLACEMENT.md",
+    "evidence": [
+      "tools/plugin_acquisition.py",
+      ".gitignore"
+    ],
+    "owner": "Research maintainer",
+    "review": "pending",
+    "limitations": "Static and structural evidence only; semantic closure and hardware validation pending."
+  },
+  {
+    "role": "verification",
+    "applicability": "applicable",
+    "path": "docs/engineering/README.md",
+    "evidence": [
+      "tests/check_engineering_docs.py",
+      "tests/test_catalogue.py"
+    ],
+    "owner": "Research maintainer",
+    "review": "pending",
+    "limitations": "Static and structural evidence only; semantic closure and hardware validation pending."
+  },
+  {
+    "role": "release-notes",
+    "applicability": "applicable",
+    "path": "CHANGELOG.md",
+    "evidence": [
+      "README.md"
+    ],
+    "owner": "Research maintainer",
+    "review": "pending",
+    "limitations": "Static and structural evidence only; semantic closure and hardware validation pending."
+  },
+  {
+    "role": "roadmap",
+    "applicability": "applicable",
+    "path": "ROADMAP.md",
+    "evidence": [
+      "docs/research-workflow.md"
+    ],
+    "owner": "Research maintainer",
+    "review": "pending",
+    "limitations": "Static and structural evidence only; semantic closure and hardware validation pending."
+  },
+  {
+    "role": "security-privacy",
+    "applicability": "applicable",
+    "path": "CONTRIBUTING.md",
+    "evidence": [
+      "tools/plugin_acquisition.py",
+      "docs/plugin-download.md"
+    ],
+    "owner": "Research maintainer",
+    "review": "pending",
+    "limitations": "Static and structural evidence only; semantic closure and hardware validation pending."
+  },
+  {
+    "role": "research-labs",
+    "applicability": "applicable",
+    "path": "docs/a144/bytecode-audit.md",
+    "evidence": [
+      "catalogues/a144-bytecode-audit-v0.9.json",
+      "tools/audit_hbc_headers.py",
+      "docs/research-workflow.md"
+    ],
+    "owner": "Research maintainer",
+    "review": "pending",
+    "limitations": "Static and structural evidence only; semantic closure and hardware validation pending."
+  }
+]
