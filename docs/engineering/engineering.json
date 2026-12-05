@@ -48,7 +48,8 @@
       "tools/inventory_hbc_extended.py",
       "tools/plugin_acquisition.py",
       "tools/research_gui.py",
-      "tools/check_engineering.py"
+      "tools/check_engineering.py",
+      "tools/sensor_timing_lab.py"
     ]
   },
   "requirements": "docs/engineering/shared-requirements.json",
