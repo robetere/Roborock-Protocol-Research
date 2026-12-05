@@ -19,6 +19,7 @@ Independent research into Roborock binary maps, sensor telemetry, hardware capab
 - [a144 capability encoding and packed status](docs/a144/consumer-traces.md) — traced consumers, bit diagrams and offline decoder.
 - [a144 visual byte atlas — all 59 blocks](docs/a144/byte-atlas.md)
 - [a144 enumeration reference — capabilities, states, cleaning and dock](docs/a144/enumerations.md)
+- [Model-specific robot fault catalogue](catalogues/robot-faults-v0.1.json) — separate `get_status.error_code` namespace; vendor documentation and field evidence, not an exhaustive firmware table.
 - [Coverage and open questions](docs/a144/coverage.md)
 - [Extended a144 findings](docs/a144-extended.md) — furniture, obstacle metadata, map structures and application enumerations.
 - [Extended a144 catalogue](catalogues/a144-extended-v0.2.json)
