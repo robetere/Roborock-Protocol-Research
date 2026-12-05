@@ -102,7 +102,10 @@
     "evidence": [
       "catalogues/a144-bytecode-audit-v0.9.json",
       "tools/audit_hbc_headers.py",
-      "docs/research-workflow.md"
+      "docs/research-workflow.md",
+      "docs/a144/sensor-timing-lab.md",
+      "tools/sensor_timing_lab.py",
+      "tests/test_sensor_timing_lab.py"
     ],
     "owner": "Research maintainer",
     "review": "pending",

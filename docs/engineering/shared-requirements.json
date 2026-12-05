@@ -43,5 +43,19 @@
     "issue": "robetere/Saros-Control-Station-Android#20",
     "status": "not-assessed",
     "manual_acceptance": "Review static provenance and fixture results; no physical support inferred."
+  },
+  {
+    "id": "REQ-PR-004",
+    "statement": "Evaluate native event timing hypotheses against independent anchors without asserting unverified occurrence timestamps or sensor identities.",
+    "implementation": [
+      "tools/sensor_timing_lab.py"
+    ],
+    "tests": [
+      "tests/test_sensor_timing_lab.py"
+    ],
+    "design": "docs/a144/sensor-timing-lab.md",
+    "issue": "robetere/Roborock-Protocol-Research#3",
+    "status": "not-assessed",
+    "manual_acceptance": "Review independently anchored authorized captures, timestamp semantics, model scope, and event identity; synthetic checks do not establish physical occurrence time."
   }
 ]

@@ -40,5 +40,18 @@
     "design": "docs/plugin-download.md",
     "issue": "robetere/Saros-Control-Station-Android#20",
     "status": "not-assessed"
+  },
+  {
+    "id": "PR-TIM-001",
+    "statement": "Evaluate native event timing hypotheses against independent anchors without asserting unverified occurrence timestamps or sensor identities.",
+    "implementation": [
+      "tools/sensor_timing_lab.py"
+    ],
+    "tests": [
+      "tests/test_sensor_timing_lab.py"
+    ],
+    "design": "docs/a144/sensor-timing-lab.md",
+    "issue": "robetere/Roborock-Protocol-Research#3",
+    "status": "not-assessed"
   }
 ]
