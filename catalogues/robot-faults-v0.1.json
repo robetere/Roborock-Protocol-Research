@@ -1,0 +1,1256 @@
+{
+  "schema": 1,
+  "namespace": "get_status.error_code",
+  "version": "0.1.0",
+  "notes": [
+    "Display interpretation only; never authorize movement or camera access from this catalogue.",
+    "Unlisted codes are unknown. Zero means no error code reported, not safety clearance.",
+    "No model extrapolation. This is a bounded documentation/field evidence catalogue, not exhaustive firmware reverse engineering.",
+    "Vendor source links are leads pending direct model-specific review. LocalRock source was inspected at the pinned revision; disagreements remain unresolved, not promoted as model-confirmed."
+  ],
+  "sources": {
+    "saros_support": "https://help.roborock.com/ca/product/roborock-saros-10r-message?category=troubleshooting-1-1-1",
+    "s7_manual_36": "https://www.manualslib.com/manual/2081030/Roborock-S7.html?page=36",
+    "s7_manual_37": "https://www.manualslib.com/manual/2081030/Roborock-S7.html?page=37",
+    "generic_reference": "https://python-roborock.readthedocs.io/en/latest/error.html",
+    "field_error8": "Owner field observation 2026-12-05; a144 02.52.86 reported error 8 and trapped/stuck message; LocalRock view-only camera available; no private image retained.",
+    "localrock": "https://github.com/DonSidro/LocalRock/blob/b744ec2b5b2488a9d6c5b3b06268f9d855323974/composeApp/src/commonMain/kotlin/com/kodraliu/localrock/shared/vacuum/VacuumStatus.kt"
+  },
+  "models": {
+    "a144": {
+      "name": "Saros 10R",
+      "codes": {
+        "2": {
+          "label": "Bumper fault",
+          "evidence": [
+            "saros_support"
+          ],
+          "confidence": "candidate-needs-model-source-review"
+        },
+        "3": {
+          "label": "Wheel suspension fault",
+          "evidence": [
+            "saros_support"
+          ],
+          "confidence": "candidate-needs-model-source-review"
+        },
+        "4": {
+          "label": "Cliff sensor fault",
+          "evidence": [
+            "saros_support",
+            "localrock"
+          ],
+          "confidence": "candidate-needs-model-source-review"
+        },
+        "5": {
+          "label": "Main brush obstruction",
+          "evidence": [
+            "saros_support"
+          ],
+          "confidence": "candidate-needs-model-source-review"
+        },
+        "6": {
+          "label": "Side brush fault",
+          "evidence": [
+            "saros_support"
+          ],
+          "confidence": "candidate-needs-model-source-review"
+        },
+        "7": {
+          "label": "Drive wheel obstruction",
+          "evidence": [
+            "saros_support"
+          ],
+          "confidence": "candidate-needs-model-source-review"
+        },
+        "8": {
+          "label": "Robot trapped or stuck",
+          "evidence": [
+            "field_error8",
+            "localrock"
+          ],
+          "confidence": "field-observed"
+        },
+        "10": {
+          "label": "Filter or airflow problem",
+          "evidence": [
+            "saros_support"
+          ],
+          "confidence": "candidate-needs-model-source-review"
+        },
+        "13": {
+          "label": "Charging connection fault",
+          "evidence": [
+            "saros_support"
+          ],
+          "confidence": "candidate-needs-model-source-review"
+        },
+        "18": {
+          "label": "Fan or airflow fault",
+          "evidence": [
+            "saros_support"
+          ],
+          "confidence": "candidate-needs-model-source-review"
+        },
+        "105": {
+          "label": "Wheel circuit or odometry fault (group)",
+          "evidence": [
+            "saros_support"
+          ],
+          "confidence": "candidate-needs-model-source-review"
+        },
+        "106": {
+          "label": "Wheel circuit or odometry fault (group)",
+          "evidence": [
+            "saros_support"
+          ],
+          "confidence": "candidate-needs-model-source-review"
+        },
+        "107": {
+          "label": "Wheel circuit or odometry fault (group)",
+          "evidence": [
+            "saros_support"
+          ],
+          "confidence": "candidate-needs-model-source-review"
+        },
+        "108": {
+          "label": "Wheel circuit or odometry fault (group)",
+          "evidence": [
+            "saros_support"
+          ],
+          "confidence": "candidate-needs-model-source-review"
+        },
+        "109": {
+          "label": "Internal fault",
+          "evidence": [
+            "saros_support",
+            "localrock"
+          ],
+          "confidence": "candidate-needs-model-source-review"
+        },
+        "116": {
+          "label": "Wheel circuit or odometry fault (group)",
+          "evidence": [
+            "saros_support"
+          ],
+          "confidence": "candidate-needs-model-source-review"
+        },
+        "155": {
+          "label": "Internal fault",
+          "evidence": [
+            "saros_support"
+          ],
+          "confidence": "candidate-needs-model-source-review"
+        },
+        "164": {
+          "label": "Time-of-flight cliff sensor fault",
+          "evidence": [
+            "saros_support"
+          ],
+          "confidence": "candidate-needs-model-source-review"
+        }
+      }
+    },
+    "a15": {
+      "name": "S7",
+      "codes": {
+        "1": {
+          "label": "Laser ranging obstruction",
+          "evidence": [
+            "s7_manual_36"
+          ],
+          "confidence": "candidate-needs-model-source-review"
+        },
+        "2": {
+          "label": "Bumper obstruction",
+          "evidence": [
+            "s7_manual_36"
+          ],
+          "confidence": "candidate-needs-model-source-review"
+        },
+        "3": {
+          "label": "Wheels lifted",
+          "evidence": [
+            "s7_manual_36"
+          ],
+          "confidence": "candidate-needs-model-source-review"
+        },
+        "4": {
+          "label": "Cliff sensor fault",
+          "evidence": [
+            "s7_manual_36",
+            "localrock"
+          ],
+          "confidence": "candidate-needs-model-source-review"
+        },
+        "5": {
+          "label": "Main brush obstruction",
+          "evidence": [
+            "s7_manual_36"
+          ],
+          "confidence": "candidate-needs-model-source-review"
+        },
+        "6": {
+          "label": "Side brush obstruction",
+          "evidence": [
+            "s7_manual_36"
+          ],
+          "confidence": "candidate-needs-model-source-review"
+        },
+        "7": {
+          "label": "Drive wheels obstructed",
+          "evidence": [
+            "s7_manual_36"
+          ],
+          "confidence": "candidate-needs-model-source-review"
+        },
+        "8": {
+          "label": "Robot trapped or stuck",
+          "evidence": [
+            "s7_manual_36",
+            "localrock"
+          ],
+          "confidence": "candidate-needs-model-source-review"
+        },
+        "9": {
+          "label": "Dustbin missing",
+          "evidence": [
+            "s7_manual_36",
+            "localrock"
+          ],
+          "confidence": "candidate-needs-model-source-review"
+        },
+        "12": {
+          "label": "Battery low",
+          "evidence": [
+            "s7_manual_36"
+          ],
+          "confidence": "candidate-needs-model-source-review"
+        },
+        "13": {
+          "label": "Charging fault",
+          "evidence": [
+            "s7_manual_36",
+            "localrock"
+          ],
+          "confidence": "candidate-needs-model-source-review"
+        },
+        "14": {
+          "label": "Battery fault",
+          "evidence": [
+            "s7_manual_36"
+          ],
+          "confidence": "candidate-needs-model-source-review"
+        },
+        "15": {
+          "label": "Wall sensor contamination",
+          "evidence": [
+            "s7_manual_36"
+          ],
+          "confidence": "candidate-needs-model-source-review"
+        },
+        "16": {
+          "label": "Robot tilted",
+          "evidence": [
+            "s7_manual_37",
+            "localrock"
+          ],
+          "confidence": "candidate-needs-model-source-review"
+        },
+        "17": {
+          "label": "Side brush fault",
+          "evidence": [
+            "s7_manual_37",
+            "localrock"
+          ],
+          "confidence": "candidate-needs-model-source-review"
+        },
+        "18": {
+          "label": "Fan fault",
+          "evidence": [
+            "s7_manual_37"
+          ],
+          "confidence": "candidate-needs-model-source-review"
+        },
+        "21": {
+          "label": "Vertical bumper activated",
+          "evidence": [
+            "s7_manual_37"
+          ],
+          "confidence": "candidate-needs-model-source-review"
+        },
+        "22": {
+          "label": "Dock locating fault",
+          "evidence": [
+            "s7_manual_37"
+          ],
+          "confidence": "candidate-needs-model-source-review"
+        },
+        "23": {
+          "label": "Dock return unsuccessful",
+          "evidence": [
+            "s7_manual_37"
+          ],
+          "confidence": "candidate-needs-model-source-review"
+        },
+        "27": {
+          "label": "Mop vibration mechanism obstructed",
+          "evidence": [
+            "s7_manual_37"
+          ],
+          "confidence": "candidate-needs-model-source-review"
+        },
+        "28": {
+          "label": "Robot on carpet",
+          "evidence": [
+            "s7_manual_37"
+          ],
+          "confidence": "candidate-needs-model-source-review"
+        }
+      }
+    }
+  },
+  "cross_model_reference": {
+    "scope": "LocalRock uses a shared numbering table; model applicability not established. Do not treat this reference as a hardware capability list.",
+    "codes": {
+      "1": {
+        "label": "LiDAR fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "2": {
+        "label": "Bumper stuck",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "3": {
+        "label": "Wheels suspended",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "4": {
+        "label": "Cliff sensor fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "5": {
+        "label": "Main brush jammed",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "6": {
+        "label": "Side brush jammed",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "7": {
+        "label": "Drive wheels obstructed or robot stuck",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "8": {
+        "label": "Robot trapped or stuck",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "9": {
+        "label": "Dustbin missing",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "10": {
+        "label": "Wet or blocked filter",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "11": {
+        "label": "Strong magnetic field",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "12": {
+        "label": "Low battery",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "13": {
+        "label": "Charging fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "14": {
+        "label": "Temperature protection",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "15": {
+        "label": "Wall sensor dirty",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "16": {
+        "label": "Robot tilted",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "17": {
+        "label": "Side brush fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "18": {
+        "label": "Vacuum fan fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "19": {
+        "label": "Dock power disconnected",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "20": {
+        "label": "Optical flow sensor dirty",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "21": {
+        "label": "Vertical bumper fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "22": {
+        "label": "Dock locator fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "23": {
+        "label": "Unable to return to dock",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "24": {
+        "label": "Restricted zone or virtual wall",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "25": {
+        "label": "Camera fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "26": {
+        "label": "Wall sensor fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "27": {
+        "label": "Mop module jammed",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "28": {
+        "label": "Possible carpet detection",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "29": {
+        "label": "Carpet crossing failed",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "31": {
+        "label": "Front/rear sensor fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "32": {
+        "label": "Dustbin or filter absent",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "34": {
+        "label": "Auto-empty bin needs cleaning",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "35": {
+        "label": "Dock voltage fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "36": {
+        "label": "Front sensor dirty",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "37": {
+        "label": "Rear sensor dirty",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "38": {
+        "label": "Clean water tank needs checking",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "39": {
+        "label": "Dirty water tank needs checking",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "40": {
+        "label": "Water filter missing",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "41": {
+        "label": "Powered hatch failed to open",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "42": {
+        "label": "Water filter installation fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "43": {
+        "label": "Positioning button fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "44": {
+        "label": "Dirty water tank lid needs checking",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "45": {
+        "label": "Powered hatch failed to close",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "46": {
+        "label": "Dust bag installation fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "48": {
+        "label": "Refill fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "49": {
+        "label": "Drain fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "51": {
+        "label": "Temperature protection",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "52": {
+        "label": "Cleaning tray needs checking",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "53": {
+        "label": "Cleaning tray full",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "54": {
+        "label": "Mop mount detached",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "55": {
+        "label": "Cleaning tray needs checking",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "56": {
+        "label": "Mop module jammed",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "57": {
+        "label": "Cleaning tank brush fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "59": {
+        "label": "Main wheels jammed",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "60": {
+        "label": "Caster wheel jammed",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "61": {
+        "label": "LiDAR lift movement fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "62": {
+        "label": "Cleaning sink filter needs checking",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "76": {
+        "label": "Roller mop missing",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "77": {
+        "label": "Dirty water channel missing",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "78": {
+        "label": "Onboard dirty water tank missing",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "79": {
+        "label": "Roller mop detached",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "80": {
+        "label": "Dirty water channel detached",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "81": {
+        "label": "Onboard dirty water tank detached",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "82": {
+        "label": "Roller mop cover fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "83": {
+        "label": "Drain actuator fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "84": {
+        "label": "Onboard dirty water drain fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "85": {
+        "label": "Mop cloth mount missing",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "86": {
+        "label": "Climbing arm jammed",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "95": {
+        "label": "Mop mount installation failed",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "97": {
+        "label": "Cleaning solution level needs checking",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "98": {
+        "label": "LiDAR dirty",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "99": {
+        "label": "Cleaning tray needs checking",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "100": {
+        "label": "Internal fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "101": {
+        "label": "Internal fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "102": {
+        "label": "Internal fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "103": {
+        "label": "Internal fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "104": {
+        "label": "Internal fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "105": {
+        "label": "Internal fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "106": {
+        "label": "Internal fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "107": {
+        "label": "Internal fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "108": {
+        "label": "Internal fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "109": {
+        "label": "Internal fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "110": {
+        "label": "Internal fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "111": {
+        "label": "Internal fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "112": {
+        "label": "Internal fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "113": {
+        "label": "Internal fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "114": {
+        "label": "Internal fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "115": {
+        "label": "Internal fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "116": {
+        "label": "Internal fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "117": {
+        "label": "Internal fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "118": {
+        "label": "Internal fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "119": {
+        "label": "Internal fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "120": {
+        "label": "Internal fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "121": {
+        "label": "Internal fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "122": {
+        "label": "Internal fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "123": {
+        "label": "Internal fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "124": {
+        "label": "Internal fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "125": {
+        "label": "Internal fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "126": {
+        "label": "Dock fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "127": {
+        "label": "Dock fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "128": {
+        "label": "Internal fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "129": {
+        "label": "Internal fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "130": {
+        "label": "Dock fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "131": {
+        "label": "Dock fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "134": {
+        "label": "Dock fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "141": {
+        "label": "Drive wheels obstructed or robot stuck",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "143": {
+        "label": "Drive wheels obstructed or robot stuck",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "145": {
+        "label": "Dock fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "147": {
+        "label": "Dock fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "148": {
+        "label": "Dock fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "149": {
+        "label": "Dock fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "150": {
+        "label": "Dock fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "151": {
+        "label": "Dock fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "152": {
+        "label": "Dock fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "153": {
+        "label": "Dock fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "154": {
+        "label": "Side brush fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "155": {
+        "label": "Vacuum fan fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "156": {
+        "label": "Dock fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "157": {
+        "label": "Dock fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "158": {
+        "label": "Dock fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "159": {
+        "label": "Dock fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "160": {
+        "label": "Dock fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "163": {
+        "label": "Dock fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "164": {
+        "label": "Internal fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "165": {
+        "label": "Internal fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "166": {
+        "label": "Internal fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "167": {
+        "label": "Internal fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "169": {
+        "label": "Internal fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "171": {
+        "label": "Internal fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "172": {
+        "label": "Internal fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "253": {
+        "label": "Internal fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "254": {
+        "label": "Internal fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "255": {
+        "label": "Internal fault",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      },
+      "644": {
+        "label": "Dustbin needs emptying",
+        "evidence": [
+          "localrock"
+        ],
+        "confidence": "upstream-reference"
+      }
+    }
+  }
+}

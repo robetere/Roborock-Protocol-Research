@@ -49,7 +49,8 @@
       "tools/plugin_acquisition.py",
       "tools/research_gui.py",
       "tools/check_engineering.py",
-      "tools/sensor_timing_lab.py"
+      "tools/sensor_timing_lab.py",
+      "catalogues/robot-faults-v0.1.json"
     ]
   },
   "requirements": "docs/engineering/shared-requirements.json",
