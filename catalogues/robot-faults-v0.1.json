@@ -1,0 +1,303 @@
+{
+  "schema": 1,
+  "namespace": "get_status.error_code",
+  "version": "0.1.0",
+  "notes": [
+    "Display interpretation only; never authorize movement or camera access from this catalogue.",
+    "Unlisted codes are unknown. Zero means no error code reported, not safety clearance.",
+    "No model extrapolation. This is a bounded documentation/field evidence catalogue, not exhaustive firmware reverse engineering."
+  ],
+  "sources": {
+    "saros_support": "https://help.roborock.com/ca/product/roborock-saros-10r-message?category=troubleshooting-1-1-1",
+    "s7_manual_36": "https://www.manualslib.com/manual/2081030/Roborock-S7.html?page=36",
+    "s7_manual_37": "https://www.manualslib.com/manual/2081030/Roborock-S7.html?page=37",
+    "generic_reference": "https://python-roborock.readthedocs.io/en/latest/error.html",
+    "field_error8": "Owner field observation 2026-12-05; a144 02.52.86 reported error 8 and trapped/stuck message; LocalRock view-only camera available; no private image retained."
+  },
+  "models": {
+    "a144": {
+      "name": "Saros 10R",
+      "codes": {
+        "2": {
+          "label": "Bumper fault",
+          "evidence": [
+            "saros_support"
+          ],
+          "confidence": "vendor-documented"
+        },
+        "3": {
+          "label": "Wheel suspension fault",
+          "evidence": [
+            "saros_support"
+          ],
+          "confidence": "vendor-documented"
+        },
+        "4": {
+          "label": "Cliff sensor fault",
+          "evidence": [
+            "saros_support"
+          ],
+          "confidence": "vendor-documented"
+        },
+        "5": {
+          "label": "Main brush obstruction",
+          "evidence": [
+            "saros_support"
+          ],
+          "confidence": "vendor-documented"
+        },
+        "6": {
+          "label": "Side brush fault",
+          "evidence": [
+            "saros_support"
+          ],
+          "confidence": "vendor-documented"
+        },
+        "7": {
+          "label": "Drive wheel obstruction",
+          "evidence": [
+            "saros_support"
+          ],
+          "confidence": "vendor-documented"
+        },
+        "8": {
+          "label": "Robot trapped or stuck",
+          "evidence": [
+            "field_error8",
+            "saros_support"
+          ],
+          "confidence": "field-observed"
+        },
+        "10": {
+          "label": "Filter or airflow problem",
+          "evidence": [
+            "saros_support"
+          ],
+          "confidence": "vendor-documented"
+        },
+        "13": {
+          "label": "Charging connection fault",
+          "evidence": [
+            "saros_support"
+          ],
+          "confidence": "vendor-documented"
+        },
+        "18": {
+          "label": "Fan or airflow fault",
+          "evidence": [
+            "saros_support"
+          ],
+          "confidence": "vendor-documented"
+        },
+        "105": {
+          "label": "Wheel circuit or odometry fault (group)",
+          "evidence": [
+            "saros_support"
+          ],
+          "confidence": "vendor-documented"
+        },
+        "106": {
+          "label": "Wheel circuit or odometry fault (group)",
+          "evidence": [
+            "saros_support"
+          ],
+          "confidence": "vendor-documented"
+        },
+        "107": {
+          "label": "Wheel circuit or odometry fault (group)",
+          "evidence": [
+            "saros_support"
+          ],
+          "confidence": "vendor-documented"
+        },
+        "108": {
+          "label": "Wheel circuit or odometry fault (group)",
+          "evidence": [
+            "saros_support"
+          ],
+          "confidence": "vendor-documented"
+        },
+        "109": {
+          "label": "Internal fault",
+          "evidence": [
+            "saros_support"
+          ],
+          "confidence": "vendor-documented"
+        },
+        "116": {
+          "label": "Wheel circuit or odometry fault (group)",
+          "evidence": [
+            "saros_support"
+          ],
+          "confidence": "vendor-documented"
+        },
+        "155": {
+          "label": "Internal fault",
+          "evidence": [
+            "saros_support"
+          ],
+          "confidence": "vendor-documented"
+        },
+        "164": {
+          "label": "Time-of-flight cliff sensor fault",
+          "evidence": [
+            "saros_support"
+          ],
+          "confidence": "vendor-documented"
+        }
+      }
+    },
+    "a15": {
+      "name": "S7",
+      "codes": {
+        "1": {
+          "label": "Laser ranging obstruction",
+          "evidence": [
+            "s7_manual_36"
+          ],
+          "confidence": "vendor-manual"
+        },
+        "2": {
+          "label": "Bumper obstruction",
+          "evidence": [
+            "s7_manual_36"
+          ],
+          "confidence": "vendor-manual"
+        },
+        "3": {
+          "label": "Wheels lifted",
+          "evidence": [
+            "s7_manual_36"
+          ],
+          "confidence": "vendor-manual"
+        },
+        "4": {
+          "label": "Cliff sensor fault",
+          "evidence": [
+            "s7_manual_36"
+          ],
+          "confidence": "vendor-manual"
+        },
+        "5": {
+          "label": "Main brush obstruction",
+          "evidence": [
+            "s7_manual_36"
+          ],
+          "confidence": "vendor-manual"
+        },
+        "6": {
+          "label": "Side brush obstruction",
+          "evidence": [
+            "s7_manual_36"
+          ],
+          "confidence": "vendor-manual"
+        },
+        "7": {
+          "label": "Drive wheels obstructed",
+          "evidence": [
+            "s7_manual_36"
+          ],
+          "confidence": "vendor-manual"
+        },
+        "8": {
+          "label": "Robot trapped or stuck",
+          "evidence": [
+            "s7_manual_36"
+          ],
+          "confidence": "vendor-manual"
+        },
+        "9": {
+          "label": "Dustbin missing",
+          "evidence": [
+            "s7_manual_36"
+          ],
+          "confidence": "vendor-manual"
+        },
+        "12": {
+          "label": "Battery low",
+          "evidence": [
+            "s7_manual_36"
+          ],
+          "confidence": "vendor-manual"
+        },
+        "13": {
+          "label": "Charging fault",
+          "evidence": [
+            "s7_manual_36"
+          ],
+          "confidence": "vendor-manual"
+        },
+        "14": {
+          "label": "Battery fault",
+          "evidence": [
+            "s7_manual_36"
+          ],
+          "confidence": "vendor-manual"
+        },
+        "15": {
+          "label": "Wall sensor contamination",
+          "evidence": [
+            "s7_manual_36"
+          ],
+          "confidence": "vendor-manual"
+        },
+        "16": {
+          "label": "Robot tilted",
+          "evidence": [
+            "s7_manual_37"
+          ],
+          "confidence": "vendor-manual"
+        },
+        "17": {
+          "label": "Side brush fault",
+          "evidence": [
+            "s7_manual_37"
+          ],
+          "confidence": "vendor-manual"
+        },
+        "18": {
+          "label": "Fan fault",
+          "evidence": [
+            "s7_manual_37"
+          ],
+          "confidence": "vendor-manual"
+        },
+        "21": {
+          "label": "Vertical bumper activated",
+          "evidence": [
+            "s7_manual_37"
+          ],
+          "confidence": "vendor-manual"
+        },
+        "22": {
+          "label": "Dock locating fault",
+          "evidence": [
+            "s7_manual_37"
+          ],
+          "confidence": "vendor-manual"
+        },
+        "23": {
+          "label": "Dock return unsuccessful",
+          "evidence": [
+            "s7_manual_37"
+          ],
+          "confidence": "vendor-manual"
+        },
+        "27": {
+          "label": "Mop vibration mechanism obstructed",
+          "evidence": [
+            "s7_manual_37"
+          ],
+          "confidence": "vendor-manual"
+        },
+        "28": {
+          "label": "Robot on carpet",
+          "evidence": [
+            "s7_manual_37"
+          ],
+          "confidence": "vendor-manual"
+        }
+      }
+    }
+  }
+}
